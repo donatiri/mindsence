@@ -187,7 +187,7 @@ section { padding-block: clamp(64px, 9vw, 112px); }
   margin-right: auto;
 }
 .brand:hover { color: var(--ink); }
-.brand svg { width: 30px; height: 30px; }
+.brand img { width: 30px; height: 30px; object-fit: contain; }
 .brand span sup {
   font-size: .5em;
   font-weight: 600;

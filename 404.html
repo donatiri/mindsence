@@ -6,7 +6,7 @@
 <title>Page introuvable — Mindsence</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0E96A8">
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" data-asset="favicon.png" href="/assets/img/favicon.png" type="image/png">
 
 <!--
   Cette page est servie pour n'importe quelle adresse inexistante, à n'importe
@@ -27,7 +27,7 @@
   .wrap { width:100%; max-width:1140px; margin-inline:auto; padding-inline:clamp(20px,5vw,40px); }
   header { height:72px; display:flex; align-items:center; border-bottom:1px solid var(--line); background:rgba(255,255,255,.8); }
   .brand { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:1.14rem; letter-spacing:-.03em; color:var(--ink); text-decoration:none; }
-  .brand svg { width:30px; height:30px; }
+  .brand img { width:30px; height:30px; object-fit:contain; }
   main { flex:1; display:grid; place-items:center; text-align:center; padding-block:clamp(48px,10vw,96px); }
   .eyebrow { display:inline-block; font-size:.775rem; font-weight:620; letter-spacing:.13em; text-transform:uppercase; color:var(--brand-dark); margin:0 0 14px; }
   h1 { font-size:clamp(1.9rem,1.3rem + 2.4vw,3rem); font-weight:680; letter-spacing:-.03em; line-height:1.15; color:var(--ink); margin:0 0 .5em; }
@@ -46,15 +46,7 @@
 <header>
   <div class="wrap">
     <a class="brand" data-home="" href="/" aria-label="Mindsence, accueil">
-      <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
-        <defs>
-          <linearGradient id="mk" x1="8%" y1="4%" x2="94%" y2="96%">
-            <stop offset="0%" stop-color="#4FD1C5"/><stop offset="55%" stop-color="#18A6B8"/><stop offset="100%" stop-color="#0A7C8C"/>
-          </linearGradient>
-        </defs>
-        <path d="M24 100 V47 C24 28 47 24 55 42 L60 54 L65 42 C73 24 96 28 96 47 V100"
-              fill="none" stroke="url(#mk)" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <img src="/assets/img/logo-mark.png" alt="" width="128" height="128" data-asset="logo-mark.png">
       <span>Mindsence</span>
     </a>
   </div>
@@ -91,8 +83,10 @@
   document.querySelectorAll("[data-home]").forEach(function (a) {
     a.setAttribute("href", base + a.getAttribute("data-home"));
   });
-  var icon = document.querySelector('link[rel="icon"]');
-  if (icon) icon.setAttribute("href", base + "assets/img/favicon.svg");
+  document.querySelectorAll("[data-asset]").forEach(function (el) {
+    var path = base + "assets/img/" + el.getAttribute("data-asset");
+    el.setAttribute(el.tagName === "IMG" ? "src" : "href", path);
+  });
 })();
 </script>
 
