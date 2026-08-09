@@ -7,16 +7,45 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0E96A8">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
-<link rel="stylesheet" href="/assets/css/style.css">
+
+<!--
+  Cette page est servie pour n'importe quelle adresse inexistante, à n'importe
+  quelle profondeur : aucun chemin relatif ne serait fiable. Elle est donc
+  entièrement autonome — styles inclus, aucune ressource externe.
+-->
+<style>
+  :root { --brand:#0E96A8; --brand-light:#4FD1C5; --brand-dark:#086C7B; --ink:#0A1B24; --muted:#64808E; --line:#E1EAEE; }
+  *,*::before,*::after { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh;
+    display:flex; flex-direction:column;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px; line-height:1.65; color:#2E4A57;
+    background:radial-gradient(60% 60% at 50% 0%, rgba(79,209,197,.15) 0%, transparent 65%), #fff;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap { width:100%; max-width:1140px; margin-inline:auto; padding-inline:clamp(20px,5vw,40px); }
+  header { height:72px; display:flex; align-items:center; border-bottom:1px solid var(--line); background:rgba(255,255,255,.8); }
+  .brand { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:1.14rem; letter-spacing:-.03em; color:var(--ink); text-decoration:none; }
+  .brand svg { width:30px; height:30px; }
+  main { flex:1; display:grid; place-items:center; text-align:center; padding-block:clamp(48px,10vw,96px); }
+  .eyebrow { display:inline-block; font-size:.775rem; font-weight:620; letter-spacing:.13em; text-transform:uppercase; color:var(--brand-dark); margin:0 0 14px; }
+  h1 { font-size:clamp(1.9rem,1.3rem + 2.4vw,3rem); font-weight:680; letter-spacing:-.03em; line-height:1.15; color:var(--ink); margin:0 0 .5em; }
+  p.lead { color:var(--muted); max-width:46ch; margin:0 auto 2rem; }
+  .actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 24px; border:1px solid transparent; border-radius:999px; font:inherit; font-size:.96rem; font-weight:600; text-decoration:none; transition:transform .18s ease, box-shadow .18s ease; }
+  .btn:hover { transform:translateY(-1px); box-shadow:0 4px 12px rgba(10,27,36,.07), 0 12px 32px rgba(10,27,36,.06); }
+  .btn--primary { background:linear-gradient(135deg,var(--brand-light) -20%,var(--brand) 55%,var(--brand-dark) 130%); color:#fff; box-shadow:0 6px 18px rgba(14,150,168,.28); }
+  .btn--ghost { color:var(--ink); border-color:#C9D9DF; }
+  footer { padding-block:24px; border-top:1px solid var(--line); font-size:.84rem; color:var(--muted); text-align:center; }
+</style>
 </head>
+
 <body>
 
-<header class="header">
+<header>
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Mindsence, accueil">
+    <a class="brand" data-home="" href="/" aria-label="Mindsence, accueil">
       <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
         <defs>
           <linearGradient id="mk" x1="8%" y1="4%" x2="94%" y2="96%">
@@ -31,20 +60,41 @@
   </div>
 </header>
 
-<main class="center-page">
+<main>
   <div class="wrap">
-    <p class="eyebrow" style="justify-content:center">Erreur 404</p>
+    <p class="eyebrow">Erreur 404</p>
     <h1>Cette page n'existe pas</h1>
-    <p style="color:var(--muted); max-width:46ch; margin:0 auto 2rem">
+    <p class="lead">
       Le lien que vous avez suivi est peut-être obsolète, ou l'adresse comporte une erreur.<br>
       <span lang="en">The page you are looking for could not be found.</span>
     </p>
-    <p style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap">
-      <a class="btn btn--primary" href="/">Retour à l'accueil</a>
-      <a class="btn btn--ghost" href="/en/" lang="en">Back to home</a>
-    </p>
+    <div class="actions">
+      <a class="btn btn--primary" data-home="" href="/">Retour à l'accueil</a>
+      <a class="btn btn--ghost" data-home="en/" href="/en/" lang="en">Back to home</a>
+    </div>
   </div>
 </main>
+
+<footer>
+  <div class="wrap">Mindsence — SASU — RCS Paris 942 689 696</div>
+</footer>
+
+<script>
+/* Sous un domaine personnalisé, le site vit à la racine et les liens ci-dessus
+   sont déjà corrects. Sur une « project page » GitHub Pages
+   (compte.github.io/depot/), il faut préfixer par le nom du dépôt. */
+(function () {
+  if (!/\.github\.io$/.test(location.hostname)) return;
+  var repo = location.pathname.split("/")[1];
+  if (!repo) return;
+  var base = "/" + repo + "/";
+  document.querySelectorAll("[data-home]").forEach(function (a) {
+    a.setAttribute("href", base + a.getAttribute("data-home"));
+  });
+  var icon = document.querySelector('link[rel="icon"]');
+  if (icon) icon.setAttribute("href", base + "assets/img/favicon.svg");
+})();
+</script>
 
 </body>
 </html>
