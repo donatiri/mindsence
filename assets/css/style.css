@@ -748,7 +748,6 @@ section { padding-block: clamp(64px, 9vw, 112px); }
 /* ---------- 16. Responsive ---------- */
 @media (max-width: 980px) {
   .hero-grid, .about-grid, .contact-grid, .ref-card { grid-template-columns: 1fr; }
-  .spec-card { order: -1; }
   .portrait { max-width: 340px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > :first-child { grid-column: 1 / -1; }
