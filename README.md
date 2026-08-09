@@ -75,14 +75,13 @@ Puis <http://localhost:8000>.
 
 ## 4. Publier sur GitHub Pages
 
-### 4.1 Créer le dépôt et pousser
+### 4.1 Dépôt
+
+Le dépôt est déjà en place : <https://github.com/donatiri/mindsence>.
+Pour mettre à jour le site après une modification :
 
 ```bash
-git init -b main
-git add .
-git commit -m "Site vitrine Mindsence"
-git remote add origin https://github.com/<ton-compte>/mindsence-site.git
-git push -u origin main
+git add . && git commit -m "Mise à jour du contenu" && git push
 ```
 
 > Le dépôt peut rester **public** (nécessaire pour GitHub Pages en offre gratuite) : il ne
@@ -95,7 +94,7 @@ Dans le dépôt GitHub → **Settings** → **Pages** :
 - *Source* : `Deploy from a branch`
 - *Branch* : `main` / `/ (root)` → **Save**
 
-Le site est en ligne sous une minute sur `https://<ton-compte>.github.io/mindsence-site/`.
+Le site est en ligne sous une minute sur `https://donatiri.github.io/mindsence/`.
 
 > ⚠️ Sur cette adresse temporaire, les liens absolus (`/en/`, `/assets/…`) pointent vers la
 > racine du domaine et seront cassés. Ils fonctionneront dès que le domaine personnalisé sera
@@ -114,7 +113,7 @@ Chez ton registrar (OVH, Gandi, Namecheap…), crée ces enregistrements DNS :
 | A | `@` | `185.199.109.153` |
 | A | `@` | `185.199.110.153` |
 | A | `@` | `185.199.111.153` |
-| CNAME | `www` | `<ton-compte>.github.io.` |
+| CNAME | `www` | `donatiri.github.io.` |
 
 La propagation prend de quelques minutes à 24 h. Coche ensuite **Enforce HTTPS** dans
 Settings → Pages (le certificat Let's Encrypt est émis automatiquement et gratuitement).
