@@ -1,0 +1,20 @@
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Fichiers temporaires / brouillons
+*.tmp
+*.bak
+/brouillons/
+
+# Ne jamais publier de documents d'entreprise dans le dépôt du site
+*.pdf
+*.docx
+*.xlsx

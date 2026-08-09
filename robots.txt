@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO : remplacer par ton domaine définitif
+Sitemap: https://mindsence.fr/sitemap.xml

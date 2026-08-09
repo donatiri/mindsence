@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Mindsence — Conseil en ingénierie des dispositifs médicaux</title>
+<meta name="description" content="Mindsence accompagne les fabricants de dispositifs médicaux : conseil en ingénierie, conformité réglementaire (MDR 2017/745, ISO 13485), stratégie et implémentation de solutions d'intelligence artificielle.">
+<meta name="author" content="Mindsence">
+<meta name="theme-color" content="#0E96A8">
+
+<!-- TODO : remplacer https://mindsence.fr par ton domaine définitif (ici et dans sitemap.xml / robots.txt) -->
+<link rel="canonical" href="https://mindsence.fr/">
+<link rel="alternate" hreflang="fr" href="https://mindsence.fr/">
+<link rel="alternate" hreflang="en" href="https://mindsence.fr/en/">
+<link rel="alternate" hreflang="x-default" href="https://mindsence.fr/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Mindsence">
+<meta property="og:title" content="Mindsence — Conseil en ingénierie des dispositifs médicaux">
+<meta property="og:description" content="Ingénierie, conformité réglementaire et intelligence artificielle au service des fabricants de dispositifs médicaux.">
+<meta property="og:url" content="https://mindsence.fr/">
+<meta property="og:image" content="https://mindsence.fr/assets/img/mindsence-logo.png">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/mindsence-logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Les animations d'apparition ne s'activent que si JavaScript est disponible. -->
+<script>document.documentElement.classList.add("js");</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Mindsence",
+  "url": "https://mindsence.fr/",
+  "logo": "https://mindsence.fr/assets/img/mindsence-logo.png",
+  "description": "Conseil en ingénierie des dispositifs médicaux, conformité réglementaire, stratégie et implémentation de solutions d'intelligence artificielle.",
+  "email": "contact@mindsence.fr",
+  "founder": { "@type": "Person", "name": "Riccardo Donati" },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "60 rue François 1er",
+    "postalCode": "75008",
+    "addressLocality": "Paris",
+    "addressCountry": "FR"
+  },
+  "areaServed": "Europe",
+  "knowsAbout": ["Dispositifs médicaux", "Règlement (UE) 2017/745", "ISO 13485", "ISO 14971", "IEC 62304", "Intelligence artificielle"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+
+<!-- ============================ EN-TÊTE ============================ -->
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Mindsence, accueil">
+      <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="mk" x1="8%" y1="4%" x2="94%" y2="96%">
+            <stop offset="0%" stop-color="#4FD1C5"/><stop offset="55%" stop-color="#18A6B8"/><stop offset="100%" stop-color="#0A7C8C"/>
+          </linearGradient>
+        </defs>
+        <path d="M24 100 V47 C24 28 47 24 55 42 L60 54 L65 42 C73 24 96 28 96 47 V100"
+              fill="none" stroke="url(#mk)" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Mindsence</span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Navigation principale">
+      <a href="#expertises">Expertises</a>
+      <a href="#approche">Approche</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#references">Références</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Choix de la langue">
+        <a href="/" aria-current="true" hreflang="fr">FR</a>
+        <a href="/en/" hreflang="en">EN</a>
+      </div>
+      <a class="btn btn--primary btn--sm" href="#contact">Prendre contact</a>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================ HÉROS ============================ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Conseil en ingénierie · Dispositifs médicaux</p>
+          <h1 id="hero-title">De la conception à la mise sur le marché de vos <em>dispositifs médicaux</em>.</h1>
+          <p class="hero-lead">
+            Mindsence accompagne les fabricants et les start-up de la medtech sur l'ensemble
+            du cycle de vie produit : ingénierie de conception, conformité au règlement
+            européen, stratégie industrielle et intégration de l'intelligence artificielle.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn--primary" href="#contact">
+              Discuter de votre projet
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#expertises">Voir les expertises</a>
+          </div>
+          <ul class="hero-meta">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Intervention en France et en Europe
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Missions au forfait ou en régie
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Français · Anglais · Italien
+            </li>
+          </ul>
+        </div>
+
+        <aside class="spec-card" aria-label="Référentiels de travail">
+          <h2>Référentiels de travail</h2>
+          <ul class="spec-list">
+            <li><strong>Règlement (UE) 2017/745</strong><span>MDR</span></li>
+            <li><strong>ISO 13485</strong><span>Système qualité</span></li>
+            <li><strong>ISO 14971</strong><span>Gestion des risques</span></li>
+            <li><strong>IEC 62304</strong><span>Logiciel médical</span></li>
+            <li><strong>IEC 62366-1</strong><span>Aptitude à l'utilisation</span></li>
+            <li><strong>Règlement (UE) 2024/1689</strong><span>AI Act</span></li>
+          </ul>
+          <p class="spec-foot">
+            <span class="dot" aria-hidden="true"></span>
+            Disponible pour de nouvelles missions
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CONFIANCE ============================ -->
+  <div class="trust">
+    <div class="wrap">
+      <div class="trust-inner">
+        <span class="trust-label">Ils m'ont fait confiance</span>
+        <!--
+          LOGO CLIENT : dépose le fichier dans assets/img/clients/zimmer-biomet.svg
+          puis remplace le <span class="ref-name"> ci-dessous par :
+          <img src="assets/img/clients/zimmer-biomet.svg" alt="Zimmer Biomet">
+          ⚠ N'ajoute le logo qu'une fois l'autorisation écrite d'usage de marque obtenue.
+        -->
+        <span class="client-logo">Zimmer Biomet</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ EXPERTISES ============================ -->
+  <section id="expertises" aria-labelledby="expertises-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Expertises</p>
+        <h2 id="expertises-title">Quatre domaines d'intervention</h2>
+        <p>
+          Une même exigence : transformer une contrainte technique ou réglementaire
+          en décision claire, documentée et défendable devant un organisme notifié.
+        </p>
+      </div>
+
+      <div class="cards">
+
+        <article class="card" data-reveal>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9L12 2z"/><path d="M12 20v-9M4 6.5l8 4.5 8-4.5"/></svg>
+          </div>
+          <h3>Conseil en ingénierie</h3>
+          <p>Concevoir, développer et industrialiser un dispositif médical, du concept au transfert en production.</p>
+          <ul class="card-list">
+            <li>Conception et développement sous design control</li>
+            <li>Vérification &amp; validation, plans d'essais</li>
+            <li>Gestion des risques ISO 14971</li>
+            <li>Industrialisation et transfert en production</li>
+            <li>Choix des matériaux et des procédés</li>
+          </ul>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>
+          </div>
+          <h3>Conformité réglementaire</h3>
+          <p>Construire et défendre un dossier technique conforme au règlement européen sur les dispositifs médicaux.</p>
+          <ul class="card-list">
+            <li>Documentation technique MDR 2017/745</li>
+            <li>Mise en place et maintien de l'ISO 13485</li>
+            <li>Classification, marquage CE, revendications</li>
+            <li>Préparation aux audits et organismes notifiés</li>
+            <li>Surveillance après commercialisation (PMS, PMCF)</li>
+          </ul>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3.5 3.5L21 6"/></svg>
+          </div>
+          <h3>Stratégie</h3>
+          <p>Éclairer les arbitrages produit, industriels et réglementaires qui engagent l'entreprise sur plusieurs années.</p>
+          <ul class="card-list">
+            <li>Feuille de route produit et portefeuille projets</li>
+            <li>Stratégie d'accès au marché européen</li>
+            <li>Structuration de la fonction R&amp;D</li>
+            <li>Due diligence technique et réglementaire</li>
+            <li>Arbitrages make or buy, choix de sous-traitants</li>
+          </ul>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+          </div>
+          <h3>Implémentation de solutions IA</h3>
+          <p>Passer de l'expérimentation à un usage industriel de l'intelligence artificielle, sans angle mort réglementaire.</p>
+          <ul class="card-list">
+            <li>Cadrage des cas d'usage et étude de faisabilité</li>
+            <li>Prototypage puis mise en production</li>
+            <li>Automatisation des processus qualité et documentaires</li>
+            <li>IA embarquée dans un dispositif : IEC 62304, données cliniques</li>
+            <li>Conformité AI Act et articulation avec le MDR</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ APPROCHE ============================ -->
+  <section id="approche" class="section--soft" aria-labelledby="approche-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Approche</p>
+        <h2 id="approche-title">Une méthode en trois temps</h2>
+        <p>Chaque mission commence par un cadrage court et gratuit. Vous savez dès le départ ce qui sera livré, quand, et à quel coût.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step" data-reveal>
+          <h3>Cadrage</h3>
+          <p>Un échange d'une heure pour qualifier le besoin, identifier les risques techniques et réglementaires, puis une proposition écrite avec périmètre, livrables et calendrier.</p>
+        </article>
+        <article class="step" data-reveal>
+          <h3>Exécution</h3>
+          <p>Intervention directe dans vos équipes ou en autonomie, avec un point d'avancement régulier. Les livrables sont conçus pour entrer tels quels dans votre système documentaire.</p>
+        </article>
+        <article class="step" data-reveal>
+          <h3>Transfert</h3>
+          <p>Rien ne reste dans ma tête : documentation, formation des équipes et transmission des méthodes, pour que vous soyez autonome à la fin de la mission.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ À PROPOS ============================ -->
+  <section id="a-propos" aria-labelledby="apropos-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">À propos</p>
+        <h2 id="apropos-title">Qui est derrière Mindsence</h2>
+      </div>
+
+      <div class="about-grid">
+        <!--
+          PHOTO : dépose ton portrait dans assets/img/portrait.jpg (format 4:5, ~800×1000 px)
+          puis remplace tout le bloc .portrait-placeholder par :
+          <img src="assets/img/portrait.jpg" alt="Riccardo Donati, fondateur de Mindsence">
+        -->
+        <figure class="portrait" data-reveal style="margin:0">
+          <div class="portrait-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Emplacement du portrait<br>assets/img/portrait.jpg
+          </div>
+        </figure>
+
+        <div data-reveal>
+          <div class="about-name">
+            <h3>Riccardo Donati</h3>
+            <span>Fondateur &amp; consultant</span>
+          </div>
+
+          <p>
+            <span class="todo">[À COMPLÉTER — ton parcours en 3 phrases : formation d'ingénieur (école, spécialité),
+            les entreprises où tu es passé, les types de dispositifs sur lesquels tu as travaillé.]</span>
+          </p>
+          <p>
+            <span class="todo">[À COMPLÉTER — pourquoi tu as créé Mindsence : le constat que tu fais sur le marché,
+            ce que tu apportes que les grands cabinets n'apportent pas.]</span>
+          </p>
+          <p>
+            J'ai fondé Mindsence pour mettre cette expérience au service des fabricants de dispositifs
+            médicaux, avec un principe simple : un interlocuteur unique, qui comprend autant le produit
+            que le dossier réglementaire.
+          </p>
+
+          <dl class="facts">
+            <div>
+              <dt><span class="todo">X</span>&nbsp;ans</dt>
+              <dd>d'expérience en dispositifs médicaux</dd>
+            </div>
+            <div>
+              <dt>Orthopédie</dt>
+              <dd>et implants — domaine de spécialité</dd>
+            </div>
+            <div>
+              <dt>3 langues</dt>
+              <dd>français, anglais, italien</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ RÉFÉRENCES ============================ -->
+  <section id="references" class="section--soft" aria-labelledby="references-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Références</p>
+        <h2 id="references-title">Missions réalisées</h2>
+      </div>
+
+      <article class="ref-card" data-reveal>
+        <div class="ref-brand">
+          <!-- Remplacer le texte par <img src="assets/img/clients/zimmer-biomet.svg" alt="Zimmer Biomet">
+               une fois l'autorisation d'usage de marque obtenue. -->
+          <div class="ref-logo">
+            <div>
+              <span class="ref-name">Zimmer Biomet</span>
+              <small>Orthopédie · Groupe international</small>
+            </div>
+          </div>
+          <ul class="ref-tags">
+            <li class="tag">Ingénierie</li>
+            <li class="tag">Réglementaire</li>
+            <li class="tag">Implants</li>
+          </ul>
+        </div>
+
+        <div class="ref-body">
+          <h3>Accompagnement d'un leader mondial de l'orthopédie</h3>
+          <p>
+            <span class="todo">[À COMPLÉTER — décris la mission en 4 à 6 lignes : contexte, ce que tu as fait
+            concrètement, et le résultat obtenu. Reste au niveau de ce que ton accord de confidentialité
+            autorise : pas de nom de projet interne, pas de chiffre confidentiel, pas de détail technique
+            non public. Exemple de formulation : « Contribution au développement d'une gamme d'implants
+            orthopédiques : rédaction de la documentation technique MDR, gestion des risques ISO 14971
+            et support aux activités de vérification. »]</span>
+          </p>
+          <p class="ref-note">
+            Les missions sont réalisées dans le respect des accords de confidentialité conclus avec
+            chaque client. Les noms de marque cités appartiennent à leurs propriétaires respectifs.
+            D'autres références peuvent être communiquées sur demande.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================ CONTACT ============================ -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Parlons de votre projet</h2>
+        <p>Décrivez votre besoin en quelques lignes : je vous réponds sous un jour ouvré et nous fixons un premier échange, sans engagement.</p>
+      </div>
+
+      <div class="contact-grid">
+        <ul class="contact-info" data-reveal>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg>
+            <div>
+              <strong>E-mail</strong>
+              <a href="mailto:contact@mindsence.fr">contact@mindsence.fr</a>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 10-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <div>
+              <strong>Adresse</strong>
+              <span>60 rue François 1er, 75008 Paris</span>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M12 17v-4a2.5 2.5 0 015 0v4"/></svg>
+            <div>
+              <strong>LinkedIn</strong>
+              <!-- TODO : remplacer par l'URL de ton profil -->
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Profil LinkedIn</a>
+            </div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div>
+              <strong>Délai de réponse</strong>
+              <span>Sous un jour ouvré</span>
+            </div>
+          </li>
+        </ul>
+
+        <form class="form" id="contact-form" data-lang="fr" data-reveal>
+          <!-- Champ leurre anti-robots : ne pas supprimer -->
+          <div class="hp" aria-hidden="true">
+            <label for="_gotcha">Ne pas remplir</label>
+            <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Nom <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Prénom Nom">
+            </div>
+            <div class="field">
+              <label for="company">Société</label>
+              <input type="text" id="company" name="company" autocomplete="organization" placeholder="Nom de votre société">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail professionnel <span class="req" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="vous@societe.com">
+          </div>
+
+          <div class="field">
+            <label for="subject">Votre besoin</label>
+            <select id="subject" name="subject">
+              <option value="Conseil en ingénierie">Conseil en ingénierie</option>
+              <option value="Conformité réglementaire">Conformité réglementaire</option>
+              <option value="Stratégie">Stratégie</option>
+              <option value="Implémentation de solutions IA">Implémentation de solutions IA</option>
+              <option value="Autre">Autre / je ne sais pas encore</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required placeholder="Décrivez brièvement votre projet, son stade d'avancement et votre échéance."></textarea>
+          </div>
+
+          <div class="consent">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">
+              J'accepte que les informations transmises soient utilisées pour répondre à ma demande,
+              conformément à la <a href="mentions-legales.html#donnees">politique de confidentialité</a>.
+            </label>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="submit">Envoyer le message</button>
+          <p class="form-note">Aucun cookie, aucun traceur, aucune revente de données.</p>
+          <div class="form-status" id="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================ PIED DE PAGE ============================ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" aria-label="Mindsence, accueil">
+          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+            <path d="M24 100 V47 C24 28 47 24 55 42 L60 54 L65 42 C73 24 96 28 96 47 V100"
+                  fill="none" stroke="#4FD1C5" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Mindsence</span>
+        </a>
+        <p class="footer-about">
+          Conseil en ingénierie des dispositifs médicaux, conformité réglementaire,
+          stratégie et implémentation de solutions d'intelligence artificielle.
+        </p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <nav aria-label="Navigation du pied de page">
+          <a href="#expertises">Expertises</a>
+          <a href="#approche">Approche</a>
+          <a href="#a-propos">À propos</a>
+          <a href="#references">Références</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div>
+        <h4>Société</h4>
+        <address>
+          Mindsence — SASU<br>
+          60 rue François 1er<br>
+          75008 Paris, France<br>
+          RCS Paris 942 689 696<br>
+          <a href="mailto:contact@mindsence.fr">contact@mindsence.fr</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Mindsence. Tous droits réservés.</span>
+      <div class="footer-legal-links">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="mentions-legales.html#donnees">Données personnelles</a>
+        <a href="/en/">English</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
