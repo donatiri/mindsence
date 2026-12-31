@@ -16,6 +16,10 @@ const CONFIG = {
     lisbonne: {
       name: { fr: 'Lisbonne', en: 'Lisbon', it: 'Lisbona', pt: 'Lisboa' }, town: 'Lisboa',
       center: [38.7135, -9.1394], zoom: 13, bounds: [[38.68, -9.24], [38.81, -9.08]], places: 'data/places-lisbonne.json', map: 'data/basemap-lisbonne.json'
+    },
+    bologne: {
+      name: { fr: 'Bologne', en: 'Bologna', it: 'Bologna', pt: 'Bolonha' }, town: 'Bologna',
+      center: [44.4938, 11.3430], zoom: 13, bounds: [[44.41, 11.22], [44.57, 11.45]], places: 'data/places-bologne.json', map: 'data/basemap-bologne.json'
     }
   }
 };

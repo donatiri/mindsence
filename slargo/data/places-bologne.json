@@ -1,0 +1,2145 @@
+[
+ {
+  "id": "parco-dei-noci",
+  "name": "Parco dei Noci",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.50893,
+  "lon": 11.289,
+  "address": "Via del Greto",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-dei-noci"
+ },
+ {
+  "id": "parco-nicholas-green",
+  "name": "Parco Nicholas Green",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.4968,
+  "lon": 11.30078,
+  "address": "Via della Certosa 32",
+  "has": [
+   "play",
+   "garden"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-nicholas-green"
+ },
+ {
+  "id": "parco-pierangelo-bertoli",
+  "name": "Parco Pierangelo Bertoli",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.51372,
+  "lon": 11.28765,
+  "address": "Via del Triumvirato 16",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-pierangelo-bertoli"
+ },
+ {
+  "id": "parco-delle-querce",
+  "name": "Parco delle Querce",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.50791,
+  "lon": 11.2775,
+  "address": "Via Galeazza 55",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-delle-querce"
+ },
+ {
+  "id": "parco-delle-artiste",
+  "name": "Parco delle Artiste",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.49712,
+  "lon": 11.27982,
+  "address": "Via Vighi 43",
+  "has": [
+   "play",
+   "wc"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-artiste"
+ },
+ {
+  "id": "parco-delcisa-gallarani",
+  "name": "Parco Delcisa Gallarani",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.49845,
+  "lon": 11.29124,
+  "address": "Piazza Lino Gucci 12/4",
+  "has": [
+   "play",
+   "water"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-gallarani"
+ },
+ {
+  "id": "giardino-del-ghisello",
+  "name": "Giardino del Ghisello",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.49185,
+  "lon": 11.30087,
+  "address": "Via Claudio Treves",
+  "has": [
+   "play",
+   "water"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-del-ghisello"
+ },
+ {
+  "id": "parco-orlando-sirola",
+  "name": "Parco Orlando Sirola",
+  "kind": "green",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.51269,
+  "lon": 11.30041,
+  "address": "Via Agucchi 121/14",
+  "has": [
+   "play",
+   "water"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-sirola-centro-agucchi"
+ },
+ {
+  "id": "parco-di-villa-angeletti",
+  "name": "Parco di Villa Angeletti",
+  "kind": "green",
+  "commune": "Navile",
+  "lat": 44.51122,
+  "lon": 11.33217,
+  "address": "Via de' Carracci 65",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-villa-angeletti"
+ },
+ {
+  "id": "parco-delle-caserme-rosse",
+  "name": "Parco delle Caserme Rosse",
+  "kind": "green",
+  "commune": "Navile",
+  "lat": 44.52608,
+  "lon": 11.35123,
+  "address": "Via di Corticella 147",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-caserme-rosse"
+ },
+ {
+  "id": "giardino-carlo-broschi-farinelli",
+  "name": "Giardino Carlo Broschi Farinelli",
+  "kind": "green",
+  "commune": "Navile",
+  "lat": 44.52055,
+  "lon": 11.32766,
+  "address": "Via Vasco de Gama",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-farinelli"
+ },
+ {
+  "id": "parco-lunetta-mariotti",
+  "name": "Parco Lunetta Mariotti",
+  "kind": "green",
+  "commune": "Navile",
+  "lat": 44.51447,
+  "lon": 11.33177,
+  "address": "Via della Beverara 41",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-lunetta-mariotti"
+ },
+ {
+  "id": "parco-dei-giardini-ca-bura",
+  "name": "Parco dei Giardini (Ca' Bura)",
+  "kind": "green",
+  "commune": "Navile",
+  "lat": 44.5389,
+  "lon": 11.35335,
+  "address": "Via dell'Arcoveggio 59/8",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-dei-giardini"
+ },
+ {
+  "id": "parco-di-villa-torchi",
+  "name": "Parco di Villa Torchi",
+  "kind": "green",
+  "commune": "Navile",
+  "lat": 44.54466,
+  "lon": 11.35781,
+  "address": "Via Colombarola",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-villa-torchi"
+ },
+ {
+  "id": "giardino-virginia-woolf",
+  "name": "Giardino Virginia Woolf",
+  "kind": "green",
+  "commune": "Navile",
+  "lat": 44.52913,
+  "lon": 11.34486,
+  "address": "Via dell'Arcoveggio 64/6",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-virginia-woolf"
+ },
+ {
+  "id": "parco-di-san-pellegrino",
+  "name": "Parco di San Pellegrino",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.4818,
+  "lon": 11.30933,
+  "address": "Via di Casaglia 36",
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-san-pellegrino"
+ },
+ {
+  "id": "parco-baden-powell",
+  "name": "Parco Baden-Powell",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.48991,
+  "lon": 11.30125,
+  "address": "Via Don Sturzo",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-baden-powell"
+ },
+ {
+  "id": "parco-di-villa-spada",
+  "name": "Parco di Villa Spada",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.48781,
+  "lon": 11.31388,
+  "address": "Via di Casaglia 3",
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-villa-spada"
+ },
+ {
+  "id": "parco-di-villa-delle-rose",
+  "name": "Parco di Villa delle Rose",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.48956,
+  "lon": 11.31413,
+  "address": "Via Saragozza 232",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-villa-delle-rose"
+ },
+ {
+  "id": "giardino-del-velodromo",
+  "name": "Giardino del Velodromo",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.50052,
+  "lon": 11.3142,
+  "address": "Via Pasubio",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-velodromo"
+ },
+ {
+  "id": "parco-11-settembre-2001",
+  "name": "Parco 11 Settembre 2001",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49959,
+  "lon": 11.33673,
+  "address": "Via Riva di Reno 76",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "note": "boSept11",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/area-sgambatura-cani/parco-11-settembre-2001"
+ },
+ {
+  "id": "giardino-del-cavaticcio",
+  "name": "Giardino del Cavaticcio",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.50223,
+  "lon": 11.33649,
+  "address": "Via del Porto",
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-del-cavaticcio"
+ },
+ {
+  "id": "giardino-di-villa-cassarini",
+  "name": "Giardino di Villa Cassarini",
+  "kind": "green",
+  "commune": "Porto-Saragozza",
+  "lat": 44.4896,
+  "lon": 11.3292,
+  "address": "Viale Aldini",
+  "hours": "{m4}–{m9} 6:00–24:00 · {m10}–{m3} 7:00–18:00",
+  "has": [
+   "play",
+   "water",
+   "wc"
+  ],
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-villa-cassarini"
+ },
+ {
+  "id": "parco-pier-paolo-pasolini",
+  "name": "Parco Pier Paolo Pasolini",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.51334,
+  "lon": 11.39255,
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-pasolini"
+ },
+ {
+  "id": "parco-vincenzo-tanara",
+  "name": "Parco Vincenzo Tanara",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50094,
+  "lon": 11.39212,
+  "address": "Via Weber",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/area-sgambatura-cani/parco-vincenzo-tanara"
+ },
+ {
+  "id": "parco-san-donnino",
+  "name": "Parco San Donnino",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50885,
+  "lon": 11.37457,
+  "address": "Via San Donato",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-san-donnino"
+ },
+ {
+  "id": "parco-dell-arboreto",
+  "name": "Parco dell'Arboreto",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.5078,
+  "lon": 11.3853,
+  "address": "Via del Pilastro 5",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-arboreto"
+ },
+ {
+  "id": "giardino-penelope-veronesi",
+  "name": "Giardino Penelope Veronesi",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50859,
+  "lon": 11.38791,
+  "address": "Via del Pilastro 6/4",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-penelope-veronesi"
+ },
+ {
+  "id": "giardino-madri-costituenti",
+  "name": "Giardino Madri Costituenti",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.49106,
+  "lon": 11.39715,
+  "address": "Via Tommaso Martelli",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-madri-costituenti"
+ },
+ {
+  "id": "giardino-luciano-bergonzini",
+  "name": "Giardino Luciano Bergonzini",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.49511,
+  "lon": 11.39841,
+  "address": "Via Enrico Mattei",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-luciano-bergonzini"
+ },
+ {
+  "id": "giardino-davide-penazzi",
+  "name": "Giardino Davide Penazzi",
+  "kind": "green",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50066,
+  "lon": 11.36664,
+  "address": "Via della Torretta 12",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-davide-penazzi"
+ },
+ {
+  "id": "giardini-margherita",
+  "name": "Giardini Margherita",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.48266,
+  "lon": 11.35253,
+  "address": "Viale Gozzadini",
+  "hours": "always",
+  "has": [
+   "play",
+   "water"
+  ],
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardini-margherita"
+ },
+ {
+  "id": "parco-della-montagnola",
+  "name": "Parco della Montagnola",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.50195,
+  "lon": 11.34627,
+  "address": "Via Irnerio 2/3",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/area-sgambatura-cani/parco-della-montagnola"
+ },
+ {
+  "id": "parco-cavaioni",
+  "name": "Parco Cavaioni",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.4435,
+  "lon": 11.3026,
+  "address": "Via Cavaioni 1",
+  "hours": "always",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-cavaioni"
+ },
+ {
+  "id": "parco-dei-calanchi-di-sabbiuno",
+  "name": "Parco dei Calanchi di Sabbiuno",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.42226,
+  "lon": 11.31623,
+  "address": "Via di Sabbiuno",
+  "hours": "always",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-di-sabbiuno"
+ },
+ {
+  "id": "parco-di-villa-ghigi",
+  "name": "Parco di Villa Ghigi",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.47637,
+  "lon": 11.32668,
+  "address": "Via San Mamolo 105",
+  "has": [
+   "picnic"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-villa-ghigi"
+ },
+ {
+  "id": "parco-di-forte-bandiera",
+  "name": "Parco di Forte Bandiera",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.45385,
+  "lon": 11.34643,
+  "address": "Via Monte Donato 13",
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-forte-bandiera"
+ },
+ {
+  "id": "giardino-lunetta-gamberini",
+  "name": "Giardino Lunetta Gamberini",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.48046,
+  "lon": 11.37222,
+  "address": "Via degli Orti 60",
+  "hours": "{m10}–{m3} 7:00–20:00 · {m4}–{m9} 6:00–24:00",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/area-sgambatura-cani/giardino-lunetta-gamberini"
+ },
+ {
+  "id": "parco-oliviero-olivo",
+  "name": "Parco Oliviero Olivo",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.47449,
+  "lon": 11.36554,
+  "address": "Via Murri 148",
+  "hours": "always",
+  "has": [
+   "water",
+   "wc"
+  ],
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-oliviero-olivo"
+ },
+ {
+  "id": "parco-di-san-michele-in-bosco",
+  "name": "Parco di San Michele in Bosco",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.48274,
+  "lon": 11.3421,
+  "address": "Via Pupilli 1",
+  "hours": "5:30–23:00",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-san-michele-in-bosco"
+ },
+ {
+  "id": "giardino-lavinia-fontana",
+  "name": "Giardino Lavinia Fontana",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.48822,
+  "lon": 11.3558,
+  "address": "Via del Piombo 5",
+  "has": [
+   "play",
+   "water",
+   "wc"
+  ],
+  "note": "boFontana",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-lavinia-fontana"
+ },
+ {
+  "id": "giardino-del-guasto",
+  "name": "Giardino del Guasto",
+  "kind": "green",
+  "commune": "Santo Stefano",
+  "lat": 44.49736,
+  "lon": 11.3502,
+  "address": "Largo Respighi",
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-del-guasto"
+ },
+ {
+  "id": "parco-del-paleotto",
+  "name": "Parco del Paleotto",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.44787,
+  "lon": 11.35432,
+  "address": "Via del Paleotto",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-del-paleotto"
+ },
+ {
+  "id": "parco-dei-cedri",
+  "name": "Parco dei Cedri",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.47049,
+  "lon": 11.39764,
+  "address": "Via Cracovia",
+  "has": [
+   "play",
+   "water"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-dei-cedri-lungosavena"
+ },
+ {
+  "id": "parco-di-villa-mazzacorati",
+  "name": "Parco di Villa Mazzacorati",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.47016,
+  "lon": 11.3709,
+  "address": "Via Toscana 19",
+  "has": [
+   "play",
+   "water"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-villa-mazzacorati"
+ },
+ {
+  "id": "giardino-vittime-della-uno-bianca",
+  "name": "Giardino Vittime della Uno Bianca",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.48696,
+  "lon": 11.38508,
+  "address": "Via Populonia",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-vittime-uno-bianca"
+ },
+ {
+  "id": "giardino-giuseppe-impastato",
+  "name": "Giardino Giuseppe Impastato",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.48035,
+  "lon": 11.39415,
+  "address": "Via Due Madonne",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-giuseppe-impastato"
+ },
+ {
+  "id": "giardino-dino-sarti",
+  "name": "Giardino Dino Sarti",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.48403,
+  "lon": 11.39091,
+  "address": "Via Carlo Marx",
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-dino-sarti"
+ },
+ {
+  "id": "parco-corrado-alvaro",
+  "name": "Parco Corrado Alvaro",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.46162,
+  "lon": 11.37802,
+  "address": "Via Alberto Mario",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-corrado-alvaro"
+ },
+ {
+  "id": "giardino-europa-unita",
+  "name": "Giardino Europa Unita",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.47342,
+  "lon": 11.39084,
+  "address": "Via Faenza",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-europa-unita"
+ },
+ {
+  "id": "giardino-antonio-landriscina",
+  "name": "Giardino Antonio Landriscina",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.46914,
+  "lon": 11.37939,
+  "address": "Via Gubellini",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-landriscina"
+ },
+ {
+  "id": "parco-anders",
+  "name": "Parco Anders",
+  "kind": "green",
+  "commune": "Savena",
+  "lat": 44.48469,
+  "lon": 11.3798,
+  "address": "Viale Felsina",
+  "has": [
+   "play"
+  ],
+  "note": "boPark",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/parco-anders"
+ },
+ {
+  "id": "piazza-maggiore",
+  "name": "Piazza Maggiore",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49367,
+  "lon": 11.34309,
+  "hours": "always",
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-maggiore"
+ },
+ {
+  "id": "piazza-santo-stefano",
+  "name": "Piazza Santo Stefano",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49233,
+  "lon": 11.34822,
+  "hours": "always",
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-santo-stefano"
+ },
+ {
+  "id": "piazza-verdi",
+  "name": "Piazza Verdi",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49616,
+  "lon": 11.35087,
+  "hours": "always",
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-verdi"
+ },
+ {
+  "id": "piazza-galvani",
+  "name": "Piazza Galvani",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49181,
+  "lon": 11.34309,
+  "hours": "always",
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-galvani"
+ },
+ {
+  "id": "piazza-aldrovandi",
+  "name": "Piazza Aldrovandi",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49321,
+  "lon": 11.35178,
+  "hours": "always",
+  "market": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-aldrovandi"
+ },
+ {
+  "id": "piazza-san-martino",
+  "name": "Piazza San Martino",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49679,
+  "lon": 11.34635,
+  "hours": "always",
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-san-martino"
+ },
+ {
+  "id": "piazza-viii-agosto",
+  "name": "Piazza VIII Agosto",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.50033,
+  "lon": 11.34532,
+  "hours": "always",
+  "market": [
+   5,
+   6
+  ],
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-viii-agosto"
+ },
+ {
+  "id": "piazza-san-francesco",
+  "name": "Piazza San Francesco",
+  "kind": "square",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49481,
+  "lon": 11.33498,
+  "hours": "always",
+  "market": [
+   2
+  ],
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-piazza-san-francesco"
+ },
+ {
+  "id": "piazza-san-domenico",
+  "name": "Piazza San Domenico",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49,
+  "lon": 11.3443,
+  "hours": "always",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-san-domenico"
+ },
+ {
+  "id": "piazza-minghetti",
+  "name": "Piazza Minghetti",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49182,
+  "lon": 11.34533,
+  "hours": "always",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-piazza-minghetti"
+ },
+ {
+  "id": "piazza-cavour",
+  "name": "Piazza Cavour",
+  "kind": "square",
+  "commune": "Santo Stefano",
+  "lat": 44.49094,
+  "lon": 11.34393,
+  "hours": "always",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-piazza-cavour"
+ },
+ {
+  "id": "piazza-lucio-dalla",
+  "name": "Piazza Lucio Dalla",
+  "kind": "square",
+  "commune": "Navile",
+  "lat": 44.51083,
+  "lon": 11.33996,
+  "hours": "always",
+  "market": [
+   4
+  ],
+  "note": "boDalla",
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/piazza-lucio-dalla"
+ },
+ {
+  "id": "piazza-dell-unita",
+  "name": "Piazza dell'Unità",
+  "kind": "square",
+  "commune": "Navile",
+  "lat": 44.51149,
+  "lon": 11.3471,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/parchi-giardini-aree-verdi/giardino-piazza-unita"
+ },
+ {
+  "id": "piazza-dei-colori",
+  "name": "Piazza dei Colori",
+  "kind": "square",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.49305,
+  "lon": 11.39744,
+  "hours": "always",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/piazza-dei-colori"
+ },
+ {
+  "id": "cortile-di-palazzo-d-accursio",
+  "name": "Cortile di Palazzo d'Accursio",
+  "kind": "square",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49395,
+  "lon": 11.34243,
+  "address": "Piazza Maggiore 6",
+  "hours": "{1}–{5} 7:00–19:00 · {6} {7} 9:00–19:00",
+  "has": [
+   "water",
+   "wc"
+  ],
+  "note": "boAccursio",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/cortile-palazzo-accursio"
+ },
+ {
+  "id": "sport-giardino-del-ghisello",
+  "name": "Giardino del Ghisello",
+  "kind": "sport",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.49048,
+  "lon": 11.2971,
+  "note": "boGhisello",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "pingpong",
+   "ball",
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-giardino-dei-bambu",
+  "name": "Giardino dei Bambù",
+  "kind": "sport",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.50242,
+  "lon": 11.28156,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-dei-noci",
+  "name": "Parco dei Noci",
+  "kind": "sport",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.50864,
+  "lon": 11.28884,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-otello-colli",
+  "name": "Giardino Otello Colli",
+  "kind": "sport",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.52096,
+  "lon": 11.29771,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-di-via-della-birra",
+  "name": "Parco di via della Birra",
+  "kind": "sport",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.52208,
+  "lon": 11.2919,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-popieluszko",
+  "name": "Giardino Popieluszko",
+  "kind": "sport",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.52211,
+  "lon": 11.26409,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-giardino-funakoshi",
+  "name": "Giardino Funakoshi",
+  "kind": "sport",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.5008,
+  "lon": 11.3014,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-giardino-trombetti",
+  "name": "Giardino Trombetti",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.50853,
+  "lon": 11.35333,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-piazza-dell-unita",
+  "name": "Piazza dell'Unità",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.51153,
+  "lon": 11.34711,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-vittime-del-2-agosto",
+  "name": "Giardino Vittime del 2 Agosto",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.51177,
+  "lon": 11.33948,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-zucca",
+  "name": "Parco Zucca",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.51271,
+  "lon": 11.35153,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-giardino-donatori-di-sangue",
+  "name": "Giardino Donatori di Sangue",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.51579,
+  "lon": 11.3412,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-louis-braille",
+  "name": "Giardino Louis Braille",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.52219,
+  "lon": 11.31486,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-giardino-primo-zecchi",
+  "name": "Giardino Primo Zecchi",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.53357,
+  "lon": 11.31992,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-nilde-iotti",
+  "name": "Giardino Nilde Iotti",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.53429,
+  "lon": 11.351,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-3-ottobre-2013",
+  "name": "Giardino 3 Ottobre 2013",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.53499,
+  "lon": 11.35267,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-parco-dei-giardini-ca-bura",
+  "name": "Parco dei Giardini (Ca' Bura)",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.53874,
+  "lon": 11.35349,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-di-villa-torchi",
+  "name": "Parco di Villa Torchi",
+  "kind": "sport",
+  "commune": "Navile",
+  "lat": 44.54457,
+  "lon": 11.35774,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-il-melone-meloncello",
+  "name": "Il Melone, Meloncello",
+  "kind": "sport",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49069,
+  "lon": 11.31092,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-decorato-al-valore-civile",
+  "name": "Giardino Decorato al Valore Civile",
+  "kind": "sport",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49959,
+  "lon": 11.33081,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-emanuele-petri",
+  "name": "Giardino Emanuele Petri",
+  "kind": "sport",
+  "commune": "Porto-Saragozza",
+  "lat": 44.48512,
+  "lon": 11.31606,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-graziella-fava",
+  "name": "Giardino Graziella Fava",
+  "kind": "sport",
+  "commune": "Porto-Saragozza",
+  "lat": 44.50434,
+  "lon": 11.33803,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-giovanni-joe-cassano",
+  "name": "Giardino Giovanni Joe Cassano",
+  "kind": "sport",
+  "commune": "Porto-Saragozza",
+  "lat": 44.50282,
+  "lon": 11.32619,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-luciano-bergonzini",
+  "name": "Giardino Luciano Bergonzini",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.4951,
+  "lon": 11.39801,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-norma-cossetto",
+  "name": "Giardino Norma Cossetto",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.49257,
+  "lon": 11.38939,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-dello-spiraglio",
+  "name": "Parco dello Spiraglio",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.4986,
+  "lon": 11.38818,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-davide-penazzi",
+  "name": "Giardino Davide Penazzi",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50054,
+  "lon": 11.36574,
+  "address": "Via della Torretta 12/5",
+  "note": "boPenazzi",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/spazi-sportivi/complesso-sportivo-campo-savena-penazzi-playground-basket",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-tanara",
+  "name": "Parco Tanara",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50185,
+  "lon": 11.39139,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-gino-cervi",
+  "name": "Giardino Gino Cervi",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50344,
+  "lon": 11.37271,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-don-bosco",
+  "name": "Parco Don Bosco",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50715,
+  "lon": 11.36342,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parco-dell-arboreto",
+  "name": "Parco dell'Arboreto",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.50777,
+  "lon": 11.3844,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parco-san-donnino",
+  "name": "Parco San Donnino",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.51008,
+  "lon": 11.37351,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-mitilini-moneta-stefanini",
+  "name": "Parco Mitilini, Moneta, Stefanini",
+  "kind": "sport",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.51083,
+  "lon": 11.39514,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-cavaioni",
+  "name": "Parco Cavaioni",
+  "kind": "sport",
+  "commune": "Santo Stefano",
+  "lat": 44.44394,
+  "lon": 11.30284,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-campi-bernardi",
+  "name": "Campi Bernardi",
+  "kind": "sport",
+  "commune": "Santo Stefano",
+  "lat": 44.47705,
+  "lon": 11.37368,
+  "address": "Via degli Orti 60",
+  "hours": "{m10}–{m3} 7:00–20:00 · {m4}–{m9} 7:00–24:00",
+  "note": "boBernardi",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/spazi-sportivi/bernardi-pallacanestro-allaperto",
+  "types": [
+   "pingpong",
+   "ball",
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-lunetta-gamberini",
+  "name": "Lunetta Gamberini",
+  "kind": "sport",
+  "commune": "Santo Stefano",
+  "lat": 44.48006,
+  "lon": 11.37373,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardini-margherita",
+  "name": "Giardini Margherita",
+  "kind": "sport",
+  "commune": "Santo Stefano",
+  "lat": 44.4826,
+  "lon": 11.35146,
+  "address": "Viale Drusiani 2",
+  "hours": "{1}–{6} 9:00–23:00",
+  "note": "boMargherita",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/spazi-sportivi/playground-basket-giardini-margherita",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-lavinia-fontana",
+  "name": "Giardino Lavinia Fontana",
+  "kind": "sport",
+  "commune": "Santo Stefano",
+  "lat": 44.48776,
+  "lon": 11.35521,
+  "note": "boFontana",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness",
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-giardino-marco-walter-battacchi",
+  "name": "Giardino Marco Walter Battacchi",
+  "kind": "sport",
+  "commune": "Savena",
+  "lat": 44.45733,
+  "lon": 11.37055,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-landriscina",
+  "name": "Giardino Landriscina",
+  "kind": "sport",
+  "commune": "Savena",
+  "lat": 44.46904,
+  "lon": 11.37998,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parco-dei-cedri",
+  "name": "Parco dei Cedri",
+  "kind": "sport",
+  "commune": "Savena",
+  "lat": 44.47053,
+  "lon": 11.39763,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-giardino-europa-unita",
+  "name": "Giardino Europa Unita",
+  "kind": "sport",
+  "commune": "Savena",
+  "lat": 44.47389,
+  "lon": 11.39104,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-dino-sarti",
+  "name": "Giardino Dino Sarti",
+  "kind": "sport",
+  "commune": "Savena",
+  "lat": 44.48337,
+  "lon": 11.3906,
+  "note": "boOsm",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-giardino-vittime-della-uno-bianca",
+  "name": "Giardino Vittime della Uno Bianca",
+  "kind": "sport",
+  "commune": "Savena",
+  "lat": 44.48678,
+  "lon": 11.38406,
+  "note": "boCity",
+  "source": "https://opendata.comune.bologna.it/explore/dataset/attrezzature_ludiche_ginniche_sportive/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "orto-botanico",
+  "name": "Orto Botanico",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49981,
+  "lon": 11.35279,
+  "address": "Via Irnerio 42",
+  "hours": "{m10}–{m3} {2}–{7} 9:00–15:00 · {m4}–{m9} {2}–{7} 10:00–18:00",
+  "note": "boOrto",
+  "source": "https://sma.unibo.it/it/il-sistema-museale/orto-botanico-ed-erbario/orto-botanico-ed-erbario",
+  "types": [
+   "museums",
+   "sites"
+  ]
+ },
+ {
+  "id": "collezione-di-zoologia",
+  "name": "Collezione di Zoologia",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49614,
+  "lon": 11.35436,
+  "address": "Via Selmi 3",
+  "hours": "{m9}–{m5} {2}–{5} 9:00–13:00, {6} {7} 10:00–18:00 · {m6}–{m8} {2}–{7} 9:00–13:00",
+  "note": "freeEntry",
+  "source": "https://sma.unibo.it/it/il-sistema-museale/collezione-di-zoologia/collezione-di-zoologia",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "collezione-delle-cere-anatomiche",
+  "name": "Collezione delle Cere Anatomiche",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49903,
+  "lon": 11.35532,
+  "address": "Via Irnerio 48",
+  "hours": "{m9}–{m5} {2}–{5} 9:00–13:00 · {m6}–{m8} {2}–{7} 9:00–13:00",
+  "note": "freeEntry",
+  "source": "https://sma.unibo.it/it/il-sistema-museale/collezione-delle-cere-anatomiche-l-cattaneo/collezione-delle-cere-anatomiche-l-cattaneo",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "museo-per-la-memoria-di-ustica",
+  "name": "Museo per la Memoria di Ustica",
+  "kind": "culture",
+  "commune": "Navile",
+  "lat": 44.51338,
+  "lon": 11.35034,
+  "address": "Via di Saliceto 3/22",
+  "hours": "{4} {5} 9:30–13:30 · {6} {7} 10:00–18:30",
+  "note": "boUstica",
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-per-la-memoria-di-ustica",
+  "types": [
+   "museums",
+   "art"
+  ]
+ },
+ {
+  "id": "museo-davia-bargellini",
+  "name": "Museo Davia Bargellini",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49226,
+  "lon": 11.35194,
+  "address": "Strada Maggiore 44",
+  "hours": "{2}–{4} 10:00–15:00 · {5} 14:00–18:00 · {6} {7} 10:00–18:30",
+  "note": "freeEntry",
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-civico-darte-industriale-e-quadreria-davia-bargellini",
+  "types": [
+   "museums",
+   "art"
+  ]
+ },
+ {
+  "id": "casa-morandi",
+  "name": "Casa Morandi",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.48928,
+  "lon": 11.35521,
+  "address": "Via Fondazza 36",
+  "hours": "{6} 14:00–17:00 · {7} 10:00–13:00, 14:00–17:00",
+  "note": "boMorandi",
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/casa-morandi",
+  "types": [
+   "museums",
+   "art"
+  ]
+ },
+ {
+  "id": "mast",
+  "name": "MAST",
+  "kind": "culture",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.50498,
+  "lon": 11.29635,
+  "address": "Via Speranza 42",
+  "hours": "{2}–{7} 10:00–19:00",
+  "note": "freeEntry",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/fondazione-mast",
+  "types": [
+   "museums",
+   "art"
+  ]
+ },
+ {
+  "id": "raccolta-lercaro",
+  "name": "Raccolta Lercaro",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49871,
+  "lon": 11.33758,
+  "address": "Via Riva di Reno 57",
+  "hours": "{2} {3} 15:00–19:00 · {4}–{7} 10:00–13:00, 15:00–19:00",
+  "note": "freeEntry",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/raccolta-lercaro",
+  "types": [
+   "museums",
+   "art"
+  ]
+ },
+ {
+  "id": "cubo",
+  "name": "CUBO",
+  "kind": "culture",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.51182,
+  "lon": 11.35791,
+  "address": "Piazza Vieira de Mello 3",
+  "note": "boCubo",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/cubo",
+  "types": [
+   "art",
+   "stage"
+  ]
+ },
+ {
+  "id": "museo-temporaneo-navile",
+  "name": "Museo Temporaneo Navile",
+  "kind": "culture",
+  "commune": "Navile",
+  "lat": 44.51125,
+  "lon": 11.33756,
+  "address": "Via John Cage 11/a-13/a",
+  "hours": "{2} {4} {6} 15:00–19:00",
+  "note": "freeEntry",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-temporaneo-navile",
+  "types": [
+   "museums",
+   "art"
+  ]
+ },
+ {
+  "id": "museo-della-beata-vergine-di-san-luca",
+  "name": "Museo della Beata Vergine di San Luca",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49052,
+  "lon": 11.33091,
+  "address": "Piazza di Porta Saragozza 2/a",
+  "hours": "{2} {4} {6} 9:00–13:00 · {7} 10:00–14:00",
+  "note": "boBvsl",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/museo-della-beata-vergine-di-san-luca",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "quadreria-di-palazzo-rossi-poggi-marsili",
+  "name": "Quadreria di Palazzo Rossi Poggi Marsili",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49743,
+  "lon": 11.34431,
+  "address": "Via Marsala 7",
+  "note": "boQuadreria",
+  "source": "https://quadreria.aspbologna.it/it/quadreria/visite-e-accessibilita",
+  "types": [
+   "museums",
+   "art"
+  ]
+ },
+ {
+  "id": "certosa-di-bologna",
+  "name": "Certosa di Bologna",
+  "kind": "culture",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.49672,
+  "lon": 11.30616,
+  "address": "Via della Certosa 18",
+  "hours": "{m3}–{m10} 7:00–18:00 · {m11}–{m2} 8:00–17:00",
+  "note": "boCertosa",
+  "source": "https://www.bolognawelcome.com/it/luoghi/piazze-vie-monumenti/certosa-di-bologna---cimitero-storico-monumentale",
+  "types": [
+   "sites",
+   "art"
+  ]
+ },
+ {
+  "id": "spazio-e-immagini",
+  "name": "Spazio e Immagini",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.48843,
+  "lon": 11.34065,
+  "address": "Via Solferino 6/a",
+  "hours": "{2} {3} 16:00–19:00 · {4}–{6} 10:00–12:30, 16:00–19:00",
+  "note": "freeEntry",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/spazio-e-immagini",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "magma-gallery",
+  "name": "MAGMA gallery",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.48548,
+  "lon": 11.35534,
+  "address": "Via Santo Stefano 164",
+  "hours": "{3}–{7} 15:30–19:00",
+  "note": "freeEntry",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/musei-e-collezioni-private/magma-gallery",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "basilica-di-san-petronio",
+  "name": "Basilica di San Petronio",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49294,
+  "lon": 11.34313,
+  "address": "Piazza Galvani 5",
+  "hours": "{m10}–{m3} 8:30–13:00, 14:30–18:00 · {m4}–{m9} 8:30–13:30, 15:00–18:30",
+  "note": "church",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/basilica-di-san-petronio",
+  "types": [
+   "sites",
+   "art"
+  ]
+ },
+ {
+  "id": "santuario-di-san-luca",
+  "name": "Santuario di San Luca",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.47912,
+  "lon": 11.29798,
+  "address": "Via di San Luca 36",
+  "hours": "7:00–18:00",
+  "note": "church",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/santuario-di-san-luca",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "complesso-di-santo-stefano",
+  "name": "Complesso di Santo Stefano",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49211,
+  "lon": 11.34843,
+  "address": "Via Santo Stefano 24",
+  "hours": "{2}–{5} 9:30–12:30, 14:30–19:00 · {6} 9:30–12:30, 14:30–19:30 · {7} 9:30–12:30, 15:00–19:30",
+  "note": "boStefano",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/complesso-di-santo-stefano",
+  "types": [
+   "sites",
+   "art"
+  ]
+ },
+ {
+  "id": "basilica-di-san-domenico",
+  "name": "Basilica di San Domenico",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.48976,
+  "lon": 11.34397,
+  "address": "Piazza San Domenico 13",
+  "hours": "{1}–{5} 7:00–13:00, 15:30–20:00 · {6} 7:15–13:00, 15:30–19:30 · {7} 7:55–12:30, 15:30–19:00",
+  "note": "church",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/basilica-di-san-domenico",
+  "types": [
+   "sites",
+   "art"
+  ]
+ },
+ {
+  "id": "basilica-di-san-francesco",
+  "name": "Basilica di San Francesco",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.4952,
+  "lon": 11.3356,
+  "address": "Piazza San Francesco",
+  "hours": "6:45–12:00, 15:30–19:00",
+  "note": "church",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/basilica-di-san-francesco",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "santa-maria-dei-servi",
+  "name": "Santa Maria dei Servi",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49129,
+  "lon": 11.35414,
+  "address": "Strada Maggiore 43",
+  "hours": "{1} 8:30–12:00 · {2}–{7} 8:30–12:00, 16:00–19:00",
+  "note": "church",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/chiesa-di-santa-maria-dei-servi",
+  "types": [
+   "sites",
+   "art"
+  ]
+ },
+ {
+  "id": "san-giacomo-maggiore",
+  "name": "San Giacomo Maggiore",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49537,
+  "lon": 11.34897,
+  "address": "Piazza Rossini",
+  "hours": "{1}–{5} 8:00–12:30, 15:30–18:00 · {6} 9:30–12:30, 15:30–18:00 · {7} 8:30–12:30, 15:30–18:00",
+  "note": "church",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/basilica-di-san-giacomo-maggiore",
+  "types": [
+   "sites",
+   "art"
+  ]
+ },
+ {
+  "id": "oratorio-di-santa-cecilia",
+  "name": "Oratorio di Santa Cecilia",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49595,
+  "lon": 11.34998,
+  "address": "Via Zamboni 15",
+  "hours": "{1}–{5} 14:00–18:00 · {6} {7} 10:00–13:00, 14:00–18:00",
+  "note": "boCecilia",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/oratorio-di-santa-cecilia",
+  "types": [
+   "sites",
+   "art",
+   "stage"
+  ]
+ },
+ {
+  "id": "cattedrale-di-san-pietro",
+  "name": "Cattedrale di San Pietro",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49576,
+  "lon": 11.34288,
+  "address": "Via dell'Indipendenza 9",
+  "hours": "{1}–{6} 7:00–18:30 · {7} 8:00–18:30",
+  "note": "church",
+  "private": true,
+  "source": "https://www.bolognawelcome.com/it/luoghi/edifici-religiosi/cattedrale-metropolitana-di-san-pietro",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "casa-di-quartiere-katia-bertasi",
+  "name": "Casa di Quartiere Katia Bertasi",
+  "kind": "culture",
+  "commune": "Navile",
+  "lat": 44.51195,
+  "lon": 11.34098,
+  "address": "Via Fioravanti 18/3",
+  "hours": "{1}–{5} 7:00–23:00 · {6} {7} 15:00–20:00",
+  "note": "boCasa",
+  "source": "https://www.comune.bologna.it/vivere-il-comune/luoghi/case-quartiere/casa-quartiere-katia-bertasi",
+  "types": [
+   "making",
+   "stage"
+  ]
+ },
+ {
+  "id": "biblioteca-salaborsa",
+  "name": "Biblioteca Salaborsa",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49463,
+  "lon": 11.34193,
+  "address": "Piazza del Nettuno 3",
+  "hours": "{1} 14:00–20:00 · {2}–{5} 9:00–20:00 · {6} 9:00–19:00",
+  "note": "boSala",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-salaborsa",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-dell-archiginnasio",
+  "name": "Biblioteca dell'Archiginnasio",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49196,
+  "lon": 11.34366,
+  "address": "Piazza Galvani 1",
+  "hours": "{1}–{5} 9:00–19:00 · {6} 9:00–14:00",
+  "note": "boArchi",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-dell-archiginnasio",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-renzo-renzi",
+  "name": "Biblioteca Renzo Renzi",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.50266,
+  "lon": 11.33475,
+  "address": "Piazzetta Pasolini 3/b",
+  "hours": "{2}–{5} 12:00–18:00",
+  "note": "boRenzi",
+  "source": "https://cinetecadibologna.it/biblioteca/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-amilcar-cabral",
+  "name": "Biblioteca Amilcar Cabral",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.48416,
+  "lon": 11.3393,
+  "address": "Via San Mamolo 24",
+  "hours": "{1}–{5} 9:00–19:00",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-amilcar-cabral",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "salaborsa-lab-roberto-ruffilli",
+  "name": "Salaborsa Lab Roberto Ruffilli",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.49361,
+  "lon": 11.35438,
+  "address": "Vicolo Bolognetti 2",
+  "hours": "{2}–{6} 13:00–19:00",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/salaborsalab",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-italiana-delle-donne",
+  "name": "Biblioteca Italiana delle Donne",
+  "kind": "culture",
+  "commune": "Santo Stefano",
+  "lat": 44.48844,
+  "lon": 11.35572,
+  "address": "Via del Piombo 5",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-italiana-delle-donne",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-istituto-storico-parri",
+  "name": "Biblioteca Istituto Storico Parri",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.49364,
+  "lon": 11.33366,
+  "address": "Via Sant'Isaia 18",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-istituto-storico-parri",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-oriano-tassinari-clo",
+  "name": "Biblioteca Oriano Tassinari Clò",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.48727,
+  "lon": 11.31509,
+  "address": "Via di Casaglia 7",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-oriano-tassinari-clo",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-jorge-luis-borges",
+  "name": "Biblioteca Jorge Luis Borges",
+  "kind": "culture",
+  "commune": "Porto-Saragozza",
+  "lat": 44.50234,
+  "lon": 11.3283,
+  "address": "Via dello Scalo 21/2",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-jorge-luis-borges",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-borgo-panigale",
+  "name": "Biblioteca Borgo Panigale",
+  "kind": "culture",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.5227,
+  "lon": 11.26596,
+  "address": "Via Legnano 2",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-borgo-panigale",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-orlando-pezzoli",
+  "name": "Biblioteca Orlando Pezzoli",
+  "kind": "culture",
+  "commune": "Borgo Panigale-Reno",
+  "lat": 44.50213,
+  "lon": 11.29679,
+  "address": "Via Battindarno 123",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-orlando-pezzoli",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-lame-cesare-malservisi",
+  "name": "Biblioteca Lame Cesare Malservisi",
+  "kind": "culture",
+  "commune": "Navile",
+  "lat": 44.51847,
+  "lon": 11.32968,
+  "address": "Via Marco Polo 21/13",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-lame-cesare-malservisi",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-corticella-luigi-fabbri",
+  "name": "Biblioteca Corticella Luigi Fabbri",
+  "kind": "culture",
+  "commune": "Navile",
+  "lat": 44.54618,
+  "lon": 11.35978,
+  "address": "Via Gorki 14",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-corticella-luigi-fabbri",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-casa-di-khaoula",
+  "name": "Biblioteca Casa di Khaoula",
+  "kind": "culture",
+  "commune": "Navile",
+  "lat": 44.5201,
+  "lon": 11.34753,
+  "address": "Via di Corticella 104",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-casa-di-khaoula",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-scandellara-mirella-bartolotti",
+  "name": "Biblioteca Scandellara Mirella Bartolotti",
+  "kind": "culture",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.49676,
+  "lon": 11.38338,
+  "address": "Via Scandellara 50",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-scandellara-mirella-bartolotti",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-luigi-spina",
+  "name": "Biblioteca Luigi Spina",
+  "kind": "culture",
+  "commune": "San Donato-San Vitale",
+  "lat": 44.51108,
+  "lon": 11.39465,
+  "address": "Via Casini 5",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/luigi-spina-casa-gialla",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-natalia-ginzburg",
+  "name": "Biblioteca Natalia Ginzburg",
+  "kind": "culture",
+  "commune": "Savena",
+  "lat": 44.474,
+  "lon": 11.39179,
+  "address": "Via Genova 10",
+  "note": "boLib",
+  "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-natalia-ginzburg",
+  "types": [
+   "books"
+  ]
+ }
+]
