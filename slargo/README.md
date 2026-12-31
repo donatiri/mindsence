@@ -21,7 +21,7 @@ Sports places come from the City of Marseille's list of free-access equipment, O
 
 In Brussels, parks come from gardens.brussels and the City's open data, sports places from the Region's inventory checked against OpenStreetMap and the City's list, squares from the Region's list of markets and visit.brussels, cultural places from their own sites, the Brussels Museums Council and biblio.brussels, December 2026.
 
-In Lisbon, parks, viewpoints and sports places come from the City’s open data, checked against OpenStreetMap and lisboa.pt, squares from the City and visitlisboa.com, cultural places from their own sites and the city libraries (blx.cm-lisboa.pt), December 2026.
+In Lisbon, parks, viewpoints and sports places come from the City’s open data, checked against OpenStreetMap and lisboa.pt, basketball courts from the Lisbon basketball association (ablisboa.pt), squares from the City, visitlisboa.com and local media, cultural places from their own sites and the city libraries (blx.cm-lisboa.pt), December 2026.
 
 In Bologna, parks and sports places come from the City’s open data (opendata.comune.bologna.it) and place pages, checked against OpenStreetMap, squares from the City and bolognawelcome.com, cultural places from the tourist office, the University museums, the city libraries (bibliotechebologna.it) and their own sites, December 2026.
 
