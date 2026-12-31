@@ -5273,149 +5273,16 @@
   ]
  },
  {
-  "id": "sport-quai-des-usines",
-  "name": "Quai des Usines",
-  "kind": "sport",
-  "commune": "Bruxelles",
-  "lat": 50.87321,
-  "lon": 4.36081,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.87321&mlon=4.36081#map=19/50.87321/4.36081",
-  "types": [
-   "ball"
-  ]
- },
- {
-  "id": "sport-parc-nelson-mandela",
-  "name": "Parc Nelson Mandela",
-  "kind": "sport",
-  "commune": "Evere",
-  "lat": 50.85697,
-  "lon": 4.41767,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.85697&mlon=4.41767#map=19/50.85697/4.41767",
-  "types": [
-   "petanque"
-  ]
- },
- {
-  "id": "sport-rue-eliane-vogel-polsky",
-  "name": "Rue Eliane Vogel-Polsky",
-  "kind": "sport",
-  "commune": "Jette",
-  "lat": 50.8803,
-  "lon": 4.33915,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.8803&mlon=4.33915#map=19/50.8803/4.33915",
-  "types": [
-   "ball",
-   "fitness",
-   "petanque"
-  ]
- },
- {
-  "id": "sport-square-des-veterans-coloniaux",
-  "name": "Square des Vétérans Coloniaux",
-  "kind": "sport",
-  "commune": "Anderlecht",
-  "lat": 50.84393,
-  "lon": 4.31303,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.84393&mlon=4.31303#map=19/50.84393/4.31303",
-  "types": [
-   "petanque"
-  ]
- },
- {
-  "id": "sport-rue-de-la-filature",
-  "name": "Rue de la Filature",
-  "kind": "sport",
-  "commune": "Anderlecht",
-  "lat": 50.82972,
-  "lon": 4.31615,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.82972&mlon=4.31615#map=19/50.82972/4.31615",
-  "types": [
-   "petanque"
-  ]
- },
- {
-  "id": "sport-place-fernand-cocq",
-  "name": "Place Fernand Cocq",
-  "kind": "sport",
-  "commune": "Ixelles",
-  "lat": 50.83306,
-  "lon": 4.36726,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.83306&mlon=4.36726#map=19/50.83306/4.36726",
-  "types": [
-   "petanque"
-  ]
- },
- {
-  "id": "sport-rue-heyvaert",
-  "name": "Rue Heyvaert",
-  "kind": "sport",
-  "commune": "Molenbeek-Saint-Jean",
-  "lat": 50.8471,
-  "lon": 4.33153,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.8471&mlon=4.33153#map=19/50.8471/4.33153",
-  "types": [
-   "fitness"
-  ]
- },
- {
-  "id": "sport-place-des-castors",
-  "name": "Place des Castors",
-  "kind": "sport",
-  "commune": "Bruxelles",
-  "lat": 50.85482,
-  "lon": 4.35341,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.85482&mlon=4.35341#map=19/50.85482/4.35341",
-  "types": [
-   "ball"
-  ]
- },
- {
-  "id": "sport-square-du-bia-bouquet",
-  "name": "Square du Bia Bouquet",
-  "kind": "sport",
-  "commune": "Forest",
-  "lat": 50.80308,
-  "lon": 4.31787,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.80308&mlon=4.31787#map=19/50.80308/4.31787",
-  "types": [
-   "petanque"
-  ]
- },
- {
   "id": "sport-parc-de-tour-taxis-petanque",
   "name": "Parc de Tour & Taxis (pétanque)",
   "kind": "sport",
   "commune": "Bruxelles",
   "lat": 50.86651,
   "lon": 4.34616,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.86651&mlon=4.34616#map=19/50.86651/4.34616",
+  "source": "https://tour-taxis.com/event-spaces/place-de-la-musique/",
   "types": [
    "petanque",
    "pingpong"
-  ]
- },
- {
-  "id": "sport-jardin-de-l-arbre-ballon",
-  "name": "Jardin de l’Arbre Ballon",
-  "kind": "sport",
-  "commune": "Bruxelles",
-  "lat": 50.89431,
-  "lon": 4.32355,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.89431&mlon=4.32355#map=19/50.89431/4.32355",
-  "types": [
-   "fitness"
   ]
  },
  {
@@ -5425,25 +5292,9 @@
   "commune": "Anderlecht",
   "lat": 50.83072,
   "lon": 4.30948,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.83072&mlon=4.30948#map=19/50.83072/4.30948",
+  "source": "https://anderlecht.be/sites/default/files/medias/Files/politique/interpellations%20habitants/2025/Interpellatie%20van%20bewoners%20betreffende%20de%20geluidsoverlast%20aan%20de%20Elsa%20Frisonsquare.pdf",
   "types": [
-   "ball",
-   "fitness",
-   "pingpong"
-  ]
- },
- {
-  "id": "sport-square-de-la-pede",
-  "name": "Square de la Pede",
-  "kind": "sport",
-  "commune": "Anderlecht",
-  "lat": 50.82742,
-  "lon": 4.29593,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.82742&mlon=4.29593#map=19/50.82742/4.29593",
-  "types": [
-   "fitness"
+   "ball"
   ]
  },
  {
@@ -5453,8 +5304,7 @@
   "commune": "Schaerbeek",
   "lat": 50.86714,
   "lon": 4.38479,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.86714&mlon=4.38479#map=19/50.86714/4.38479",
+  "source": "https://www.1030.be/fr/actualites/nouveau-visage-parc-la-jeunesse",
   "types": [
    "skate"
   ]
@@ -5466,24 +5316,10 @@
   "commune": "Schaerbeek",
   "lat": 50.86634,
   "lon": 4.38417,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.86634&mlon=4.38417#map=19/50.86634/4.38417",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-josaphat",
   "types": [
    "petanque",
    "fitness"
-  ]
- },
- {
-  "id": "sport-square-plasky",
-  "name": "Square Plasky",
-  "kind": "sport",
-  "commune": "Schaerbeek",
-  "lat": 50.85075,
-  "lon": 4.39667,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.85075&mlon=4.39667#map=19/50.85075/4.39667",
-  "types": [
-   "petanque"
   ]
  },
  {
@@ -5493,24 +5329,10 @@
   "commune": "Woluwe-Saint-Lambert",
   "lat": 50.84131,
   "lon": 4.44159,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.84131&mlon=4.44159#map=19/50.84131/4.44159",
+  "note": "malouFit",
+  "source": "https://www.bruzz.be/en/videoreeks/bruzz-24-2017-06-14/video-first-open-air-fitness-seniors-opens-woluwe-st-lambert",
   "types": [
-   "petanque",
    "fitness"
-  ]
- },
- {
-  "id": "sport-parc-du-forum",
-  "name": "Parc du Forum",
-  "kind": "sport",
-  "commune": "Bruxelles",
-  "lat": 50.89938,
-  "lon": 4.35551,
-  "note": "osmPhoto",
-  "source": "https://www.openstreetmap.org/?mlat=50.89938&mlon=4.35551#map=19/50.89938/4.35551",
-  "types": [
-   "petanque"
   ]
  },
  {
@@ -5550,8 +5372,7 @@
   "hours": "{m9}–{m3} 12:00–18:00 · {m4}–{m8} 12:00–20:00",
   "source": "https://sjtn.brussels/fr/sports-loisirs/espaces-verts/jardins-partages-semi-publics",
   "types": [
-   "fitness",
-   "pingpong"
+   "fitness"
   ]
  },
  {
