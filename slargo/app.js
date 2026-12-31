@@ -1,14 +1,14 @@
 {
   const $ = id => document.getElementById(id);
-  const KINDS = ['all', 'green', 'square', 'sea', 'sport', 'indoor'];
-  const SPORTS = ['fitness', 'petanque', 'pingpong', 'basket', 'multi', 'skate'];
+  const KINDS = ['all', 'green', 'square', 'sea', 'sport', 'culture'];
+  const TYPES = { sport: ['fitness', 'petanque', 'pingpong', 'ball', 'skate'], culture: ['museums', 'art', 'books', 'stage', 'sites', 'making'] };
   const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
   const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/-/g, ' ').toLowerCase();
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 
   let lang = store.get('slargo-lang') || (navigator.language || 'fr').slice(0, 2);
   if (!TEXT[lang]) lang = 'en';
-  let kind = 'all', sport = null, places = [], current = null, view = 'list', listScroll = 0;
+  let kind = 'all', type = null, places = [], current = null, view = 'list', listScroll = 0;
   const markers = new Map();
   const t = k => TEXT[lang][k];
 
@@ -61,10 +61,10 @@
     }, e => { setLocating(false); note(e.code === 1 ? 'locateRefused' : 'locateFail'); }, { enableHighAccuracy: true, timeout: 10000 });
   }
 
-  const sports = p => (p.sports || []).map(s => t('sportNames')[s]).join(', ');
+  const types = p => (p.types || []).map(s => t('typeNames')[s]).join(', ');
   function shown() {
     const q = plain($('search').value.trim());
-    return places.filter(p => (kind === 'all' || p.kind === kind) && (!sport || (p.sports || []).includes(sport)) && (!q || plain(p.name + ' ' + (p.address || '') + ' ' + sports(p)).includes(q)));
+    return places.filter(p => (kind === 'all' || p.kind === kind) && (!type || (p.types || []).includes(type)) && (!q || plain(p.name + ' ' + (p.address || '') + ' ' + types(p)).includes(q)));
   }
   function hoursText(p) {
     if (!p.hours) return t('noHours');
@@ -73,7 +73,7 @@
   function drawList() {
     const items = shown();
     $('list').replaceChildren(...items.map(p => {
-      const b = el('button', { onclick: () => go(p.id) }, el('span', { textContent: p.name }, ...(p.sports ? [el('small', { textContent: sports(p) })] : [])), el('span', { textContent: t('arr')(p.arr) }));
+      const b = el('button', { onclick: () => go(p.id) }, el('span', { textContent: p.name }, ...(p.types ? [el('small', { textContent: types(p) })] : [])), el('span', { textContent: t('arr')(p.arr) }));
       return el('li', {}, b);
     }));
     $('empty').hidden = items.length > 0 || !places.length;
@@ -84,15 +84,17 @@
   }
   function drawFilters() {
     $('filters').replaceChildren(...KINDS.map(k => {
-      const b = el('button', { textContent: t(k), onclick: () => { kind = k; sport = null; drawFilters(); drawList(); $('filters').children[KINDS.indexOf(k)].focus(); } });
+      const b = el('button', { textContent: t(k), onclick: () => { kind = k; type = null; drawFilters(); drawList(); $('filters').children[KINDS.indexOf(k)].focus(); } });
       b.setAttribute('aria-pressed', k === kind);
       return b;
     }));
-    // Second row, only while Sport is selected. Pressing the chosen sport again shows them all.
-    $('sport-filters').hidden = kind !== 'sport';
-    $('sport-filters').replaceChildren(...SPORTS.map(s => {
-      const b = el('button', { textContent: t('sportNames')[s], onclick: () => { sport = sport === s ? null : s; drawFilters(); drawList(); $('sport-filters').children[SPORTS.indexOf(s)].focus(); } });
-      b.setAttribute('aria-pressed', s === sport);
+    // Second row, only while Sport or Culture is selected. Pressing the chosen word again shows them all.
+    const row = $('type-filters'), list = TYPES[kind] || [];
+    row.hidden = !list.length;
+    if (list.length) row.setAttribute('aria-label', t(kind === 'sport' ? 'filterSport' : 'filterCulture'));
+    row.replaceChildren(...list.map(s => {
+      const b = el('button', { textContent: t('typeNames')[s], onclick: () => { type = type === s ? null : s; drawFilters(); drawList(); row.children[list.indexOf(s)].focus(); } });
+      b.setAttribute('aria-pressed', s === type);
       return b;
     }));
   }
@@ -109,7 +111,7 @@
     const copyStatus = el('p', { className: 'small' });
     copyStatus.setAttribute('role', 'status');
     dl.lastChild.append(el('br'), el('button', { className: 'link small', textContent: t('copyAddress'), onclick: () => copy(addressOf(p), copyStatus, t('copied') + ' ' + addressOf(p)) }), copyStatus);
-    if (p.sports) row('sport', sports(p));
+    if (p.types) row(p.kind, types(p));
     if (p.kind !== 'square' && p.kind !== 'sea' && (p.kind !== 'sport' || p.hours)) row('hours', hoursText(p));
     const notes = [p.private && t('isPrivate'), p.note && t('notes')[p.note]].filter(Boolean).join(' ');
     if (notes) row('access', notes);

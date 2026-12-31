@@ -458,162 +458,201 @@
  {
   "id": "bibliotheque-de-l-alcazar",
   "name": "Bibliothèque de l'Alcazar",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 1,
   "lat": 43.29898,
   "lon": 5.37672,
   "address": "58 cours Belsunce",
   "hours": "{2} {4} 13:00–19:00 · {3} {5} {6} 10:00–19:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "bibliotheque-de-bonneveine",
   "name": "Bibliothèque de Bonneveine",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 8,
   "lat": 43.24892,
   "lon": 5.38841,
   "address": "124 avenue de Hambourg",
   "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "bibliotheque-des-cinq-avenues",
   "name": "Bibliothèque des Cinq-Avenues",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 4,
   "lat": 43.30223,
   "lon": 5.39636,
   "address": "Impasse Fissiaux",
   "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "bibliotheque-de-la-grognarde",
   "name": "Bibliothèque de la Grognarde",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 11,
   "lat": 43.2942,
   "lon": 5.43399,
   "address": "2 square Berthier",
   "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "bibliotheque-du-merlan",
   "name": "Bibliothèque du Merlan",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 14,
   "lat": 43.33064,
   "lon": 5.39843,
   "address": "Avenue Raimu",
   "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "bibliotheque-du-panier",
   "name": "Bibliothèque du Panier",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 2,
   "lat": 43.29686,
   "lon": 5.36956,
   "address": "Maison Diamantée, place Villeneuve-Bargemon",
   "hours": "{2} 14:00–18:00 · {3} {6} 9:30–13:00, 14:00–18:00 · {4} {5} 9:30–13:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "bibliotheque-saint-andre",
   "name": "Bibliothèque Saint-André",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 16,
   "lat": 43.35716,
   "lon": 5.34263,
   "address": "6 boulevard Salducci",
   "hours": "{2} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "bibliotheque-salim-hatubou",
   "name": "Bibliothèque Salim-Hatubou",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 15,
   "lat": 43.3688,
   "lon": 5.3517,
   "address": "1 rue des Frégates",
   "hours": "{2}–{6} 10:00–18:00",
   "note": "library",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "archives-et-bibliotheque-departementales",
   "name": "Archives et bibliothèque départementales",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 3,
   "lat": 43.31123,
   "lon": 5.36978,
   "address": "18-20 rue Mirès",
   "note": "archives",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "musee-d-histoire-de-marseille",
   "name": "Musée d'Histoire de Marseille",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 1,
   "lat": 43.2974,
   "lon": 5.3748,
   "address": "2 rue Henri-Barbusse",
   "hours": "{2}–{7} 9:00–18:00",
   "note": "museum",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "centre-de-la-vieille-charite",
   "name": "Centre de la Vieille Charité",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 2,
   "lat": 43.3,
   "lon": 5.36788,
   "address": "2 rue de la Charité",
   "hours": "{2}–{7} 9:00–18:00",
   "note": "museum",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "musee-des-beaux-arts",
   "name": "Musée des Beaux-Arts",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 4,
   "lat": 43.3046,
   "lon": 5.3939,
   "address": "Palais Longchamp",
   "hours": "{2}–{7} 9:00–18:00",
   "note": "museum",
-  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "fort-saint-jean-et-mucem",
   "name": "Fort Saint-Jean et Mucem",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 2,
   "lat": 43.29533,
   "lon": 5.36171,
   "address": "Promenade Robert Laffont",
   "hours": "mucem",
   "note": "mucem",
-  "source": "https://mucem.org/en/questions-frequentes/"
+  "source": "https://mucem.org/en/questions-frequentes/",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "notre-dame-de-la-garde",
   "name": "Notre-Dame de la Garde",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 6,
   "lat": 43.28396,
   "lon": 5.37124,
@@ -621,19 +660,25 @@
   "hours": "{1}–{7} 7:00–18:00",
   "note": "church",
   "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/basilique-notre-dame-de-la-garde-marseille-7eme-fr-2799547/",
-  "private": true
+  "private": true,
+  "types": [
+   "sites"
+  ]
  },
  {
   "id": "friche-la-belle-de-mai",
   "name": "Friche la Belle de Mai",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 3,
   "lat": 43.31009,
   "lon": 5.39032,
   "address": "41 rue Jobin",
   "note": "friche",
   "source": "https://www.lafriche.org/",
-  "private": true
+  "private": true,
+  "types": [
+   "making"
+  ]
  },
  {
   "id": "sport-bowl-du-prado",
@@ -642,11 +687,11 @@
   "arr": 8,
   "lat": 43.25186,
   "lon": 5.37472,
-  "sports": [
-   "skate"
-  ],
   "note": "bowl",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/bowl-du-prado"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/bowl-du-prado",
+  "types": [
+   "skate"
+  ]
  },
  {
   "id": "sport-jeu-de-boules-notre-dame-du-bon-secours",
@@ -655,11 +700,11 @@
   "arr": 3,
   "lat": 43.31454,
   "lon": 5.38604,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132030010"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132030010",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-boulodrome-de-menpenti",
@@ -668,11 +713,11 @@
   "arr": 10,
   "lat": 43.2825,
   "lon": 5.39656,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132100009"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132100009",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-de-la-mirabelle",
@@ -681,14 +726,13 @@
   "arr": 12,
   "lat": 43.29695,
   "lon": 5.44693,
-  "sports": [
-   "petanque",
-   "basket",
-   "multi"
-  ],
   "hours": "seasonal",
   "note": "cityPart",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque",
+   "ball"
+  ]
  },
  {
   "id": "sport-jardin-de-la-perrine",
@@ -697,11 +741,11 @@
   "arr": 12,
   "lat": 43.30155,
   "lon": 5.43213,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-du-sphinx",
@@ -710,11 +754,11 @@
   "arr": 12,
   "lat": 43.31564,
   "lon": 5.41502,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120030"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120030",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jeu-de-boules-rue-beau",
@@ -723,11 +767,11 @@
   "arr": 12,
   "lat": 43.29964,
   "lon": 5.40832,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120031"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120031",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jeu-de-boules-des-fauvettes",
@@ -736,11 +780,11 @@
   "arr": 12,
   "lat": 43.31578,
   "lon": 5.43978,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120041"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120041",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-boulodrome-paul-preboist",
@@ -749,11 +793,11 @@
   "arr": 13,
   "lat": 43.33032,
   "lon": 5.43457,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-boulodrome-francois-carriere",
@@ -762,11 +806,11 @@
   "arr": 14,
   "lat": 43.34365,
   "lon": 5.3803,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140032"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140032",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jeu-de-boules-des-bessons",
@@ -775,11 +819,11 @@
   "arr": 14,
   "lat": 43.34448,
   "lon": 5.39228,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-place-alphonse-canovas",
@@ -788,11 +832,11 @@
   "arr": 15,
   "lat": 43.37093,
   "lon": 5.35542,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150030"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150030",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jeu-de-boules-du-ruisseau-mirabeau",
@@ -801,11 +845,11 @@
   "arr": 16,
   "lat": 43.35133,
   "lon": 5.35319,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132160003"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132160003",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-place-raphel",
@@ -814,11 +858,11 @@
   "arr": 16,
   "lat": 43.36087,
   "lon": 5.33093,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132160018"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132160018",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-ludico-sportif-du-baou-de-sormiou",
@@ -827,11 +871,11 @@
   "arr": 9,
   "lat": 43.23039,
   "lon": 5.40141,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132090004"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132090004",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-plateau-olmetta-verrerie",
@@ -840,11 +884,11 @@
   "arr": 8,
   "lat": 43.23473,
   "lon": 5.35956,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-des-trois-ponts",
@@ -853,11 +897,11 @@
   "arr": 10,
   "lat": 43.27424,
   "lon": 5.43596,
-  "sports": [
-   "multi"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132100030"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132100030",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-du-vallon-chaumery",
@@ -866,11 +910,11 @@
   "arr": 11,
   "lat": 43.28475,
   "lon": 5.47796,
-  "sports": [
-   "multi"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132110012"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132110012",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-de-saint-gabriel",
@@ -879,11 +923,11 @@
   "arr": 14,
   "lat": 43.31975,
   "lon": 5.38306,
-  "sports": [
-   "multi"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140004"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140004",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-du-vallon-des-tuves",
@@ -892,11 +936,11 @@
   "arr": 15,
   "lat": 43.37257,
   "lon": 5.36887,
-  "sports": [
-   "multi"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150031"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150031",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-des-bourrely",
@@ -905,11 +949,11 @@
   "arr": 15,
   "lat": 43.38504,
   "lon": 5.3658,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-le-pelletier",
@@ -918,11 +962,11 @@
   "arr": 16,
   "lat": 43.36275,
   "lon": 5.32261,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-des-flamants",
@@ -931,11 +975,11 @@
   "arr": 14,
   "lat": 43.33222,
   "lon": 5.39837,
-  "sports": [
-   "basket"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140023"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140023",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-terrain-du-cap-janet",
@@ -944,11 +988,11 @@
   "arr": 15,
   "lat": 43.33793,
   "lon": 5.35185,
-  "sports": [
-   "basket"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132150055"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132150055",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-centre-sportif-departemental-de-fontainieu",
@@ -957,13 +1001,13 @@
   "arr": 14,
   "lat": 43.35184,
   "lon": 5.37991,
-  "sports": [
-   "fitness",
-   "multi",
-   "skate"
-  ],
   "note": "sportRegister",
-  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E004I132140001"
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E004I132140001",
+  "types": [
+   "fitness",
+   "ball",
+   "skate"
+  ]
  },
  {
   "id": "sport-jardin-sylvain-bettini",
@@ -972,11 +1016,11 @@
   "arr": 16,
   "lat": 43.36182,
   "lon": 5.30686,
-  "sports": [
-   "pingpong"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/4789890566"
+  "source": "https://www.openstreetmap.org/node/4789890566",
+  "types": [
+   "pingpong"
+  ]
  },
  {
   "id": "sport-parc-balneaire-du-prado",
@@ -985,11 +1029,11 @@
   "arr": 8,
   "lat": 43.2604,
   "lon": 5.37395,
-  "sports": [
-   "fitness"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-grand-parc-jean-claude-gaudin-26e-centenaire",
@@ -998,14 +1042,14 @@
   "arr": 10,
   "lat": 43.28208,
   "lon": 5.39183,
-  "sports": [
-   "fitness",
-   "petanque",
-   "basket"
-  ],
   "hours": "late",
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/6564890985"
+  "source": "https://www.openstreetmap.org/node/6564890985",
+  "types": [
+   "fitness",
+   "petanque",
+   "ball"
+  ]
  },
  {
   "id": "sport-parc-athena",
@@ -1014,14 +1058,14 @@
   "arr": 13,
   "lat": 43.33994,
   "lon": 5.44434,
-  "sports": [
-   "fitness",
-   "basket",
-   "skate"
-  ],
   "hours": "always",
   "note": "cityPart",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness",
+   "ball",
+   "skate"
+  ]
  },
  {
   "id": "sport-jardin-le-micocoulier",
@@ -1030,12 +1074,12 @@
   "arr": 10,
   "lat": 43.26852,
   "lon": 5.41867,
-  "sports": [
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/8175997633",
+  "types": [
    "fitness",
    "petanque"
-  ],
-  "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/8175997633"
+  ]
  },
  {
   "id": "sport-parc-de-la-moline",
@@ -1044,14 +1088,14 @@
   "arr": 12,
   "lat": 43.3125,
   "lon": 5.42398,
-  "sports": [
-   "fitness",
-   "petanque",
-   "basket"
-  ],
   "hours": "seasonal",
   "note": "cityPart",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness",
+   "petanque",
+   "ball"
+  ]
  },
  {
   "id": "sport-parc-foresta",
@@ -1060,11 +1104,11 @@
   "arr": 15,
   "lat": 43.35745,
   "lon": 5.35289,
-  "sports": [
-   "fitness"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/8987971117"
+  "source": "https://www.openstreetmap.org/node/8987971117",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-parc-foresta-2",
@@ -1073,11 +1117,11 @@
   "arr": 15,
   "lat": 43.35939,
   "lon": 5.35117,
-  "sports": [
-   "fitness"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/8987971138"
+  "source": "https://www.openstreetmap.org/node/8987971138",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-jardin-parc-vert",
@@ -1086,12 +1130,12 @@
   "arr": 9,
   "lat": 43.26496,
   "lon": 5.41707,
-  "sports": [
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/12128595983",
+  "types": [
    "petanque",
    "pingpong"
-  ],
-  "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/12128595983"
+  ]
  },
  {
   "id": "sport-parc-departemental-de-la-pintade",
@@ -1100,11 +1144,11 @@
   "arr": 10,
   "lat": 43.27462,
   "lon": 5.4207,
-  "sports": [
-   "fitness"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/12134771872"
+  "source": "https://www.openstreetmap.org/node/12134771872",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-parc-de-l-oasis",
@@ -1113,13 +1157,13 @@
   "arr": 15,
   "lat": 43.35044,
   "lon": 5.37095,
-  "sports": [
-   "fitness",
-   "petanque"
-  ],
   "hours": "always",
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness",
+   "petanque"
+  ]
  },
  {
   "id": "sport-place-des-malouins",
@@ -1128,13 +1172,13 @@
   "arr": 15,
   "lat": 43.36998,
   "lon": 5.35133,
-  "sports": [
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/12667799280",
+  "types": [
    "fitness",
    "pingpong",
-   "basket"
-  ],
-  "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/12667799280"
+   "ball"
+  ]
  },
  {
   "id": "sport-parc-de-la-porte-d-aix",
@@ -1143,12 +1187,12 @@
   "arr": 3,
   "lat": 43.303,
   "lon": 5.37467,
-  "sports": [
-   "pingpong"
-  ],
   "hours": "seasonal",
   "note": "tourism",
-  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/parc-de-la-porte-daix-marseille-3eme-fr-3740197/"
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/parc-de-la-porte-daix-marseille-3eme-fr-3740197/",
+  "types": [
+   "pingpong"
+  ]
  },
  {
   "id": "sport-promenade-georges-pompidou",
@@ -1157,11 +1201,11 @@
   "arr": 8,
   "lat": 43.26481,
   "lon": 5.37022,
-  "sports": [
-   "fitness"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/node/13962808842"
+  "source": "https://www.openstreetmap.org/node/13962808842",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-plaine-des-sports-de-la-busserine",
@@ -1170,12 +1214,12 @@
   "arr": 14,
   "lat": 43.33038,
   "lon": 5.39675,
-  "sports": [
-   "fitness"
-  ],
   "note": "tourism",
   "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/plaine-des-sports-et-loisirs-de-la-busserine-marseille-14eme-fr-5226422/",
-  "hours": "always"
+  "hours": "always",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-boulodrome-andre-benoit-espace-mistral",
@@ -1184,11 +1228,11 @@
   "arr": 16,
   "lat": 43.361,
   "lon": 5.31212,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/122113352"
+  "source": "https://www.openstreetmap.org/way/122113352",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-adrienne-delavigne",
@@ -1197,11 +1241,11 @@
   "arr": 8,
   "lat": 43.22916,
   "lon": 5.35448,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/158900668"
+  "source": "https://www.openstreetmap.org/way/158900668",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-place-de-la-major",
@@ -1210,11 +1254,11 @@
   "arr": 2,
   "lat": 43.29911,
   "lon": 5.36523,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-borely",
@@ -1223,12 +1267,12 @@
   "arr": 8,
   "lat": 43.26187,
   "lon": 5.38104,
-  "sports": [
-   "fitness"
-  ],
   "hours": "late",
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-jardin-beausoleil",
@@ -1237,11 +1281,11 @@
   "arr": 4,
   "lat": 43.30653,
   "lon": 5.41083,
-  "sports": [
-   "basket"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/217686583"
+  "source": "https://www.openstreetmap.org/way/217686583",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-jardin-de-la-maternite",
@@ -1250,11 +1294,11 @@
   "arr": 3,
   "lat": 43.31352,
   "lon": 5.39133,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/245092105"
+  "source": "https://www.openstreetmap.org/way/245092105",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-francois-billoux",
@@ -1263,13 +1307,13 @@
   "arr": 15,
   "lat": 43.33262,
   "lon": 5.36474,
-  "sports": [
-   "fitness",
-   "petanque"
-  ],
   "hours": "seasonal",
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness",
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-de-font-obscure",
@@ -1278,13 +1322,13 @@
   "arr": 14,
   "lat": 43.32699,
   "lon": 5.40023,
-  "sports": [
-   "fitness",
-   "pingpong"
-  ],
   "hours": "seasonal",
   "note": "cityPart",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness",
+   "pingpong"
+  ]
  },
  {
   "id": "sport-parc-de-la-ravelle",
@@ -1293,13 +1337,13 @@
   "arr": 13,
   "lat": 43.3334,
   "lon": 5.44382,
-  "sports": [
-   "pingpong",
-   "multi"
-  ],
   "hours": "seasonal",
   "note": "cityPart",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
  },
  {
   "id": "sport-jardin-emmanuel-vitria",
@@ -1308,11 +1352,11 @@
   "arr": 16,
   "lat": 43.35546,
   "lon": 5.34489,
-  "sports": [
-   "basket"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/312722473"
+  "source": "https://www.openstreetmap.org/way/312722473",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-jardin-guy-azais",
@@ -1321,11 +1365,11 @@
   "arr": 10,
   "lat": 43.28022,
   "lon": 5.41146,
-  "sports": [
-   "basket"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/319986978"
+  "source": "https://www.openstreetmap.org/way/319986978",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-parc-de-l-oasis-2",
@@ -1334,12 +1378,12 @@
   "arr": 15,
   "lat": 43.353,
   "lon": 5.37036,
-  "sports": [
-   "petanque"
-  ],
   "hours": "always",
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-longchamp",
@@ -1348,12 +1392,12 @@
   "arr": 4,
   "lat": 43.30686,
   "lon": 5.39719,
-  "sports": [
-   "basket"
-  ],
   "hours": "seasonal",
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/441709258"
+  "source": "https://www.openstreetmap.org/way/441709258",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-square-de-la-grotte-rolland",
@@ -1362,11 +1406,11 @@
   "arr": 8,
   "lat": 43.22941,
   "lon": 5.3664,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/459848401"
+  "source": "https://www.openstreetmap.org/way/459848401",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-square-jean-baptiste-auffan",
@@ -1375,11 +1419,11 @@
   "arr": 11,
   "lat": 43.30154,
   "lon": 5.52074,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-bonniot",
@@ -1388,11 +1432,11 @@
   "arr": 12,
   "lat": 43.31597,
   "lon": 5.45075,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/704627369"
+  "source": "https://www.openstreetmap.org/way/704627369",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jardin-saint-gabriel",
@@ -1401,11 +1445,11 @@
   "arr": 14,
   "lat": 43.3191,
   "lon": 5.38419,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/736791732"
+  "source": "https://www.openstreetmap.org/way/736791732",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-square-dominique-tramoni",
@@ -1414,11 +1458,11 @@
   "arr": 3,
   "lat": 43.31514,
   "lon": 5.38869,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/738223393"
+  "source": "https://www.openstreetmap.org/way/738223393",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-de-la-mathilde",
@@ -1427,11 +1471,11 @@
   "arr": 9,
   "lat": 43.25802,
   "lon": 5.4138,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/749194622"
+  "source": "https://www.openstreetmap.org/way/749194622",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-place-leon-foenquinos",
@@ -1440,11 +1484,11 @@
   "arr": 13,
   "lat": 43.32446,
   "lon": 5.45629,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/783563349"
+  "source": "https://www.openstreetmap.org/way/783563349",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-champetre",
@@ -1453,12 +1497,12 @@
   "arr": 13,
   "lat": 43.3444,
   "lon": 5.43327,
-  "sports": [
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/817920274",
+  "types": [
    "fitness",
    "petanque"
-  ],
-  "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/817920274"
+  ]
  },
  {
   "id": "sport-parc-val-plan",
@@ -1467,11 +1511,11 @@
   "arr": 13,
   "lat": 43.33442,
   "lon": 5.43647,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/817920277"
+  "source": "https://www.openstreetmap.org/way/817920277",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jardin-clos-fleuri",
@@ -1480,11 +1524,11 @@
   "arr": 5,
   "lat": 43.28953,
   "lon": 5.39616,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/824548227"
+  "source": "https://www.openstreetmap.org/way/824548227",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jardin-du-bois-sacre",
@@ -1493,11 +1537,11 @@
   "arr": 6,
   "lat": 43.28235,
   "lon": 5.37235,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/843832443"
+  "source": "https://www.openstreetmap.org/way/843832443",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-square-saint-pierre",
@@ -1506,11 +1550,11 @@
   "arr": 5,
   "lat": 43.292,
   "lon": 5.40014,
-  "sports": [
-   "fitness"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/866701841"
+  "source": "https://www.openstreetmap.org/way/866701841",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-jardin-vallon-de-toulouse",
@@ -1519,11 +1563,11 @@
   "arr": 9,
   "lat": 43.26333,
   "lon": 5.42222,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/872303532"
+  "source": "https://www.openstreetmap.org/way/872303532",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-pastre",
@@ -1532,12 +1576,12 @@
   "arr": 8,
   "lat": 43.2377,
   "lon": 5.3667,
-  "sports": [
-   "petanque"
-  ],
   "hours": "seasonal",
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/937061348"
+  "source": "https://www.openstreetmap.org/way/937061348",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jardin-baya",
@@ -1546,11 +1590,11 @@
   "arr": 3,
   "lat": 43.31074,
   "lon": 5.37807,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/940706908"
+  "source": "https://www.openstreetmap.org/way/940706908",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jardin-sevigne",
@@ -1559,11 +1603,11 @@
   "arr": 9,
   "lat": 43.26081,
   "lon": 5.4004,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jardin-de-la-colline-puget",
@@ -1572,12 +1616,12 @@
   "arr": 7,
   "lat": 43.28953,
   "lon": 5.37013,
-  "sports": [
-   "fitness"
-  ],
   "hours": "seasonal",
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1017807117"
+  "source": "https://www.openstreetmap.org/way/1017807117",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-parc-de-la-pelouque",
@@ -1586,11 +1630,11 @@
   "arr": 16,
   "lat": 43.36428,
   "lon": 5.33525,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1044562530"
+  "source": "https://www.openstreetmap.org/way/1044562530",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-rue-henriette-hoffer",
@@ -1599,11 +1643,11 @@
   "arr": 13,
   "lat": 43.32935,
   "lon": 5.41197,
-  "sports": [
-   "skate"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1051069420"
+  "source": "https://www.openstreetmap.org/way/1051069420",
+  "types": [
+   "skate"
+  ]
  },
  {
   "id": "sport-parc-de-la-jarre",
@@ -1612,11 +1656,11 @@
   "arr": 9,
   "lat": 43.23774,
   "lon": 5.40333,
-  "sports": [
-   "fitness"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1078793580"
+  "source": "https://www.openstreetmap.org/way/1078793580",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-jardin-de-la-falaise",
@@ -1625,11 +1669,11 @@
   "arr": 16,
   "lat": 43.36275,
   "lon": 5.30813,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1099616402"
+  "source": "https://www.openstreetmap.org/way/1099616402",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-de-la-denise",
@@ -1638,13 +1682,13 @@
   "arr": 11,
   "lat": 43.29816,
   "lon": 5.49062,
-  "sports": [
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1105734919",
+  "types": [
    "fitness",
    "petanque",
    "pingpong"
-  ],
-  "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1105734919"
+  ]
  },
  {
   "id": "sport-parc-central-de-bonneveine",
@@ -1653,11 +1697,11 @@
   "arr": 8,
   "lat": 43.24972,
   "lon": 5.39017,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1164480660"
+  "source": "https://www.openstreetmap.org/way/1164480660",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-de-la-moline-2",
@@ -1666,12 +1710,12 @@
   "arr": 12,
   "lat": 43.31773,
   "lon": 5.42244,
-  "sports": [
-   "petanque"
-  ],
   "hours": "seasonal",
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1169000089"
+  "source": "https://www.openstreetmap.org/way/1169000089",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-pastre-2",
@@ -1680,12 +1724,12 @@
   "arr": 8,
   "lat": 43.2345,
   "lon": 5.37171,
-  "sports": [
-   "petanque"
-  ],
   "hours": "seasonal",
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1227402300"
+  "source": "https://www.openstreetmap.org/way/1227402300",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-jardin-du-vallon-des-tuves",
@@ -1694,11 +1738,11 @@
   "arr": 15,
   "lat": 43.36912,
   "lon": 5.36328,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1238381476"
+  "source": "https://www.openstreetmap.org/way/1238381476",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-parc-bougainville",
@@ -1707,15 +1751,15 @@
   "arr": 3,
   "lat": 43.31902,
   "lon": 5.37201,
-  "sports": [
-   "fitness",
-   "pingpong",
-   "basket",
-   "skate"
-  ],
   "hours": "late",
   "note": "tourism",
-  "source": "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/parc-bougainville-marseille-3eme-fr-4707024/"
+  "source": "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/parc-bougainville-marseille-3eme-fr-4707024/",
+  "types": [
+   "fitness",
+   "pingpong",
+   "ball",
+   "skate"
+  ]
  },
  {
   "id": "sport-jardin-joseph-chabaud",
@@ -1724,11 +1768,11 @@
   "arr": 8,
   "lat": 43.24822,
   "lon": 5.38811,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1341850555"
+  "source": "https://www.openstreetmap.org/way/1341850555",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-plaine-des-sports-de-la-busserine-2",
@@ -1737,14 +1781,13 @@
   "arr": 14,
   "lat": 43.33016,
   "lon": 5.39349,
-  "sports": [
-   "basket",
-   "multi",
-   "skate"
-  ],
   "note": "tourism",
   "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/plaine-des-sports-et-loisirs-de-la-busserine-marseille-14eme-fr-5226422/",
-  "hours": "always"
+  "hours": "always",
+  "types": [
+   "ball",
+   "skate"
+  ]
  },
  {
   "id": "sport-parc-des-bruyeres",
@@ -1753,11 +1796,11 @@
   "arr": 10,
   "lat": 43.27475,
   "lon": 5.44159,
-  "sports": [
-   "petanque"
-  ],
   "note": "sportOsm",
-  "source": "https://www.openstreetmap.org/way/1446679889"
+  "source": "https://www.openstreetmap.org/way/1446679889",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-colline-saint-joseph",
@@ -1766,11 +1809,11 @@
   "arr": 9,
   "lat": 43.25057,
   "lon": 5.41992,
-  "sports": [
-   "fitness"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-parc-de-l-esperance",
@@ -1779,11 +1822,11 @@
   "arr": 14,
   "lat": 43.32755,
   "lon": 5.37911,
-  "sports": [
-   "fitness"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "fitness"
+  ]
  },
  {
   "id": "sport-petanque-cathedrale-quai-de-la-tourette",
@@ -1792,11 +1835,11 @@
   "arr": 2,
   "lat": 43.29765,
   "lon": 5.36466,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-ferdinand-de-lesseps",
@@ -1805,11 +1848,11 @@
   "arr": 3,
   "lat": 43.31964,
   "lon": 5.37054,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-hoche",
@@ -1818,11 +1861,11 @@
   "arr": 3,
   "lat": 43.31002,
   "lon": 5.37566,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-caujolle",
@@ -1831,11 +1874,11 @@
   "arr": 8,
   "lat": 43.2662,
   "lon": 5.39343,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-jardin-des-aloades",
@@ -1844,11 +1887,11 @@
   "arr": 8,
   "lat": 43.23874,
   "lon": 5.37312,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-jardin-gabes",
@@ -1857,11 +1900,11 @@
   "arr": 8,
   "lat": 43.26445,
   "lon": 5.38454,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-village-des-trois-ponts",
@@ -1870,11 +1913,11 @@
   "arr": 10,
   "lat": 43.273,
   "lon": 5.4381,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-petit-seminaire",
@@ -1883,11 +1926,11 @@
   "arr": 12,
   "lat": 43.32025,
   "lon": 5.44137,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-place-des-trois-lucs",
@@ -1896,11 +1939,11 @@
   "arr": 12,
   "lat": 43.31281,
   "lon": 5.46452,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-balustres",
@@ -1909,11 +1952,11 @@
   "arr": 13,
   "lat": 43.33932,
   "lon": 5.42232,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-charles-rougny",
@@ -1922,11 +1965,11 @@
   "arr": 13,
   "lat": 43.32905,
   "lon": 5.40575,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-les-floralies",
@@ -1935,11 +1978,11 @@
   "arr": 13,
   "lat": 43.31681,
   "lon": 5.40658,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-les-olives",
@@ -1948,11 +1991,11 @@
   "arr": 13,
   "lat": 43.32457,
   "lon": 5.45412,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-font-vert",
@@ -1961,11 +2004,11 @@
   "arr": 13,
   "lat": 43.32585,
   "lon": 5.39247,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-jardin-du-centre-urbain",
@@ -1974,11 +2017,11 @@
   "arr": 13,
   "lat": 43.33191,
   "lon": 5.39925,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-abattoirs",
@@ -1987,11 +2030,11 @@
   "arr": 15,
   "lat": 43.33929,
   "lon": 5.35748,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-la-calade",
@@ -2000,11 +2043,11 @@
   "arr": 15,
   "lat": 43.34252,
   "lon": 5.35889,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-les-aygalades",
@@ -2013,11 +2056,11 @@
   "arr": 15,
   "lat": 43.35436,
   "lon": 5.36613,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-jardin-ile-de-france",
@@ -2026,11 +2069,11 @@
   "arr": 15,
   "lat": 43.38119,
   "lon": 5.36346,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-parc-bregante",
@@ -2039,11 +2082,11 @@
   "arr": 15,
   "lat": 43.35497,
   "lon": 5.35584,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-place-bernabo",
@@ -2052,11 +2095,11 @@
   "arr": 15,
   "lat": 43.33711,
   "lon": 5.35737,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-petanque-jardin-mallot",
@@ -2065,11 +2108,11 @@
   "arr": 16,
   "lat": 43.36222,
   "lon": 5.31332,
-  "sports": [
-   "petanque"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
  },
  {
   "id": "sport-plateau-ruffi",
@@ -2078,12 +2121,12 @@
   "arr": 3,
   "lat": 43.31123,
   "lon": 5.37085,
-  "sports": [
-   "multi"
-  ],
   "hours": "{1}–{5} 12:00–14:00, 17:30–21:00 · {6} {7} 10:00–21:00",
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-strasbourg",
@@ -2092,11 +2135,11 @@
   "arr": 3,
   "lat": 43.30692,
   "lon": 5.3775,
-  "sports": [
-   "multi"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-bellevue",
@@ -2105,11 +2148,11 @@
   "arr": 3,
   "lat": 43.31701,
   "lon": 5.37336,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-du-bois-sacre",
@@ -2118,11 +2161,11 @@
   "arr": 6,
   "lat": 43.28283,
   "lon": 5.37232,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-desautel",
@@ -2131,12 +2174,12 @@
   "arr": 9,
   "lat": 43.25553,
   "lon": 5.40546,
-  "sports": [
-   "multi"
-  ],
   "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-la-pauline",
@@ -2145,11 +2188,11 @@
   "arr": 9,
   "lat": 43.27517,
   "lon": 5.40966,
-  "sports": [
-   "multi"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-rabatau",
@@ -2158,11 +2201,11 @@
   "arr": 10,
   "lat": 43.28274,
   "lon": 5.39919,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-de-la-buzine",
@@ -2171,11 +2214,11 @@
   "arr": 11,
   "lat": 43.29414,
   "lon": 5.504,
-  "sports": [
-   "multi"
-  ],
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-bonniot",
@@ -2184,11 +2227,11 @@
   "arr": 12,
   "lat": 43.31521,
   "lon": 5.44963,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-bois-luzy",
@@ -2197,11 +2240,11 @@
   "arr": 12,
   "lat": 43.31272,
   "lon": 5.42539,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-malpasse",
@@ -2210,12 +2253,12 @@
   "arr": 13,
   "lat": 43.32828,
   "lon": 5.41271,
-  "sports": [
-   "multi"
-  ],
   "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-du-merlan",
@@ -2224,11 +2267,11 @@
   "arr": 13,
   "lat": 43.33449,
   "lon": 5.40945,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-burel",
@@ -2237,11 +2280,11 @@
   "arr": 14,
   "lat": 43.31567,
   "lon": 5.38804,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-de-l-hermitage",
@@ -2250,12 +2293,12 @@
   "arr": 15,
   "lat": 43.3649,
   "lon": 5.35934,
-  "sports": [
-   "multi"
-  ],
   "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-plateau-vernazza",
@@ -2264,12 +2307,12 @@
   "arr": 16,
   "lat": 43.36106,
   "lon": 5.32517,
-  "sports": [
-   "multi"
-  ],
   "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
   "note": "cityapprox",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-mini-foot-de-la-rouguiere",
@@ -2278,11 +2321,11 @@
   "arr": 11,
   "lat": 43.2952,
   "lon": 5.45848,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-mini-foot-des-caillols",
@@ -2291,11 +2334,11 @@
   "arr": 12,
   "lat": 43.30252,
   "lon": 5.44918,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "sport-mini-foot-de-la-jougarelle",
@@ -2304,11 +2347,11 @@
   "arr": 15,
   "lat": 43.36871,
   "lon": 5.34258,
-  "sports": [
-   "multi"
-  ],
   "note": "cityfree",
-  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
  },
  {
   "id": "parc-des-soeurs-franciscaines-missionnaires-de-marie",
@@ -2385,30 +2428,36 @@
  {
   "id": "musee-d-art-contemporain-mac",
   "name": "Musée d'art contemporain [mac]",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 8,
   "lat": 43.250591,
   "lon": 5.390421,
   "address": "69 avenue de Haïfa",
   "hours": "{2}–{7} 9:00–18:00",
   "note": "mac",
-  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/musee-dart-contemporain-de-marseille-mac-marseille-8eme-fr-2791920/"
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/musee-dart-contemporain-de-marseille-mac-marseille-8eme-fr-2791920/",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "bibliotheque-de-castellane",
   "name": "Bibliothèque de Castellane",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 6,
   "lat": 43.28593,
   "lon": 5.38343,
   "address": "station de métro Castellane, place Castellane",
   "note": "castellane",
-  "source": "https://www.marseille-tourisme.com/offres/bibliotheque-de-castellane-marseille-6eme-fr-3384262/"
+  "source": "https://www.marseille-tourisme.com/offres/bibliotheque-de-castellane-marseille-6eme-fr-3384262/",
+  "types": [
+   "books"
+  ]
  },
  {
   "id": "medusa-galerie-art-cade",
   "name": "Medusa, galerie art-cade",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 1,
   "lat": 43.301966,
   "lon": 5.385235,
@@ -2416,7 +2465,10 @@
   "hours": "{2}–{6} 15:00–19:00",
   "note": "medusa",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/art-cade-grands-bains-douches-de-la-plaine-marseille-1er-fr-3382110/"
+  "source": "https://www.marseille-tourisme.com/offres/art-cade-grands-bains-douches-de-la-plaine-marseille-1er-fr-3382110/",
+  "types": [
+   "art"
+  ]
  },
  {
   "id": "jardin-amable-chanot",
@@ -2564,7 +2616,7 @@
  {
   "id": "studio-fotokino",
   "name": "Studio Fotokino",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 1,
   "lat": 43.299078,
   "lon": 5.38283,
@@ -2572,24 +2624,30 @@
   "hours": "{2}–{6} 14:00–18:30",
   "note": "expo",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/studio-fotokino-marseille-1er-fr-3383998/"
+  "source": "https://www.marseille-tourisme.com/offres/studio-fotokino-marseille-1er-fr-3383998/",
+  "types": [
+   "art"
+  ]
  },
  {
   "id": "la-compagnie-lieu-de-creation",
   "name": "La Compagnie, lieu de création",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 1,
   "lat": 43.30085,
   "lon": 5.37649,
   "address": "19 rue Francis-de-Pressensé",
   "note": "compagnie",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/la-compagnie-lieu-de-creation-marseille-1er-fr-3383593/"
+  "source": "https://www.marseille-tourisme.com/offres/la-compagnie-lieu-de-creation-marseille-1er-fr-3383593/",
+  "types": [
+   "art"
+  ]
  },
  {
   "id": "galerie-chateau-de-servieres",
   "name": "Galerie Château de Servières",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 4,
   "lat": 43.302604,
   "lon": 5.403708,
@@ -2597,7 +2655,10 @@
   "hours": "{2}–{6} 14:00–18:00",
   "note": "expo",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/galerie-chateau-de-servieres-marseille-4eme-fr-3381976/"
+  "source": "https://www.marseille-tourisme.com/offres/galerie-chateau-de-servieres-marseille-4eme-fr-3381976/",
+  "types": [
+   "art"
+  ]
  },
  {
   "id": "jardin-botanique-edouard-marie-heckel",
@@ -2649,43 +2710,52 @@
  {
   "id": "chateau-de-la-buzine",
   "name": "Château de la Buzine",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 11,
   "lat": 43.295411,
   "lon": 5.502393,
   "address": "56 traverse de la Buzine",
   "hours": "{2}–{7} 10:00–13:00, 14:00–18:00",
   "note": "buzine",
-  "source": "https://www.marseille-tourisme.com/offres/la-buzine-maison-des-cinematographies-de-la-mediterranee-marseille-11eme-fr-2796495/"
+  "source": "https://www.marseille-tourisme.com/offres/la-buzine-maison-des-cinematographies-de-la-mediterranee-marseille-11eme-fr-2796495/",
+  "types": [
+   "sites"
+  ]
  },
  {
   "id": "les-ateliers-blancarde",
   "name": "Les Ateliers Blancarde",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 4,
   "lat": 43.29616,
   "lon": 5.40656,
   "address": "1 place de la Gare-de-la-Blancarde, 1er étage",
   "note": "blancarde",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/les-ateliers-blancarde-marseille-4eme-fr-3383932/"
+  "source": "https://www.marseille-tourisme.com/offres/les-ateliers-blancarde-marseille-4eme-fr-3383932/",
+  "types": [
+   "making"
+  ]
  },
  {
   "id": "maison-de-la-boule",
   "name": "Maison de la Boule",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 2,
   "lat": 43.299484,
   "lon": 5.366493,
   "address": "place des Treize-Cantons",
   "note": "boule",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/la-maison-de-la-boule-de-la-petanque-et-du-jeu-provencal-marseille-2eme-fr-2791895/"
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/la-maison-de-la-boule-de-la-petanque-et-du-jeu-provencal-marseille-2eme-fr-2791895/",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "galerie-du-tableau",
   "name": "Galerie du Tableau",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 6,
   "lat": 43.2893,
   "lon": 5.37925,
@@ -2693,67 +2763,85 @@
   "hours": "{1}–{5} 10:00–12:00, 15:00–19:00 · {6} 10:00–12:00, 15:00–18:00",
   "note": "tableau",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/galerie-du-tableau-marseille-6eme-fr-3382332/"
+  "source": "https://www.marseille-tourisme.com/offres/galerie-du-tableau-marseille-6eme-fr-3382332/",
+  "types": [
+   "art"
+  ]
  },
  {
   "id": "galerie-territoires-partages",
   "name": "Galerie Territoires Partagés",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 5,
   "lat": 43.29001,
   "lon": 5.3903,
   "address": "81 rue de la Loubière",
   "note": "expo",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/galerie-territoires-partages-marseille-5eme-fr-3383021/"
+  "source": "https://www.marseille-tourisme.com/offres/galerie-territoires-partages-marseille-5eme-fr-3383021/",
+  "types": [
+   "art"
+  ]
  },
  {
   "id": "pac-le-lieu",
   "name": "PAC le lieu",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 2,
   "lat": 43.29967,
   "lon": 5.369566,
   "address": "20 rue Saint-Antoine",
   "note": "expo",
   "private": true,
-  "source": "https://www.marseille-tourisme.com/offres/pac-le-lieu-marseille-2eme-fr-6207420/"
+  "source": "https://www.marseille-tourisme.com/offres/pac-le-lieu-marseille-2eme-fr-6207420/",
+  "types": [
+   "art"
+  ]
  },
  {
   "id": "museum-d-histoire-naturelle",
   "name": "Muséum d'histoire naturelle",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 4,
   "lat": 43.303921,
   "lon": 5.394544,
   "address": "Palais Longchamp, boulevard Philippon",
   "hours": "{2}–{7} 9:00–12:30, 13:30–18:00",
   "note": "museum",
-  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/museum-dhistoire-naturelle-de-marseille-mhnm-marseille-4eme-fr-2790256/"
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/museum-dhistoire-naturelle-de-marseille-mhnm-marseille-4eme-fr-2790256/",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "musee-cantini",
   "name": "Musée Cantini",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 6,
   "lat": 43.292379,
   "lon": 5.378141,
   "address": "19 rue Grignan",
   "hours": "{2}–{7} 9:00–18:00",
   "note": "museum",
-  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/musee-cantini-marseille-6eme-fr-2791906/"
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/musee-cantini-marseille-6eme-fr-2791906/",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "chateau-borely-musee-des-arts-decoratifs",
   "name": "Château Borély, musée des Arts décoratifs",
-  "kind": "indoor",
+  "kind": "culture",
   "arr": 8,
   "lat": 43.257245,
   "lon": 5.382099,
   "address": "132 avenue Clot-Bey",
   "hours": "{2}–{7} 9:00–18:00",
   "note": "museum",
-  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/chateau-borely-musee-des-arts-decoratifs-de-la-faience-et-de-la-mode-marseille-8eme-fr-2791413/"
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/chateau-borely-musee-des-arts-decoratifs-de-la-faience-et-de-la-mode-marseille-8eme-fr-2791413/",
+  "types": [
+   "museums"
+  ]
  },
  {
   "id": "plage-des-sablettes",
@@ -2828,5 +2916,1037 @@
   "address": "quai de la Fraternité",
   "note": "ombriere",
   "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/ombriere-du-vieux-port-marseille-1er-fr-2799687/"
+ },
+ {
+  "id": "bu-saint-charles",
+  "name": "BU Saint-Charles",
+  "kind": "culture",
+  "arr": 3,
+  "lat": 43.3045,
+  "lon": 5.37873,
+  "address": "3 place Victor Hugo",
+  "hours": "{1}–{5} 8:00–19:30 · {6} 8:30–12:30",
+  "note": "univ",
+  "source": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-saint-charles",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bu-canebiere",
+  "name": "BU Canebière",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.2982,
+  "lon": 5.38271,
+  "address": "110 La Canebière",
+  "hours": "{1}–{5} 8:30–18:30",
+  "note": "univonline",
+  "source": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-canebiere",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bu-bernard-du-bois",
+  "name": "BU Bernard du Bois",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.3022,
+  "lon": 5.37828,
+  "address": "5 boulevard Bourdet",
+  "hours": "{1}–{5} 9:00–19:00",
+  "note": "univcall",
+  "source": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-bernard-bois",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bu-luminy",
+  "name": "BU Luminy",
+  "kind": "culture",
+  "arr": 9,
+  "lat": 43.229455,
+  "lon": 5.441033,
+  "address": "163 avenue de Luminy",
+  "hours": "{1}–{5} 8:00–19:00",
+  "note": "univ",
+  "source": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-luminy",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bu-timone",
+  "name": "BU Timone",
+  "kind": "culture",
+  "arr": 5,
+  "lat": 43.288841,
+  "lon": 5.402431,
+  "address": "27 boulevard Jean Moulin",
+  "hours": "{1}–{5} 8:00–21:00 · {6} 10:00–17:00",
+  "note": "univcall",
+  "source": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-medecine-odontologie",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bu-saint-jerome",
+  "name": "BU Saint-Jérôme",
+  "kind": "culture",
+  "arr": 13,
+  "lat": 43.3341,
+  "lon": 5.41009,
+  "address": "avenue Escadrille Normandie-Niémen",
+  "note": "univ",
+  "source": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-saint-jeromeinspe-de-marseille",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bu-medecine-nord",
+  "name": "BU Médecine Nord",
+  "kind": "culture",
+  "arr": 15,
+  "lat": 43.3766,
+  "lon": 5.36223,
+  "address": "boulevard Pierre Dramard",
+  "hours": "{1} 11:00–17:00 · {3} {5} 8:00–14:00",
+  "note": "univ",
+  "source": "https://bu.univ-amu.fr/fr/bibliotheques-universitaires/bu-medecine-maieutique-nord",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "archives-municipales",
+  "name": "Archives municipales",
+  "kind": "culture",
+  "arr": 3,
+  "lat": 43.30922,
+  "lon": 5.38745,
+  "address": "10 rue Clovis Hugues",
+  "hours": "{1} 13:00–16:45 · {2}–{5} 8:45–16:45",
+  "note": "cityarchives",
+  "source": "https://www.marseille.fr/culture/patrimoine/les-archives-municipales",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-du-mucem-ccr",
+  "name": "Bibliothèque du Mucem (CCR)",
+  "kind": "culture",
+  "arr": 3,
+  "lat": 43.308105,
+  "lon": 5.387057,
+  "address": "1 rue Clovis Hugues",
+  "note": "ccr",
+  "source": "https://mucem.org/en/the-mucem-library/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-italienne",
+  "name": "Bibliothèque italienne",
+  "kind": "culture",
+  "arr": 5,
+  "lat": 43.288979,
+  "lon": 5.390899,
+  "address": "6 rue Fernand Pauriol",
+  "hours": "{1}–{4} 9:30–12:30, 14:00–17:00 · {5} 9:30–12:30",
+  "note": "iic",
+  "source": "https://iicmarsiglia.esteri.it/fr/lingua-e-cultura/biblioteca/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "cira-bibliotheque-de-lanarchisme",
+  "name": "CIRA, bibliothèque de l’anarchisme",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.300301,
+  "lon": 5.387747,
+  "address": "50 rue Consolat",
+  "note": "cira",
+  "private": true,
+  "source": "https://www.cira-marseille.info/2025/03/presentation1-2/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "memorial-des-deportations",
+  "name": "Mémorial des déportations",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.295575,
+  "lon": 5.362488,
+  "address": "avenue Vaudoyer",
+  "hours": "{2}–{7} 9:00–12:30, 13:30–18:00",
+  "note": "memorial",
+  "source": "https://musees.marseille.fr/memorial-des-deportations-0",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "maison-diamantee",
+  "name": "Maison Diamantée",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.296961,
+  "lon": 5.369472,
+  "address": "1 rue de la Prison",
+  "note": "diamond",
+  "source": "https://www.marseille.fr/culture/actualites/expositions",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "double-v-gallery",
+  "name": "Double V Gallery",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.28896,
+  "lon": 5.37996,
+  "address": "28 rue Saint-Jacques",
+  "hours": "{4}–{6} 11:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://p-a-c.fr/les-membres/double-v-gallery",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-beatrice-soulie",
+  "name": "Galerie Béatrice Soulié",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.2932,
+  "lon": 5.37193,
+  "address": "11 place aux Huiles",
+  "hours": "{2}–{4} 14:00–18:00 · {5} {6} 10:00–13:00, 14:00–20:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://p-a-c.fr/les-membres/galerie-beatrice-soulie",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-la-nave-va",
+  "name": "Galerie La Nave Va",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.302411,
+  "lon": 5.387041,
+  "address": "16 boulevard National",
+  "hours": "{2}–{6} 14:00–19:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://p-a-c.fr/les-membres/galerie-la-nave-va",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "zoeme",
+  "name": "Zoème",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.29467,
+  "lon": 5.3836,
+  "address": "8 rue Vian",
+  "hours": "{2}–{6} 11:00–19:00",
+  "note": "zoeme",
+  "private": true,
+  "source": "https://p-a-c.fr/les-membres/galerie-librairie-zoeme",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "nendo-galerie",
+  "name": "Nendo Galerie",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.28941,
+  "lon": 5.37948,
+  "address": "31 rue Sylvabelle",
+  "hours": "{4}–{6} 11:00–13:00, 14:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://p-a-c.fr/les-membres/nendo-galerie",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "sissi-club",
+  "name": "sissi club",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.300169,
+  "lon": 5.386333,
+  "address": "16 cours Joseph Thierry",
+  "hours": "{3}–{6} 12:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://p-a-c.fr/les-membres/sissi-club",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "videochroniques",
+  "name": "Vidéochroniques",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.29997,
+  "lon": 5.36964,
+  "address": "1 place de Lorette",
+  "hours": "{3}–{6} 14:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://p-a-c.fr/les-membres/videochroniques",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "backside-gallery",
+  "name": "Backside Gallery",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.30072,
+  "lon": 5.36692,
+  "address": "88 rue de l’Évêché",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/backside-gallery-marseille-2eme-fr-3382286/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "atelier-galerie-pop-min",
+  "name": "Atelier galerie Pop min",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.30125,
+  "lon": 5.38928,
+  "address": "1 rue Clapier",
+  "note": "artist",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/atelier-galerie-pop-min-marseille-1er-fr-3382929/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "atelier-galerie-294paradis",
+  "name": "Atelier galerie 294Paradis",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.28026,
+  "lon": 5.38223,
+  "address": "294 bis rue Paradis",
+  "note": "artist",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/atelier-galerie-294paradis-marseille-6eme-fr-3481236/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "ateliers-des-arcenaulx",
+  "name": "Ateliers des Arcenaulx",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.292447,
+  "lon": 5.373165,
+  "address": "25 cours Honoré d’Estienne d’Orves",
+  "note": "arcenaulx",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/atelier-yann-letestu-marseille-1er-fr-6189671/",
+  "types": [
+   "making"
+  ]
+ },
+ {
+  "id": "atelier-chimichurri",
+  "name": "Atelier Chimichurri",
+  "kind": "culture",
+  "arr": 5,
+  "lat": 43.29404,
+  "lon": 5.38788,
+  "address": "17 rue Ferrari",
+  "hours": "{2}–{6} 11:00–19:00",
+  "note": "chimichurri",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/atelier-chimichurri-marseille-5eme-fr-3383558/",
+  "types": [
+   "making"
+  ]
+ },
+ {
+  "id": "galerie-anna-tschopp",
+  "name": "Galerie Anna Tschopp",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.284593,
+  "lon": 5.380511,
+  "address": "197 rue Paradis",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-anna-tschopp-marseille-6eme-fr-3382820/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "lantre-de-monde",
+  "name": "L’Antre de Monde",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.29336,
+  "lon": 5.38264,
+  "address": "40 rue Estelle",
+  "hours": "{2} {3} 14:00–21:00 · {4}–{6} 14:00–1:00",
+  "note": "antre",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-antre-de-monde-marseille-6eme-fr-3381476/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-atelier-111",
+  "name": "Galerie Atelier 111",
+  "kind": "culture",
+  "arr": 7,
+  "lat": 43.28684,
+  "lon": 5.36383,
+  "address": "111 bis rue d’Endoume",
+  "hours": "{2}–{6} 9:30–12:00, 15:30–18:30",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-atelier-111-marseille-7eme-fr-3383792/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "au-service-de-lart-asa",
+  "name": "Au service de l’art, ASA",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.29688,
+  "lon": 5.37227,
+  "address": "18 rue Coutellerie",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-au-service-de-lart-asa-marseille-2eme-fr-4055562/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "carre-dartistes",
+  "name": "Carré d’artistes",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.292842,
+  "lon": 5.376033,
+  "address": "6 rue Lulli",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-dart-carre-dartistes-marseille-lulli-marseille-1er-fr-4783509/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-david-pluskwa",
+  "name": "Galerie David Pluskwa",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.29177,
+  "lon": 5.37584,
+  "address": "53 rue Grignan",
+  "hours": "{2}–{6} 14:30–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-david-pluskwa-marseille-6eme-fr-4357654/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-diego-escobar",
+  "name": "Galerie Diego Escobar",
+  "kind": "culture",
+  "arr": 8,
+  "lat": 43.27918,
+  "lon": 5.38241,
+  "address": "74 boulevard Périer",
+  "hours": "{4}–{6} 11:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-diego-escobar-marseille-8eme-fr-3383840/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-kokanas",
+  "name": "Galerie Kokanas",
+  "kind": "culture",
+  "arr": 7,
+  "lat": 43.28183,
+  "lon": 5.36347,
+  "address": "53 chemin du Vallon de l’Oriol",
+  "hours": "{1}–{5} 10:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-kokonas-marseille-7eme-fr-3397066/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-patrick-reygade",
+  "name": "Galerie Patrick Reygade",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.292428,
+  "lon": 5.385227,
+  "address": "8 rue Fontange",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-patrick-reygade-marseille-6eme-fr-5187472/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-visceral",
+  "name": "Galerie Visceral",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.28887,
+  "lon": 5.37944,
+  "address": "34 rue Saint-Jacques",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/la-galerie-visceral-marseille-6eme-fr-3381738/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "latelier-de-vincent",
+  "name": "L’atelier de Vincent",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.29454,
+  "lon": 5.38436,
+  "address": "6 rue des Trois Rois",
+  "hours": "{2}–{5} 10:00–18:00 · {6} 10:00–19:00",
+  "note": "artist",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/latelier-de-vincent-marseille-6eme-fr-3382707/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "espace-carte-blanche",
+  "name": "Espace Carte Blanche",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.29086,
+  "lon": 5.38607,
+  "address": "27 rue de Lodi",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/lespace-carte-blanche-marseille-6eme-fr-3384384/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "maupetit-cote-galerie",
+  "name": "Maupetit, côté galerie",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.298396,
+  "lon": 5.384017,
+  "address": "142 La Canebière",
+  "note": "photo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/maupetit-cote-galerie-marseille-1er-fr-3381948/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "pole-des-arts-visuels",
+  "name": "Pôle des arts visuels",
+  "kind": "culture",
+  "arr": 16,
+  "lat": 43.36103,
+  "lon": 5.313332,
+  "address": "90 plage de l’Estaque",
+  "hours": "{1} {2} {4} {5} 10:00–12:00, 13:00–18:00 · {6} {7} 10:00–12:00, 14:00–18:00",
+  "note": "pav",
+  "source": "https://www.marseille-tourisme.com/offres/pole-des-arts-visuels-marseille-16eme-fr-3382946/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "urban-gallery",
+  "name": "Urban Gallery",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.30166,
+  "lon": 5.36529,
+  "address": "9 rue Mazenod",
+  "hours": "{3}–{6} 13:30–18:30",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/urban-gallery-marseille-2eme-fr-3384164/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-des-augustines",
+  "name": "Galerie des Augustines",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.29745,
+  "lon": 5.36851,
+  "address": "6 place des Augustines",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-des-augustines-marseille-2eme-fr-4396141/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-deux",
+  "name": "Galerie Deux",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.295285,
+  "lon": 5.383784,
+  "address": "2 rue de la Bibliothèque",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-deux-do-marseille-1er-fr-3383377/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galerie-dialogue",
+  "name": "Galerie Dialogue",
+  "kind": "culture",
+  "arr": 7,
+  "lat": 43.289608,
+  "lon": 5.36088,
+  "address": "6 rue Crinas Prolongée",
+  "hours": "{4}–{6} 14:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/galerie-dialogue-marseille-7eme-fr-3384085/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "invisible-galerie",
+  "name": "Invisible galerie",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.30002,
+  "lon": 5.36887,
+  "address": "2 rue du Petit Puits",
+  "hours": "{4}–{6} 14:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/invisible-galerie-marseille-2eme-fr-3383999/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "espace-jouenne",
+  "name": "Espace Jouenne",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.29106,
+  "lon": 5.37599,
+  "address": "41 rue Montgrand",
+  "hours": "{1}–{5} 10:00–17:00",
+  "note": "jouenne",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/espace-jouenne-marseille-6eme-fr-3384370/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "polygone-etoile",
+  "name": "Polygone étoilé",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.304943,
+  "lon": 5.370968,
+  "address": "1 rue François Massabo",
+  "note": "polygone",
+  "private": true,
+  "source": "https://www.polygone-etoile.com/projections/cinebrouille/",
+  "types": [
+   "stage"
+  ]
+ },
+ {
+  "id": "cathedrale-de-la-major",
+  "name": "Cathédrale de la Major",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.29981,
+  "lon": 5.364981,
+  "address": "place de la Major",
+  "hours": "cathedral",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/sanctuaire-sainte-marie-majeure-cathedrale-la-major/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "abbaye-saint-victor",
+  "name": "Abbaye Saint-Victor",
+  "kind": "culture",
+  "arr": 7,
+  "lat": 43.290088,
+  "lon": 5.365365,
+  "address": "3 rue de l’Abbaye",
+  "hours": "{1}–{7} 9:00–19:00",
+  "note": "victor",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-saint-victor/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-des-reformes",
+  "name": "Église des Réformés",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.298808,
+  "lon": 5.385812,
+  "address": "8 cours Franklin Roosevelt",
+  "hours": "{1}–{6} 8:00–20:00 · {7} 8:00–19:00",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-saint-vincent-de-paul-les-reformes/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "basilique-du-sacre-coeur",
+  "name": "Basilique du Sacré-Cœur",
+  "kind": "culture",
+  "arr": 8,
+  "lat": 43.28181,
+  "lon": 5.386873,
+  "address": "81 avenue du Prado",
+  "hours": "8:00–12:00, 15:00–19:45",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-du-sacre-coeur/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-saint-ferreol",
+  "name": "Église Saint-Ferréol",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.295281,
+  "lon": 5.374426,
+  "address": "1 quai des Belges",
+  "hours": "{1}–{6} 9:00–18:00 · {7} 15:00–18:00",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/rectorat-de-saint-ferreol-saint-cannat/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-saint-cannat",
+  "name": "Église Saint-Cannat",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.298388,
+  "lon": 5.373057,
+  "address": "4 rue des Prêcheurs",
+  "note": "church",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/eglise-saint-cannat-les-precheurs-marseille-2eme-fr-2790250/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-des-accoules",
+  "name": "Église des Accoules",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.297848,
+  "lon": 5.368995,
+  "address": "10 place Daviel",
+  "hours": "{2}–{6} 10:00–12:00, 14:00–19:00 · {7} 15:00–18:00",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-notre-dame-de-la-major-les-accoules-les-accoules-les-carmes-saint-laurent/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-saint-laurent",
+  "name": "Église Saint-Laurent",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.29595,
+  "lon": 5.363379,
+  "address": "esplanade de la Tourette",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-notre-dame-de-la-major-les-accoules-les-accoules-les-carmes-saint-laurent/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-des-chartreux",
+  "name": "Église des Chartreux",
+  "kind": "culture",
+  "arr": 4,
+  "lat": 43.310155,
+  "lon": 5.402235,
+  "address": "26 place Edmond Audran",
+  "hours": "{1} 9:30–12:00, 16:30–19:00 · {2}–{5} 7:30–12:00, 16:30–19:00 · {6} 9:00–12:00, 18:00–19:30",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-sainte-marie-madeleine-les-chartreux/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-saint-charles",
+  "name": "Église Saint-Charles",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.291774,
+  "lon": 5.375296,
+  "address": "64 rue Grignan",
+  "hours": "{1} 15:00–20:00 · {2} 7:30–21:30 · {3}–{5} 9:30–19:15 · {6} 8:00–13:00, 15:00–19:00",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-saint-charles-im/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-de-la-trinite",
+  "name": "Église de la Trinité",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.293687,
+  "lon": 5.380424,
+  "address": "35 rue de la Palud",
+  "hours": "{2} {3} {5} 8:00–12:45, 15:30–19:15 · {4} 8:00–13:45, 15:30–19:15 · {6} 8:00–12:00, 15:30–18:00 · {7} 8:30–11:30",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-de-la-trinite/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-notre-dame-du-mont",
+  "name": "Église Notre-Dame du Mont",
+  "kind": "culture",
+  "arr": 6,
+  "lat": 43.291768,
+  "lon": 5.385027,
+  "address": "place Notre-Dame du Mont",
+  "note": "church",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/eglise-notre-dame-du-mont-marseille-6eme-fr-2799578/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-saint-cassien",
+  "name": "Église Saint-Cassien",
+  "kind": "culture",
+  "arr": 7,
+  "lat": 43.276538,
+  "lon": 5.361262,
+  "address": "228 chemin du Vallon de l’Oriol",
+  "hours": "8:00–18:00",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-saint-cassien-le-vallon-de-loriol/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-saint-defendent",
+  "name": "Église Saint-Défendent",
+  "kind": "culture",
+  "arr": 10,
+  "lat": 43.283563,
+  "lon": 5.396587,
+  "address": "240 avenue de Toulon",
+  "hours": "{2} {4} 10:00–12:00",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-saint-defendent/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-saint-georges",
+  "name": "Église Saint-Georges",
+  "kind": "culture",
+  "arr": 7,
+  "lat": 43.289162,
+  "lon": 5.357959,
+  "address": "95 avenue de la Corse",
+  "note": "church",
+  "private": true,
+  "source": "https://diocese-marseille.fr/paroisse/paroisse-saint-georges/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-sainte-rita",
+  "name": "Église Sainte-Rita",
+  "kind": "culture",
+  "arr": 12,
+  "lat": 43.312912,
+  "lon": 5.463488,
+  "address": "366 avenue des Poilus",
+  "hours": "{1}–{5} 9:00–12:00, 14:30–18:30",
+  "note": "church",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/eglise-sainte-rita-marseille-12eme-fr-3482373/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-grecque-de-la-dormition",
+  "name": "Église grecque de la Dormition",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.300829,
+  "lon": 5.383707,
+  "address": "23 rue de la Grande Armée",
+  "hours": "{1}–{7} 9:00–12:00, 14:00–18:00",
+  "note": "church",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/eglise-de-la-dormition-de-la-mere-de-dieu-marseille-1er-fr-2799565/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "pagode-truc-lam",
+  "name": "Pagode Truc Lâm",
+  "kind": "culture",
+  "arr": 11,
+  "lat": 43.279555,
+  "lon": 5.465761,
+  "address": "176 boulevard de la Forbine",
+  "note": "pagoda",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/abvf-pagode-truc-lam-marseille-11eme-fr-4711789/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "monument-de-larmee-dorient",
+  "name": "Monument de l’Armée d’Orient",
+  "kind": "culture",
+  "arr": 7,
+  "lat": 43.286025,
+  "lon": 5.350376,
+  "address": "corniche Kennedy",
+  "hours": "always",
+  "note": "tourism",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/monument-aux-morts-de-larmee-dorient-marseille-7eme-fr-2799617/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "docks-de-la-joliette",
+  "name": "Docks de la Joliette",
+  "kind": "culture",
+  "arr": 2,
+  "lat": 43.305206,
+  "lon": 5.365839,
+  "address": "10 place de la Joliette",
+  "note": "tourism",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/les-docks-de-la-joliette-marseille-2eme-fr-2799659/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "halle-puget",
+  "name": "Halle Puget",
+  "kind": "culture",
+  "arr": 1,
+  "lat": 43.299804,
+  "lon": 5.37514,
+  "address": "rue Halle Puget",
+  "note": "tourism",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/halle-de-puget-marseille-1er-fr-2799614/",
+  "types": [
+   "sites"
+  ]
  }
 ]

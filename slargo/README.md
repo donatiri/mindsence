@@ -7,8 +7,9 @@ The page mindsence.fr/slargo/: a static map of places in Marseille that are free
 - `config.js`: address that receives suggestions, map start position.
 - `data/basemap.json`: the grey background map, made from Overture Maps (release 2026-12-16).
 
-A place needs `id`, `name`, `kind` (`green`, `square`, `sea`, `sport`, `indoor`), `arr` (arrondissement), `lat`, `lon`.
-A `sport` place also needs `sports`, a list of `fitness`, `petanque`, `pingpong`, `basket`, `multi`, `skate`.
+A place needs `id`, `name`, `kind` (`green`, `square`, `sea`, `sport`, `culture`), `arr` (arrondissement), `lat`, `lon`.
+A `sport` place also needs `types`, a list of `fitness`, `petanque`, `pingpong`, `ball`, `skate`.
+A `culture` place also needs `types`, a list of `museums`, `art`, `books`, `stage`, `sites`, `making`.
 Optional: `address`, `hours`, `note`, `source`, `private: true`. In `hours`, `{1}` to `{7}` become Monday to Sunday in each language.
 
 To try it on a computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
