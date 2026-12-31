@@ -2309,5 +2309,113 @@
   ],
   "note": "cityfree",
   "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "parc-des-soeurs-franciscaines-missionnaires-de-marie",
+  "name": "Parc des Sœurs franciscaines missionnaires de Marie",
+  "kind": "green",
+  "arr": 6,
+  "lat": 43.28206,
+  "lon": 5.377188,
+  "address": "5 rue Lacédémone",
+  "hours": "seasonal",
+  "note": "sisters",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/parc-des-soeurs-franciscaines-missionnaires-de-marie-marseille-6eme-fr-4692339/"
+ },
+ {
+  "id": "parc-de-maison-blanche",
+  "name": "Parc de Maison Blanche",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.268154,
+  "lon": 5.4152,
+  "address": "150 boulevard Paul Claudel",
+  "hours": "seasonal",
+  "note": "playpicnic",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/parc-de-maison-blanche-charles-aznavour-marseille-9eme-fr-2799593/"
+ },
+ {
+  "id": "parc-de-saint-marcel",
+  "name": "Parc de Saint-Marcel",
+  "kind": "green",
+  "arr": 11,
+  "lat": 43.28646,
+  "lon": 5.467938,
+  "address": "214 boulevard de Saint-Marcel",
+  "hours": "always",
+  "note": "saintmarcel",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/parc-de-saint-marcel-marseille-11eme-fr-5218329/"
+ },
+ {
+  "id": "ferme-pedagogique-du-roy-d-espagne",
+  "name": "Ferme pédagogique du Roy d'Espagne",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.241789,
+  "lon": 5.391202,
+  "address": "rue Jules Rimet",
+  "hours": "{3} 16:00–18:30 · {6} 9:00–12:30",
+  "note": "royfarm",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/ferme-pedagogique-du-roy-despagne-marseille-9eme-fr-3381757/"
+ },
+ {
+  "id": "ferme-pedagogique-du-collet-des-comtes",
+  "name": "Ferme pédagogique du Collet des Comtes",
+  "kind": "green",
+  "arr": 12,
+  "lat": 43.301502,
+  "lon": 5.457493,
+  "address": "137 boulevard des Libérateurs",
+  "hours": "{3} 16:00–18:30 · {6} 9:30–12:00",
+  "note": "colletfarm",
+  "source": "https://ferme-pedagogique-collet-des-comtes.fr"
+ },
+ {
+  "id": "jardin-de-la-cascade-des-aygalades",
+  "name": "Jardin de la cascade des Aygalades",
+  "kind": "green",
+  "arr": 15,
+  "lat": 43.351328,
+  "lon": 5.365018,
+  "address": "Cité des arts de la rue, 225 avenue Ibrahim Ali",
+  "hours": "{3} 14:00–17:00",
+  "note": "cascade",
+  "source": "https://www.marseille-tourisme.com/vivez-marseille-blog/agenda/ouverture-du-jardin-de-la-cascade-des-aygalades-marseille-15eme-fr-5411533/"
+ },
+ {
+  "id": "musee-d-art-contemporain-mac",
+  "name": "Musée d'art contemporain [mac]",
+  "kind": "indoor",
+  "arr": 8,
+  "lat": 43.250591,
+  "lon": 5.390421,
+  "address": "69 avenue de Haïfa",
+  "hours": "{2}–{7} 9:00–18:00",
+  "note": "mac",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/musee-dart-contemporain-de-marseille-mac-marseille-8eme-fr-2791920/"
+ },
+ {
+  "id": "bibliotheque-de-castellane",
+  "name": "Bibliothèque de Castellane",
+  "kind": "indoor",
+  "arr": 6,
+  "lat": 43.28593,
+  "lon": 5.38343,
+  "address": "station de métro Castellane, place Castellane",
+  "note": "castellane",
+  "source": "https://www.marseille-tourisme.com/offres/bibliotheque-de-castellane-marseille-6eme-fr-3384262/"
+ },
+ {
+  "id": "medusa-galerie-art-cade",
+  "name": "Medusa, galerie art-cade",
+  "kind": "indoor",
+  "arr": 1,
+  "lat": 43.301966,
+  "lon": 5.385235,
+  "address": "17 rue Flégier",
+  "hours": "{2}–{6} 15:00–19:00",
+  "note": "medusa",
+  "private": true,
+  "source": "https://www.marseille-tourisme.com/offres/art-cade-grands-bains-douches-de-la-plaine-marseille-1er-fr-3382110/"
  }
 ]
