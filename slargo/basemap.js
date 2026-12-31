@@ -1,8 +1,9 @@
-// Draws the grey background map from data/basemap.json, so no outside map service is needed.
-// Coordinates in the file are whole numbers of 0.00001 degree from ORIGIN, each stored as the step from the previous one.
-const ORIGIN = [5.27, 43.195], BIN = 13;
+// Draws the grey background map from the city's basemap file, so no outside map service is needed.
+// Coordinates in the file are whole numbers of 0.00001 degree from the file's origin, each stored as the step from the previous one.
+const BIN = 13;
 
 function makeBasemap(data) {
+  const ORIGIN = data.origin || [5.27, 43.195];
   const X = lon => (lon + 180) / 360;
   const Y = lat => (1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2;
   const point = (x, y) => [X(ORIGIN[0] + x / 1e5), Y(ORIGIN[1] + y / 1e5)];

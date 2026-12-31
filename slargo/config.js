@@ -2,6 +2,16 @@
 const CONFIG = {
   // Address that receives suggestions. While it is empty, the form lets people copy their text instead.
   suggestEmail: 'contact@mindsence.fr',
-  center: [43.2925, 5.3795],
-  zoom: 13
+  // To add a city: one line here and its two data files. The first city is shown at slargo/, the others at slargo/#<key>.
+  // name: in each site language. town: written at the end of a copied address.
+  cities: {
+    marseille: {
+      name: { fr: 'Marseille', en: 'Marseille', it: 'Marsiglia', pt: 'Marselha' }, town: 'Marseille',
+      center: [43.2925, 5.3795], zoom: 13, bounds: [[43.195, 5.27], [43.40, 5.54]], places: 'data/places.json', map: 'data/basemap.json'
+    },
+    bruxelles: {
+      name: { fr: 'Bruxelles', en: 'Brussels', it: 'Bruxelles', pt: 'Bruxelas' }, town: 'Bruxelles',
+      center: [50.846, 4.357], zoom: 13, bounds: [[50.75, 4.22], [50.93, 4.51]], places: 'data/places-bruxelles.json', map: 'data/basemap-bruxelles.json'
+    }
+  }
 };

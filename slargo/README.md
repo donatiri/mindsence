@@ -1,20 +1,24 @@
 # Slargo
 
-The page mindsence.fr/slargo/: a static map of places in Marseille that are free to enter. No build step, no server, no tracking, no outside map service.
+The page mindsence.fr/slargo/: a static map of places that are free to enter, in Marseille and Brussels. No build step, no server, no tracking, no outside map service.
 
-- `data/places.json`: the places. Edit this file to add or correct one.
-- `text.js`: all words, in French, English and Italian.
-- `config.js`: address that receives suggestions, map start position.
-- `data/basemap.json`: the grey background map, made from Overture Maps (release 2026-12-16).
+- `data/places.json`, `data/places-bruxelles.json`: the places of each city. Edit these files to add or correct one.
+- `text.js`: all words, in French, English, Italian and Portuguese.
+- `config.js`: address that receives suggestions, and the cities: names, start position, limits, data files. A new city needs an entry here and its two data files, nothing else.
+- `data/basemap.json`, `data/basemap-bruxelles.json`: the grey background maps, made from Overture Maps (release 2026-12-16).
 
-A place needs `id`, `name`, `kind` (`green`, `square`, `sea`, `sport`, `culture`), `arr` (arrondissement), `lat`, `lon`.
+A place needs `id`, `name`, `kind` (`green`, `square`, `sea`, `sport`, `culture`), `arr` (arrondissement, in Marseille) or `commune` (elsewhere), `lat`, `lon`. Ids are unique across all cities.
 A `sport` place also needs `types`, a list of `fitness`, `petanque`, `pingpong`, `ball`, `skate`.
 A `culture` place also needs `types`, a list of `museums`, `art`, `books`, `stage`, `sites`, `making`.
-Optional: `address`, `hours`, `note`, `source`, `private: true`. In `hours`, `{1}` to `{7}` become Monday to Sunday in each language.
+Optional: `address`, `hours`, `note`, `source`, `private: true`, `market` (list of market days, 1 is Monday), `has` (list of `play`, `picnic`, `water`, `wc`, `dogs`, `garden`). In `hours`, `{1}` to `{7}` become Monday to Sunday and `{m1}` to `{m12}` January to December in each language.
+
+Addresses: `#<id>` opens a place in Marseille, `#bruxelles` opens Brussels, `#bruxelles/<id>` a place there.
 
 To try it on a computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
 Opening `index.html` directly does not work, because the browser blocks the data files.
 
 Sports places come from the City of Marseille's list of free-access equipment, OpenStreetMap and the national register of sports facilities (Data ES, equipements.sports.gouv.fr), December 2026.
+
+In Brussels, parks come from gardens.brussels and the City's open data, sports places from the Region's inventory checked against OpenStreetMap and the City's list, squares from the Region's list of markets and visit.brussels, cultural places from their own sites, the Brussels Museums Council and biblio.brussels, December 2026.
 
 Map data © OpenStreetMap contributors (ODbL) and Overture Maps Foundation. Map library: Leaflet (BSD-2).

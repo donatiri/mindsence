@@ -1,0 +1,5173 @@
+[
+ {
+  "id": "bois-de-dieleghem",
+  "name": "Bois de Dieleghem",
+  "kind": "green",
+  "commune": "Jette",
+  "lat": 50.8873,
+  "lon": 4.32342,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "dogs"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/bois-de-dieleghem"
+ },
+ {
+  "id": "bois-de-la-cambre",
+  "name": "Bois de la Cambre",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.80652,
+  "lon": 4.37987,
+  "hours": "always",
+  "has": [
+   "play",
+   "water",
+   "wc"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/bois-de-la-cambre"
+ },
+ {
+  "id": "bois-de-verrewinkel",
+  "name": "Bois de Verrewinkel",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.7765,
+  "lon": 4.35908,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/bois-de-verrewinkel"
+ },
+ {
+  "id": "bois-du-laerbeek",
+  "name": "Bois du Laerbeek",
+  "kind": "green",
+  "commune": "Jette",
+  "lat": 50.88708,
+  "lon": 4.29939,
+  "hours": "always",
+  "has": [
+   "play",
+   "wc",
+   "dogs"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/bois-du-laerbeek"
+ },
+ {
+  "id": "bois-du-wilder",
+  "name": "Bois du Wilder",
+  "kind": "green",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.859,
+  "lon": 4.29065,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/bois-du-wilder"
+ },
+ {
+  "id": "etang-de-boitsfort",
+  "name": "Étang de Boitsfort",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.79281,
+  "lon": 4.4166,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/etang-de-boitsfort-et-domaine-des-silex"
+ },
+ {
+  "id": "parc-des-etangs-mellaerts",
+  "name": "Parc des Étangs Mellaerts",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.82741,
+  "lon": 4.43449,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-des-etangs-mellaerts"
+ },
+ {
+  "id": "jardin-botanique",
+  "name": "Jardin Botanique",
+  "kind": "green",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85471,
+  "lon": 4.36483,
+  "hours": "{m10}–{m3} 8:30–17:15 · {m4} 8:30–18:15 · {m5}–{m8} 8:30–20:15 · {m9} 8:30–19:15",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-botanique"
+ },
+ {
+  "id": "jardin-colonial",
+  "name": "Jardin colonial",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.88857,
+  "lon": 4.34529,
+  "hours": "{m10}–{m3} 8:00–17:30 · {m4} 8:00–18:30 · {m5}–{m8} 8:00–20:30 · {m9} 8:00–19:30",
+  "has": [
+   "play",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-colonial"
+ },
+ {
+  "id": "jardin-du-mont-des-arts",
+  "name": "Jardin du Mont des Arts",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84379,
+  "lon": 4.35682,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-du-mont-des-arts"
+ },
+ {
+  "id": "jardin-du-pavillon-chinois",
+  "name": "Jardin du Pavillon chinois",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89388,
+  "lon": 4.36023,
+  "hours": "{m10}–{m3} 8:15–17:45 · {m4} 8:15–18:45 · {m5}–{m8} 8:15–20:45 · {m9} 8:15–19:45",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-du-pavillon-chinois"
+ },
+ {
+  "id": "jardin-du-roi",
+  "name": "Jardin du Roi",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.82158,
+  "lon": 4.37168,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-du-roi"
+ },
+ {
+  "id": "jardin-jean-felix-hap",
+  "name": "Jardin Jean-Felix Hap",
+  "kind": "green",
+  "commune": "Etterbeek",
+  "lat": 50.83444,
+  "lon": 4.38607,
+  "hours": "{m9}–{m5} 9:00–18:30 · {m6}–{m7} 9:00–21:00 · {m8} 9:00–20:00",
+  "has": [
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-jean-felix-hap"
+ },
+ {
+  "id": "jardins-de-l-abbaye-de-la-cambre",
+  "name": "Jardins de l'Abbaye de la Cambre",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.81851,
+  "lon": 4.37404,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardins-de-labbaye-de-la-cambre"
+ },
+ {
+  "id": "jardins-du-fleuriste-de-stuyvenberg",
+  "name": "Jardins du Fleuriste de Stuyvenberg",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.88533,
+  "lon": 4.34829,
+  "hours": "{m10}–{m3} 8:00–17:00 · {m4} 8:00–18:00 · {m5}–{m8} 8:00–20:00 · {m9} 8:00–19:00",
+  "has": [
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/jardins-du-fleuriste-de-stuyvenberg"
+ },
+ {
+  "id": "keyenbempt",
+  "name": "Keyenbempt",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.79011,
+  "lon": 4.32682,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/keyenbempt"
+ },
+ {
+  "id": "marais-de-ganshoren",
+  "name": "Marais de Ganshoren",
+  "kind": "green",
+  "commune": "Ganshoren",
+  "lat": 50.87945,
+  "lon": 4.30503,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/marais-de-ganshoren"
+ },
+ {
+  "id": "parc-scheutbos",
+  "name": "Parc Scheutbos",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.8528,
+  "lon": 4.29828,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-scheutbos"
+ },
+ {
+  "id": "parc-elisabeth",
+  "name": "Parc Élisabeth",
+  "kind": "green",
+  "commune": "Koekelberg",
+  "lat": 50.86502,
+  "lon": 4.32448,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-elisabeth"
+ },
+ {
+  "id": "parc-fond-roy",
+  "name": "Parc Fond'Roy",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.78785,
+  "lon": 4.36521,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-fondroy"
+ },
+ {
+  "id": "parc-ten-reuken",
+  "name": "Parc Ten Reuken",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.80603,
+  "lon": 4.42821,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-ten-reuken"
+ },
+ {
+  "id": "parc-bonnevie",
+  "name": "Parc Bonnevie",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85612,
+  "lon": 4.33712,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-bonnevie"
+ },
+ {
+  "id": "parc-dailly",
+  "name": "Parc Dailly",
+  "kind": "green",
+  "commune": "Schaerbeek",
+  "lat": 50.85158,
+  "lon": 4.38865,
+  "hours": "{m10}–{m3} 8:30–17:00 · {m4} 8:30–18:00 · {m5}–{m8} 8:30–20:00 · {m9} 8:30–19:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-dailly"
+ },
+ {
+  "id": "parc-de-bruxelles",
+  "name": "Parc de Bruxelles",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84459,
+  "lon": 4.36365,
+  "hours": "always",
+  "has": [
+   "play",
+   "water",
+   "wc"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-bruxelles"
+ },
+ {
+  "id": "parc-de-forest",
+  "name": "Parc de Forest",
+  "kind": "green",
+  "commune": "Forest",
+  "lat": 50.82254,
+  "lon": 4.33764,
+  "hours": "always",
+  "has": [
+   "play",
+   "water"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-forest"
+ },
+ {
+  "id": "parc-de-la-heronniere",
+  "name": "Parc de la Héronnière",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.81131,
+  "lon": 4.41098,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "dogs",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-heronniere"
+ },
+ {
+  "id": "parc-de-la-pede",
+  "name": "Parc de la Pede",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.82699,
+  "lon": 4.29668,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "wc",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-pede"
+ },
+ {
+  "id": "parc-de-la-porte-de-hal",
+  "name": "Parc de la Porte de Hal",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.83339,
+  "lon": 4.34351,
+  "hours": "{m10}–{m3} 8:15–17:30 · {m4} 8:15–18:30 · {m5}–{m8} 8:15–20:30 · {m9} 8:15–19:30",
+  "has": [
+   "play",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-porte-de-hal"
+ },
+ {
+  "id": "parc-de-la-rosee",
+  "name": "Parc de la Rosée",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.84496,
+  "lon": 4.33669,
+  "hours": "{m10}–{m3} 8:00–17:30 · {m4} 8:00–18:30 · {m5}–{m8} 8:30–20:30 · {m9} 8:00–19:30",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-rosee"
+ },
+ {
+  "id": "parc-de-la-senne",
+  "name": "Parc de la Senne",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.8666,
+  "lon": 4.36005,
+  "hours": "{m10}–{m3} 8:30–17:30 · {m4} 8:30–18:30 · {m5}–{m8} 8:30–20:30 · {m9} 8:30–19:30",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-senne"
+ },
+ {
+  "id": "parc-de-laeken",
+  "name": "Parc de Laeken",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89164,
+  "lon": 4.35112,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-laeken"
+ },
+ {
+  "id": "parc-de-liedekerke",
+  "name": "Parc de Liedekerke",
+  "kind": "green",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85087,
+  "lon": 4.375,
+  "hours": "{m10}–{m3} 10:30–17:45 · {m4} 10:15–18:45 · {m5}–{m8} 10:15–20:45 · {m9} 10:15–19:45",
+  "has": [
+   "play",
+   "water",
+   "wc"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-liedekerke"
+ },
+ {
+  "id": "parc-de-l-abbe-froidure",
+  "name": "Parc de l'Abbé Froidure",
+  "kind": "green",
+  "commune": "Forest",
+  "lat": 50.81985,
+  "lon": 4.35283,
+  "hours": "{m10}–{m3} 9:10–16:30 · {m4} 9:10–17:30 · {m5}–{m8} 9:10–19:30 · {m9} 9:10–18:30",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-labbe-froidure"
+ },
+ {
+  "id": "parc-de-woluwe",
+  "name": "Parc de Woluwe",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.82832,
+  "lon": 4.4277,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "water",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-woluwe"
+ },
+ {
+  "id": "parc-bergoje",
+  "name": "Parc Bergoje",
+  "kind": "green",
+  "commune": "Auderghem",
+  "lat": 50.81399,
+  "lon": 4.43067,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-bergoje"
+ },
+ {
+  "id": "parc-du-cinquantenaire",
+  "name": "Parc du Cinquantenaire",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84104,
+  "lon": 4.39349,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "wc",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-du-cinquantenaire"
+ },
+ {
+  "id": "parc-du-jagersveld",
+  "name": "Parc du Jagersveld",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.79611,
+  "lon": 4.41618,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-du-jagersveld"
+ },
+ {
+  "id": "parc-du-leybeek",
+  "name": "Parc du Leybeek",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.7999,
+  "lon": 4.42081,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-du-leybeek"
+ },
+ {
+  "id": "parc-duden",
+  "name": "Parc Duden",
+  "kind": "green",
+  "commune": "Forest",
+  "lat": 50.81672,
+  "lon": 4.33077,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-duden"
+ },
+ {
+  "id": "parc-d-egmont",
+  "name": "Parc d'Egmont",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.8377,
+  "lon": 4.35641,
+  "hours": "8:00–20:00",
+  "has": [
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-degmont"
+ },
+ {
+  "id": "parc-georges-henri",
+  "name": "Parc Georges-Henri",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.84573,
+  "lon": 4.42053,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic",
+   "wc"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-georges-henri"
+ },
+ {
+  "id": "parc-leopold",
+  "name": "Parc Léopold",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.83823,
+  "lon": 4.37887,
+  "hours": "always",
+  "has": [
+   "play",
+   "garden"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-leopold"
+ },
+ {
+  "id": "parc-malou",
+  "name": "Parc Malou",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.84239,
+  "lon": 4.43976,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-malou"
+ },
+ {
+  "id": "parc-meudon",
+  "name": "Parc Meudon",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89319,
+  "lon": 4.3922,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-meudon"
+ },
+ {
+  "id": "parc-parmentier",
+  "name": "Parc Parmentier",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.82949,
+  "lon": 4.43815,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-parmentier"
+ },
+ {
+  "id": "parc-roi-baudouin",
+  "name": "Parc Roi Baudouin",
+  "kind": "green",
+  "commune": "Jette",
+  "lat": 50.88131,
+  "lon": 4.31146,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "wc",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-roi-baudouin"
+ },
+ {
+  "id": "parc-seny",
+  "name": "Parc Seny",
+  "kind": "green",
+  "commune": "Auderghem",
+  "lat": 50.80927,
+  "lon": 4.42868,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "dogs",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-seny"
+ },
+ {
+  "id": "parc-sobieski",
+  "name": "Parc Sobieski",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.88595,
+  "lon": 4.34562,
+  "hours": "{m10}–{m3} 8:00–17:15 · {m4} 8:00–18:15 · {m5}–{m8} 8:00–20:15 · {m9} 8:00–19:15",
+  "has": [
+   "play",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-sobieski"
+ },
+ {
+  "id": "parc-tenbosch",
+  "name": "Parc Tenbosch",
+  "kind": "green",
+  "commune": "Ixelles",
+  "lat": 50.82003,
+  "lon": 4.36431,
+  "hours": "{m10}–{m3} 8:00–17:30 · {m4} 8:00–18:30 · {m5}–{m8} 8:00–20:30 · {m9} 8:00–19:30",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-tenbosch"
+ },
+ {
+  "id": "parc-tournay-solvay",
+  "name": "Parc Tournay-Solvay",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.79278,
+  "lon": 4.4114,
+  "hours": "{m10}–{m11} 8:30–17:30 · {m12}–{m2} 10:00–16:30 · {m3} 8:30–17:30 · {m4} 8:30–18:30 · {m5}–{m8} 8:30–20:30 · {m9} 8:30–19:30",
+  "has": [
+   "picnic",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-tournay-solvay"
+ },
+ {
+  "id": "plateau-engeland",
+  "name": "Plateau Engeland",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.78286,
+  "lon": 4.35054,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/plateau-engeland"
+ },
+ {
+  "id": "poelbos",
+  "name": "Poelbos",
+  "kind": "green",
+  "commune": "Jette",
+  "lat": 50.88376,
+  "lon": 4.31133,
+  "hours": "{m10}–{m4} 8:00–18:00 · {m5}–{m9} 8:00–21:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/poelbos"
+ },
+ {
+  "id": "reserve-du-kinsendael-kriekenput",
+  "name": "Réserve du Kinsendael-Kriekenput",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.78632,
+  "lon": 4.33675,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/reserve-du-kinsendael-kriekenput"
+ },
+ {
+  "id": "reserve-naturelle-du-moeraske",
+  "name": "Réserve naturelle du Moeraske",
+  "kind": "green",
+  "commune": "Evere",
+  "lat": 50.88313,
+  "lon": 4.40254,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/reserve-naturelle-du-moeraske"
+ },
+ {
+  "id": "rouge-cloitre",
+  "name": "Rouge-Cloître",
+  "kind": "green",
+  "commune": "Auderghem",
+  "lat": 50.81204,
+  "lon": 4.44491,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "wc",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/rouge-cloitre"
+ },
+ {
+  "id": "square-ambiorix",
+  "name": "Square Ambiorix",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84697,
+  "lon": 4.38364,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/square-ambiorix"
+ },
+ {
+  "id": "square-armand-steurs",
+  "name": "Square Armand Steurs",
+  "kind": "green",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85346,
+  "lon": 4.37791,
+  "hours": "{m9}–{m3} 10:00–18:00 · {m4}–{m8} 9:00–21:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/square-armand-steurs"
+ },
+ {
+  "id": "square-du-21-juillet",
+  "name": "Square du 21 juillet",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.88106,
+  "lon": 4.35627,
+  "hours": "{m10}–{m3} 8:00–17:20 · {m4} 8:00–18:20 · {m5}–{m8} 8:00–20:30 · {m9} 8:00–19:20",
+  "source": "https://gardens.brussels/fr/espaces-verts/square-du-21-juillet"
+ },
+ {
+  "id": "square-du-petit-sablon",
+  "name": "Square du Petit Sablon",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.8395,
+  "lon": 4.35661,
+  "hours": "{m10}–{m3} 9:30–16:45 · {m4} 8:15–18:30 · {m5}–{m8} 8:15–20:30 · {m9} 8:15–19:30",
+  "source": "https://gardens.brussels/fr/espaces-verts/square-du-petit-sablon"
+ },
+ {
+  "id": "square-henri-frick",
+  "name": "Square Henri Frick",
+  "kind": "green",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85165,
+  "lon": 4.36895,
+  "hours": "{m10}–{m3} 9:10–16:30 · {m4} 9:10–17:30 · {m5}–{m8} 9:10–19:30 · {m9} 9:10–18:30",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/square-h-frick"
+ },
+ {
+  "id": "square-marguerite",
+  "name": "Square Marguerite",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84702,
+  "lon": 4.38597,
+  "hours": "9:00–21:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/square-marguerite"
+ },
+ {
+  "id": "square-marie-louise",
+  "name": "Square Marie-Louise",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84683,
+  "lon": 4.37812,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/square-marie-louise"
+ },
+ {
+  "id": "val-du-bois-des-beguines",
+  "name": "Val du Bois des Béguines",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.90446,
+  "lon": 4.395,
+  "hours": "always",
+  "has": [
+   "picnic",
+   "garden"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/val-du-bois-des-beguines"
+ },
+ {
+  "id": "zavelenberg",
+  "name": "Zavelenberg",
+  "kind": "green",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86971,
+  "lon": 4.29839,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "water",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/zavelenberg"
+ },
+ {
+  "id": "parc-bempt",
+  "name": "Parc Bempt",
+  "kind": "green",
+  "commune": "Forest",
+  "lat": 50.80253,
+  "lon": 4.31124,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-bempt"
+ },
+ {
+  "id": "carre-tillens",
+  "name": "Carré Tillens",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.80908,
+  "lon": 4.33589,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "water",
+   "dogs",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/carre-tillens"
+ },
+ {
+  "id": "etangs-d-ixelles",
+  "name": "Étangs d'Ixelles",
+  "kind": "green",
+  "commune": "Ixelles",
+  "lat": 50.82406,
+  "lon": 4.37286,
+  "hours": "always",
+  "has": [
+   "water"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/etangs-dixelles"
+ },
+ {
+  "id": "foret-de-soignes",
+  "name": "Forêt de Soignes",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.78368,
+  "lon": 4.42346,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "dogs",
+   "garden"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/foret-de-soignes"
+ },
+ {
+  "id": "hof-ter-musschen",
+  "name": "Hof ter Musschen",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.85275,
+  "lon": 4.44578,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/hof-ter-musschen"
+ },
+ {
+  "id": "jardin-massart",
+  "name": "Jardin Massart",
+  "kind": "green",
+  "commune": "Auderghem",
+  "lat": 50.81386,
+  "lon": 4.43744,
+  "hours": "{m10}–{m3} 9:30–16:30 · {m4} 8:15–18:30 · {m5}–{m8} 8:15–20:30 · {m9} 8:15–19:30",
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-massart"
+ },
+ {
+  "id": "parc-du-karreveld",
+  "name": "Parc du Karreveld",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.86036,
+  "lon": 4.31539,
+  "hours": "{m11}–{m3} 9:00–17:00 · {m4}–{m10} 8:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/karreveld"
+ },
+ {
+  "id": "kauwberg",
+  "name": "Kauwberg",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.78745,
+  "lon": 4.35543,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "dogs",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/kauwberg"
+ },
+ {
+  "id": "parc-albert-ier",
+  "name": "Parc Albert Ier",
+  "kind": "green",
+  "commune": "Schaerbeek",
+  "lat": 50.86573,
+  "lon": 4.39168,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–21:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-albert"
+ },
+ {
+  "id": "parc-astrid",
+  "name": "Parc Astrid",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.83301,
+  "lon": 4.29825,
+  "hours": "always",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-astrid"
+ },
+ {
+  "id": "parc-pierre-paulus",
+  "name": "Parc Pierre Paulus",
+  "kind": "green",
+  "commune": "Saint-Gilles",
+  "lat": 50.8288,
+  "lon": 4.34813,
+  "hours": "{m10}–{m3} 6:45–18:30 · {m4}–{m9} 6:45–20:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-pierre-paulus"
+ },
+ {
+  "id": "parc-brugmann",
+  "name": "Parc Brugmann",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.80906,
+  "lon": 4.35046,
+  "hours": "always",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-brugmann"
+ },
+ {
+  "id": "parc-crickx",
+  "name": "Parc Crickx",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.83624,
+  "lon": 4.3204,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-crickx"
+ },
+ {
+  "id": "parc-crousse",
+  "name": "Parc Crousse",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.83503,
+  "lon": 4.44086,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-crousse"
+ },
+ {
+  "id": "parc-de-la-jeunesse",
+  "name": "Parc de la Jeunesse",
+  "kind": "green",
+  "commune": "Jette",
+  "lat": 50.88214,
+  "lon": 4.33329,
+  "hours": "always",
+  "has": [
+   "play",
+   "water",
+   "dogs"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-jeunesse"
+ },
+ {
+  "id": "parc-de-la-sauvagere",
+  "name": "Parc de la Sauvagère",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.78834,
+  "lon": 4.34886,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-sauvagere"
+ },
+ {
+  "id": "parc-de-roodebeek",
+  "name": "Parc de Roodebeek",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.85042,
+  "lon": 4.42391,
+  "hours": "always",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-roodebeek"
+ },
+ {
+  "id": "parc-des-muses",
+  "name": "Parc des Muses",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85467,
+  "lon": 4.31689,
+  "hours": "{m11}–{m3} 9:00–17:00 · {m4}–{m10} 8:00–20:00",
+  "has": [
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-des-muses"
+ },
+ {
+  "id": "parc-des-sources",
+  "name": "Parc des Sources",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.83507,
+  "lon": 4.43657,
+  "hours": "always",
+  "has": [
+   "picnic",
+   "garden"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-des-sources"
+ },
+ {
+  "id": "parc-du-bon-pasteur",
+  "name": "Parc du Bon Pasteur",
+  "kind": "green",
+  "commune": "Evere",
+  "lat": 50.8812,
+  "lon": 4.39703,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "wc",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-du-bon-pasteur"
+ },
+ {
+  "id": "parc-gaucheret",
+  "name": "Parc Gaucheret",
+  "kind": "green",
+  "commune": "Schaerbeek",
+  "lat": 50.86446,
+  "lon": 4.36009,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "water",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-gaucheret"
+ },
+ {
+  "id": "parc-huybrechts",
+  "name": "Parc Huybrechts",
+  "kind": "green",
+  "commune": "Jette",
+  "lat": 50.87097,
+  "lon": 4.33564,
+  "hours": "8:00–21:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-huybrechts"
+ },
+ {
+  "id": "parc-jacques-brel",
+  "name": "Parc Jacques Brel",
+  "kind": "green",
+  "commune": "Forest",
+  "lat": 50.8028,
+  "lon": 4.32241,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-jacques-brel"
+ },
+ {
+  "id": "parc-marie-jose",
+  "name": "Parc Marie-José",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.851,
+  "lon": 4.3187,
+  "hours": "{m10}–{m3} 8:00–17:15 · {m4} 8:00–18:15 · {m5}–{m8} 8:00–20:15 · {m9} 8:00–19:15",
+  "has": [
+   "play",
+   "water",
+   "dogs",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-marie-jose"
+ },
+ {
+  "id": "parc-maximilien",
+  "name": "Parc Maximilien",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.86243,
+  "lon": 4.35537,
+  "hours": "always",
+  "has": [
+   "water",
+   "dogs",
+   "garden"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-maximilien"
+ },
+ {
+  "id": "parc-montjoie",
+  "name": "Parc Montjoie",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.81027,
+  "lon": 4.35938,
+  "hours": "{m4}–{m9} 7:45–21:30 · {m10}–{m4} 7:45–19:30",
+  "has": [
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-montjoie"
+ },
+ {
+  "id": "parc-d-osseghem",
+  "name": "Parc d'Osseghem",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89547,
+  "lon": 4.34613,
+  "hours": "always",
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-dosseghem"
+ },
+ {
+  "id": "parc-scherdemael",
+  "name": "Parc Scherdemael",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.83132,
+  "lon": 4.28695,
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-scherdemael"
+ },
+ {
+  "id": "parc-tercoigne",
+  "name": "Parc Tercoigne",
+  "kind": "green",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.81338,
+  "lon": 4.4032,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-tercoigne"
+ },
+ {
+  "id": "parc-de-wolvendael",
+  "name": "Parc de Wolvendael",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.79982,
+  "lon": 4.3438,
+  "hours": "{m4}–{m9} 7:30–22:00 · {m10}–{m3} 7:30–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-wolvendael"
+ },
+ {
+  "id": "peupleraie-nestor-martin",
+  "name": "Peupleraie Nestor Martin",
+  "kind": "green",
+  "commune": "Ganshoren",
+  "lat": 50.87425,
+  "lon": 4.29753,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/nestor-martin"
+ },
+ {
+  "id": "square-de-la-putterie",
+  "name": "Square de la Putterie",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84508,
+  "lon": 4.35566,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "wc"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/square-de-la-putterie"
+ },
+ {
+  "id": "square-des-ursulines",
+  "name": "Square des Ursulines",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84182,
+  "lon": 4.35043,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/square-des-ursulines"
+ },
+ {
+  "id": "square-laine",
+  "name": "Square Lainé",
+  "kind": "green",
+  "commune": "Forest",
+  "lat": 50.8205,
+  "lon": 4.3336,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "water",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/square-laine"
+ },
+ {
+  "id": "kattebroek",
+  "name": "Kattebroek",
+  "kind": "green",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86334,
+  "lon": 4.2804,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "water",
+   "dogs",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/kattebroek"
+ },
+ {
+  "id": "parc-de-la-fonderie",
+  "name": "Parc de la Fonderie",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85205,
+  "lon": 4.33416,
+  "hours": "{m11}–{m3} 9:00–17:00 · {m4}–{m10} 8:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-fonderie"
+ },
+ {
+  "id": "parc-de-la-ligne-28",
+  "name": "Parc de la ligne 28",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.8699,
+  "lon": 4.33925,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-de-la-ligne-28"
+ },
+ {
+  "id": "parc-des-etangs",
+  "name": "Parc des Étangs",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.82433,
+  "lon": 4.28324,
+  "hours": "always",
+  "has": [
+   "dogs"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-des-etangs"
+ },
+ {
+  "id": "parc-garcet",
+  "name": "Parc Garcet",
+  "kind": "green",
+  "commune": "Jette",
+  "lat": 50.87942,
+  "lon": 4.32852,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-garcet"
+ },
+ {
+  "id": "parc-josaphat",
+  "name": "Parc Josaphat",
+  "kind": "green",
+  "commune": "Schaerbeek",
+  "lat": 50.86402,
+  "lon": 4.38326,
+  "hours": "always",
+  "has": [
+   "play",
+   "wc"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-josaphat"
+ },
+ {
+  "id": "parc-rasquinet",
+  "name": "Parc Rasquinet",
+  "kind": "green",
+  "commune": "Schaerbeek",
+  "lat": 50.85945,
+  "lon": 4.37385,
+  "hours": "{m11}–{m2} 7:00–17:00 · {m3}–{m4} 7:00–19:00 · {m5}–{m8} 7:00–21:30 · {m9}–{m10} 7:00–17:00",
+  "has": [
+   "play",
+   "picnic",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-rasquinet"
+ },
+ {
+  "id": "parc-reine-verte",
+  "name": "Parc Reine-Verte",
+  "kind": "green",
+  "commune": "Schaerbeek",
+  "lat": 50.85965,
+  "lon": 4.36673,
+  "hours": "8:00–17:00",
+  "has": [
+   "play",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-reine-verte"
+ },
+ {
+  "id": "parc-simone-de-beauvoir-fontainas",
+  "name": "Parc Simone de Beauvoir (Fontainas)",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.846,
+  "lon": 4.34495,
+  "hours": "{m4}–{m9} 6:00–22:00 · {m10}–{m3} 7:00–21:00",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "wc",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-simone-de-beauvoir-parc-fontainas"
+ },
+ {
+  "id": "plaine-du-bourdon",
+  "name": "Plaine du Bourdon",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.78853,
+  "lon": 4.33187,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/plaine-du-bourdon"
+ },
+ {
+  "id": "plateau-avijl",
+  "name": "Plateau Avijl",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.7905,
+  "lon": 4.36244,
+  "hours": "always",
+  "has": [
+   "garden"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/plateau-avijl"
+ },
+ {
+  "id": "parc-forestier",
+  "name": "Parc Forestier",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.84126,
+  "lon": 4.31093,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-forestier"
+ },
+ {
+  "id": "parc-de-la-porte-de-ninove",
+  "name": "Parc de la Porte de Ninove",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.84901,
+  "lon": 4.33591,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/porte-de-ninove"
+ },
+ {
+  "id": "square-prince-leopold",
+  "name": "Square Prince Léopold",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.88365,
+  "lon": 4.34105,
+  "hours": "always",
+  "has": [
+   "play",
+   "water"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/square-prince-leopold"
+ },
+ {
+  "id": "parc-de-tour-taxis",
+  "name": "Parc de Tour & Taxis",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.86926,
+  "lon": 4.3441,
+  "hours": "always",
+  "has": [
+   "play",
+   "garden"
+  ],
+  "note": "wind",
+  "source": "https://gardens.brussels/fr/espaces-verts/tour-taxis"
+ },
+ {
+  "id": "val-d-or",
+  "name": "Val d'Or",
+  "kind": "green",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.85289,
+  "lon": 4.42993,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/val-dor"
+ },
+ {
+  "id": "vogelzang",
+  "name": "Vogelzang",
+  "kind": "green",
+  "commune": "Anderlecht",
+  "lat": 50.81192,
+  "lon": 4.26566,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic",
+   "water"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/vogelzang"
+ },
+ {
+  "id": "parc-gerard",
+  "name": "Parc Gérard",
+  "kind": "green",
+  "commune": "Etterbeek",
+  "lat": 50.84249,
+  "lon": 4.39711,
+  "hours": "{m1}–{m4} 9:00–18:00 · {m6}–{m7} 9:00–21:00 · {m8} 9:00–20:00 · {m9}–{m12} 9:00–18:30",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-gerard"
+ },
+ {
+  "id": "parc-ouest",
+  "name": "Parc Ouest",
+  "kind": "green",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85603,
+  "lon": 4.3256,
+  "hours": "{m10}–{m4} 10:30–18:00 · {m5}–{m9} 10:30–20:00",
+  "has": [
+   "picnic"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-ouest"
+ },
+ {
+  "id": "quai-des-materiaux",
+  "name": "Quai des Matériaux",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.86212,
+  "lon": 4.34868,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "wc",
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/quai-des-materiaux"
+ },
+ {
+  "id": "hippodrome-de-boitsfort",
+  "name": "Hippodrome de Boitsfort",
+  "kind": "green",
+  "commune": "Uccle",
+  "lat": 50.79389,
+  "lon": 4.39511,
+  "hours": "{m11}–{m2} 7:00–19:00 · {m3}–{m4} 6:00–21:00 · {m5}–{m8} 6:00–22:00 · {m9}–{m10} 7:00–20:00",
+  "has": [
+   "picnic",
+   "wc",
+   "dogs"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/hippodrome-de-boitsfort"
+ },
+ {
+  "id": "jardin-des-sculptures",
+  "name": "Jardin des Sculptures",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84144,
+  "lon": 4.35753,
+  "hours": "10:00–17:00",
+  "source": "https://gardens.brussels/fr/espaces-verts/jardin-des-sculptures"
+ },
+ {
+  "id": "parc-walckiers",
+  "name": "Parc Walckiers",
+  "kind": "green",
+  "commune": "Schaerbeek",
+  "lat": 50.87972,
+  "lon": 4.3872,
+  "hours": "{m10}–{m3} 9:45–16:30 · {m4} 8:15–18:30 · {m5}–{m8} 8:15–20:30 · {m9} 8:15–19:30",
+  "has": [
+   "garden"
+  ],
+  "source": "https://gardens.brussels/fr/espaces-verts/parc-walckiers"
+ },
+ {
+  "id": "square-de-meeus",
+  "name": "Square de Meeûs",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84022,
+  "lon": 4.36949,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "square-marguerite-duras",
+  "name": "Square Marguerite Duras",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.8545,
+  "lon": 4.34666,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "jardin-du-palais-des-academies",
+  "name": "Jardin du Palais des Académies",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84226,
+  "lon": 4.36577,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "square-gutenberg",
+  "name": "Square Gutenberg",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84802,
+  "lon": 4.37754,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "jardin-de-la-vallee-du-maelbeek",
+  "name": "Jardin de la Vallée du Maelbeek",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84397,
+  "lon": 4.3787,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "square-jean-jacobs",
+  "name": "Square Jean Jacobs",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.83524,
+  "lon": 4.3521,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "square-clementine",
+  "name": "Square Clémentine",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.88599,
+  "lon": 4.34356,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "parc-du-verregat",
+  "name": "Parc du Verregat",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89914,
+  "lon": 4.33241,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "square-frere-orban",
+  "name": "Square Frère-Orban",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.84349,
+  "lon": 4.3712,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "parc-bruyn",
+  "name": "Parc Bruyn",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.90883,
+  "lon": 4.38825,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "parc-du-solarium",
+  "name": "Parc du Solarium",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89136,
+  "lon": 4.37741,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "parc-cortenbach",
+  "name": "Parc Cortenbach",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89302,
+  "lon": 4.41692,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "parc-du-beemgracht",
+  "name": "Parc du Beemgracht",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89705,
+  "lon": 4.41857,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "parc-t-oogenblik",
+  "name": "Parc 't Oogenblik",
+  "kind": "green",
+  "commune": "Bruxelles",
+  "lat": 50.89215,
+  "lon": 4.41693,
+  "note": "cityPark",
+  "source": "https://opendata.brussels.be/explore/dataset/parcs_et_jardins_publics/"
+ },
+ {
+  "id": "grand-place",
+  "name": "Grand-Place",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.84673,
+  "lon": 4.35255,
+  "source": "https://www.visit.brussels/en/visitors/venue-details.Grand-Place.3743"
+ },
+ {
+  "id": "place-saint-gery",
+  "name": "Place Saint-Géry",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.84795,
+  "lon": 4.34725,
+  "source": "https://www.visit.brussels/en/visitors/what-to-do/the-lively-centre-with-its-wonderful-squares-and-terraces"
+ },
+ {
+  "id": "place-sainte-catherine",
+  "name": "Place Sainte-Catherine",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.85046,
+  "lon": 4.34787,
+  "market": [
+   6
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-du-samedi",
+  "name": "Place du Samedi",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.85168,
+  "lon": 4.35047,
+  "source": "https://www.visit.brussels/en/visitors/what-to-do/the-lively-centre-with-its-wonderful-squares-and-terraces"
+ },
+ {
+  "id": "place-du-vieux-marche-aux-grains",
+  "name": "Place du Vieux Marché aux Grains",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.84999,
+  "lon": 4.34656,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-du-jeu-de-balle",
+  "name": "Place du Jeu de Balle",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.83702,
+  "lon": 4.34579,
+  "market": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "source": "https://www.visit.brussels/fr/visiteurs/que-faire/shopping-a-bruxelles/marches-brocantes"
+ },
+ {
+  "id": "place-du-grand-sablon",
+  "name": "Place du Grand Sablon",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.84115,
+  "lon": 4.35452,
+  "market": [
+   4,
+   6,
+   7
+  ],
+  "source": "https://www.visit.brussels/fr/visiteurs/que-faire/shopping-a-bruxelles/marches-brocantes"
+ },
+ {
+  "id": "place-anneessens",
+  "name": "Place Anneessens",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.84385,
+  "lon": 4.34413,
+  "market": [
+   2
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-emile-bockstael",
+  "name": "Place Émile Bockstael",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.87714,
+  "lon": 4.34753,
+  "market": [
+   6
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-peter-benoit",
+  "name": "Place Peter Benoit",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.8956,
+  "lon": 4.38829,
+  "market": [
+   5
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-jean-rey",
+  "name": "Place Jean Rey",
+  "kind": "square",
+  "commune": "Bruxelles",
+  "lat": 50.8405,
+  "lon": 4.37945,
+  "source": "https://www.visit.brussels/en/visitors/what-to-do/the-lovely-squares-and-terraces-of-the-european-quarter"
+ },
+ {
+  "id": "place-flagey",
+  "name": "Place Flagey",
+  "kind": "square",
+  "commune": "Ixelles",
+  "lat": 50.82786,
+  "lon": 4.37253,
+  "market": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-du-chatelain",
+  "name": "Place du Châtelain",
+  "kind": "square",
+  "commune": "Ixelles",
+  "lat": 50.82468,
+  "lon": 4.36019,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-du-luxembourg",
+  "name": "Place du Luxembourg",
+  "kind": "square",
+  "commune": "Ixelles",
+  "lat": 50.8389,
+  "lon": 4.3726,
+  "market": [
+   2
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-de-londres",
+  "name": "Place de Londres",
+  "kind": "square",
+  "commune": "Ixelles",
+  "lat": 50.83783,
+  "lon": 4.36824,
+  "source": "https://www.visit.brussels/en/visitors/what-to-do/the-lovely-squares-and-terraces-of-the-european-quarter"
+ },
+ {
+  "id": "place-brugmann",
+  "name": "Place Brugmann",
+  "kind": "square",
+  "commune": "Ixelles",
+  "lat": 50.81741,
+  "lon": 4.35479,
+  "market": [
+   5
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "square-du-vieux-tilleul",
+  "name": "Square du Vieux Tilleul",
+  "kind": "square",
+  "commune": "Ixelles",
+  "lat": 50.80762,
+  "lon": 4.39179,
+  "market": [
+   4
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-jourdan",
+  "name": "Place Jourdan",
+  "kind": "square",
+  "commune": "Etterbeek",
+  "lat": 50.83709,
+  "lon": 4.3812,
+  "market": [
+   7
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "parvis-de-saint-gilles",
+  "name": "Parvis de Saint-Gilles",
+  "kind": "square",
+  "commune": "Saint-Gilles",
+  "lat": 50.8298,
+  "lon": 4.34611,
+  "market": [
+   3,
+   4,
+   6,
+   7
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-maurice-van-meenen",
+  "name": "Place Maurice Van Meenen",
+  "kind": "square",
+  "commune": "Saint-Gilles",
+  "lat": 50.82517,
+  "lon": 4.34595,
+  "market": [
+   1
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-dumon",
+  "name": "Place Dumon",
+  "kind": "square",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.83955,
+  "lon": 4.46534,
+  "market": [
+   2,
+   5,
+   6
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-des-maieurs",
+  "name": "Place des Maïeurs",
+  "kind": "square",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.8373,
+  "lon": 4.4315,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "parvis-sainte-alix",
+  "name": "Parvis Sainte-Alix",
+  "kind": "square",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.82778,
+  "lon": 4.46214,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-du-tomberg",
+  "name": "Place du Tomberg",
+  "kind": "square",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.84389,
+  "lon": 4.42589,
+  "market": [
+   4
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-saint-job",
+  "name": "Place Saint-Job",
+  "kind": "square",
+  "commune": "Uccle",
+  "lat": 50.79434,
+  "lon": 4.36591,
+  "market": [
+   1
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-jean-vander-elst",
+  "name": "Place Jean Vander Elst",
+  "kind": "square",
+  "commune": "Uccle",
+  "lat": 50.80355,
+  "lon": 4.33356,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-eugene-keym",
+  "name": "Place Eugène Keym",
+  "kind": "square",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.8094,
+  "lon": 4.4032,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-antoine-gilson",
+  "name": "Place Antoine Gilson",
+  "kind": "square",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.79831,
+  "lon": 4.41714,
+  "market": [
+   7
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-reine-astrid",
+  "name": "Place Reine Astrid",
+  "kind": "square",
+  "commune": "Jette",
+  "lat": 50.87268,
+  "lon": 4.32458,
+  "market": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-cardinal-mercier",
+  "name": "Place Cardinal Mercier",
+  "kind": "square",
+  "commune": "Jette",
+  "lat": 50.8804,
+  "lon": 4.32868,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-philippe-werrie",
+  "name": "Place Philippe Werrie",
+  "kind": "square",
+  "commune": "Jette",
+  "lat": 50.86823,
+  "lon": 4.33499,
+  "market": [
+   4
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-communale-de-molenbeek",
+  "name": "Place communale de Molenbeek",
+  "kind": "square",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85454,
+  "lon": 4.33867,
+  "market": [
+   7
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "parvis-saint-jean-baptiste",
+  "name": "Parvis Saint-Jean-Baptiste",
+  "kind": "square",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85669,
+  "lon": 4.33959,
+  "market": [
+   4
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-de-la-duchesse-de-brabant",
+  "name": "Place de la Duchesse de Brabant",
+  "kind": "square",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.84953,
+  "lon": 4.3294,
+  "market": [
+   2
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-des-chasseurs-ardennais",
+  "name": "Place des Chasseurs Ardennais",
+  "kind": "square",
+  "commune": "Schaerbeek",
+  "lat": 50.84931,
+  "lon": 4.39027,
+  "market": [
+   5
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-lehon",
+  "name": "Place Lehon",
+  "kind": "square",
+  "commune": "Schaerbeek",
+  "lat": 50.8646,
+  "lon": 4.37122,
+  "market": [
+   5
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "square-francois-riga",
+  "name": "Square François Riga",
+  "kind": "square",
+  "commune": "Schaerbeek",
+  "lat": 50.87461,
+  "lon": 4.38563,
+  "market": [
+   1
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-de-la-vaillance",
+  "name": "Place de la Vaillance",
+  "kind": "square",
+  "commune": "Anderlecht",
+  "lat": 50.8364,
+  "lon": 4.3058,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-saint-denis",
+  "name": "Place Saint-Denis",
+  "kind": "square",
+  "commune": "Forest",
+  "lat": 50.80972,
+  "lon": 4.31622,
+  "market": [
+   6
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "parvis-saint-antoine",
+  "name": "Parvis Saint-Antoine",
+  "kind": "square",
+  "commune": "Forest",
+  "lat": 50.82814,
+  "lon": 4.33113,
+  "market": [
+   4
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "place-docteur-schweitzer",
+  "name": "Place Docteur Schweitzer",
+  "kind": "square",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86435,
+  "lon": 4.29717,
+  "market": [
+   3
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "esplanade-saint-lazare",
+  "name": "Esplanade Saint-Lazare",
+  "kind": "square",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85746,
+  "lon": 4.36204,
+  "market": [
+   6
+  ],
+  "source": "https://opendata.brussels.be/explore/dataset/marches-alimentaires-region-bruxelloise/"
+ },
+ {
+  "id": "sport-val-maria",
+  "name": "Val Maria",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.90026,
+  "lon": 4.38277,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-saint-lambert",
+  "name": "Parc Saint-Lambert",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.84246,
+  "lon": 4.43628,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-parc-du-paradis-des-enfants",
+  "name": "Parc du Paradis des Enfants",
+  "kind": "sport",
+  "commune": "Etterbeek",
+  "lat": 50.82944,
+  "lon": 4.4058,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-de-la-senne",
+  "name": "Parc de la Senne",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.87033,
+  "lon": 4.36293,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-dolto",
+  "name": "Parc Dolto",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84682,
+  "lon": 4.3422,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-severine",
+  "name": "Place Séverine",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.83685,
+  "lon": 4.27826,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-des-chasseurs-ardennais",
+  "name": "Place des Chasseurs Ardennais",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.84921,
+  "lon": 4.39018,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-parc-faider",
+  "name": "Parc Faider",
+  "kind": "sport",
+  "commune": "Ixelles",
+  "lat": 50.82679,
+  "lon": 4.36107,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-rue-delaunoy",
+  "name": "Rue Delaunoy",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85441,
+  "lon": 4.32796,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-avenue-henri-liebrecht",
+  "name": "Avenue Henri Liebrecht",
+  "kind": "sport",
+  "commune": "Jette",
+  "lat": 50.8921,
+  "lon": 4.31735,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-louis-morichar",
+  "name": "Place Louis Morichar",
+  "kind": "sport",
+  "commune": "Saint-Gilles",
+  "lat": 50.82735,
+  "lon": 4.3477,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-de-la-patrie",
+  "name": "Place de la Patrie",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.85644,
+  "lon": 4.39137,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-plaine-de-jeux-renier-chalon",
+  "name": "Plaine de jeux Renier Chalon",
+  "kind": "sport",
+  "commune": "Ixelles",
+  "lat": 50.81884,
+  "lon": 4.36027,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-du-viaduc",
+  "name": "Parc du Viaduc",
+  "kind": "sport",
+  "commune": "Ixelles",
+  "lat": 50.83451,
+  "lon": 4.37456,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-jardins-de-fontenay-sous-bois",
+  "name": "Jardins de Fontenay-Sous-Bois",
+  "kind": "sport",
+  "commune": "Etterbeek",
+  "lat": 50.82975,
+  "lon": 4.39324,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-du-cinquantenaire",
+  "name": "Parc du Cinquantenaire",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84278,
+  "lon": 4.39056,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "petanque",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-des-fleuristes",
+  "name": "Rue des Fleuristes",
+  "kind": "sport",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86328,
+  "lon": 4.2903,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-de-la-petite-suisse",
+  "name": "Place de la Petite Suisse",
+  "kind": "sport",
+  "commune": "Ixelles",
+  "lat": 50.81699,
+  "lon": 4.38406,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-skatepark-du-quai-des-materiaux",
+  "name": "Skatepark du quai des Matériaux",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.86271,
+  "lon": 4.34909,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-avenue-de-versailles",
+  "name": "Avenue de Versailles",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89691,
+  "lon": 4.37542,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-du-laekenveld",
+  "name": "Square du Laekenveld",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.86751,
+  "lon": 4.34331,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-josaphat-avenue-voltaire",
+  "name": "Parc Josaphat (avenue Voltaire)",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.86401,
+  "lon": 4.38155,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-alphonse-lemmens",
+  "name": "Place Alphonse Lemmens",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.8457,
+  "lon": 4.33538,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-rue-de-monte-carlo",
+  "name": "Rue de Monte Carlo",
+  "kind": "sport",
+  "commune": "Forest",
+  "lat": 50.8094,
+  "lon": 4.32091,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-avenue-du-roi",
+  "name": "Avenue du Roi",
+  "kind": "sport",
+  "commune": "Saint-Gilles",
+  "lat": 50.82926,
+  "lon": 4.33383,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-josaphat-boulevard-lambermont",
+  "name": "Parc Josaphat (boulevard Lambermont)",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.86084,
+  "lon": 4.38974,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-rue-georges-ugeux",
+  "name": "Rue Georges Ugeux",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.78918,
+  "lon": 4.32333,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plaine-de-jeux-des-escargots",
+  "name": "Plaine de jeux des Escargots",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.8374,
+  "lon": 4.34763,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-auguste-renoir",
+  "name": "Rue Auguste Renoir",
+  "kind": "sport",
+  "commune": "Evere",
+  "lat": 50.87069,
+  "lon": 4.41016,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-sukkelweg",
+  "name": "Sukkelweg",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.8058,
+  "lon": 4.34901,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-simone-de-beauvoir",
+  "name": "Parc Simone de Beauvoir",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84579,
+  "lon": 4.34521,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-leopold",
+  "name": "Parc Léopold",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.83871,
+  "lon": 4.37745,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rouge-cloitre",
+  "name": "Rouge-Cloître",
+  "kind": "sport",
+  "commune": "Auderghem",
+  "lat": 50.81286,
+  "lon": 4.44103,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-jardin-botanique",
+  "name": "Jardin Botanique",
+  "kind": "sport",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85567,
+  "lon": 4.36414,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-elisabeth",
+  "name": "Parc Élisabeth",
+  "kind": "sport",
+  "commune": "Koekelberg",
+  "lat": 50.86396,
+  "lon": 4.32587,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-bois-de-la-cambre",
+  "name": "Bois de la Cambre",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.80118,
+  "lon": 4.38195,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-georges-henri",
+  "name": "Parc Georges Henri",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.84568,
+  "lon": 4.42046,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-des-linaigrettes",
+  "name": "Square des Linaigrettes",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.81768,
+  "lon": 4.28366,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-parc-de-la-jeunesse",
+  "name": "Parc de la Jeunesse",
+  "kind": "sport",
+  "commune": "Jette",
+  "lat": 50.88186,
+  "lon": 4.3333,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-roi-baudouin",
+  "name": "Parc Roi Baudouin",
+  "kind": "sport",
+  "commune": "Jette",
+  "lat": 50.88157,
+  "lon": 4.32322,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-de-l-allee-verte",
+  "name": "Rue de l'Allée Verte",
+  "kind": "sport",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.85946,
+  "lon": 4.29111,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-tenbosch",
+  "name": "Parc Tenbosch",
+  "kind": "sport",
+  "commune": "Ixelles",
+  "lat": 50.82026,
+  "lon": 4.36462,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-de-la-sauvagere",
+  "name": "Parc de la Sauvagère",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.78772,
+  "lon": 4.35028,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-d-osseghem",
+  "name": "Parc d'Osseghem",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.8958,
+  "lon": 4.34546,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-de-woluwe",
+  "name": "Parc de Woluwe",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.83071,
+  "lon": 4.42334,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-de-l-initiative",
+  "name": "Place de l'Initiative",
+  "kind": "sport",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86849,
+  "lon": 4.30304,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-du-solarium",
+  "name": "Parc du Solarium",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89105,
+  "lon": 4.37798,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-place-joseph-benoit-willems",
+  "name": "Place Joseph Benoît Willems",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.87525,
+  "lon": 4.34985,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-clos-sirius",
+  "name": "Clos Sirius",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.85149,
+  "lon": 4.41931,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-rue-des-palais-outre-ponts",
+  "name": "Rue des Palais Outre-Ponts",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.87711,
+  "lon": 4.36017,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plaine-aux-biches",
+  "name": "Plaine aux Biches",
+  "kind": "sport",
+  "commune": "Forest",
+  "lat": 50.81832,
+  "lon": 4.3341,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-pannenhuis",
+  "name": "Parc Pannenhuis",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.87325,
+  "lon": 4.34384,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-quai-a-la-chaux",
+  "name": "Quai à la Chaux",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.85556,
+  "lon": 4.34795,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-crickx",
+  "name": "Parc Crickx",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.83611,
+  "lon": 4.32051,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-scherdemael",
+  "name": "Parc Scherdemael",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.83353,
+  "lon": 4.29039,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque",
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-parc-meudon",
+  "name": "Parc Meudon",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89469,
+  "lon": 4.39493,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-parc-lacroix",
+  "name": "Parc Lacroix",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.87254,
+  "lon": 4.37732,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-adolphe-willemyns",
+  "name": "Rue Adolphe Willemyns",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.84026,
+  "lon": 4.28629,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-avenue-des-pleiades",
+  "name": "Avenue des Pléiades",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.85401,
+  "lon": 4.42318,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-des-brigittines",
+  "name": "Parc des Brigittines",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84052,
+  "lon": 4.34722,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball",
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-rue-de-sevigne",
+  "name": "Rue de Sévigné",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.84467,
+  "lon": 4.29036,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-marie-janson",
+  "name": "Place Marie Janson",
+  "kind": "sport",
+  "commune": "Saint-Gilles",
+  "lat": 50.83005,
+  "lon": 4.34719,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-avenue-de-la-chenaie",
+  "name": "Avenue de la Chênaie",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.79214,
+  "lon": 4.3486,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-parc-des-colombophiles",
+  "name": "Parc des Colombophiles",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.81846,
+  "lon": 4.29928,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-t-hof-te-overbeke",
+  "name": "'t Hof Te Overbeke",
+  "kind": "sport",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86042,
+  "lon": 4.28671,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-du-rempart-des-moines",
+  "name": "Rue du Rempart des Moines",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.85155,
+  "lon": 4.34328,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-de-la-rosee",
+  "name": "Parc de la Rosée",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.84519,
+  "lon": 4.33675,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-de-bruxelles",
+  "name": "Parc de Bruxelles",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84594,
+  "lon": 4.36313,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-avenue-mathieu-de-jonge",
+  "name": "Avenue Mathieu De Jonge",
+  "kind": "sport",
+  "commune": "Ganshoren",
+  "lat": 50.87897,
+  "lon": 4.31298,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-de-l-agronome",
+  "name": "Rue de l'Agronome",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.84261,
+  "lon": 4.29298,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-avenue-joseph-peereboom",
+  "name": "Avenue Joseph Peereboom",
+  "kind": "sport",
+  "commune": "Ganshoren",
+  "lat": 50.8782,
+  "lon": 4.30803,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plaine-de-jeux-neuberger",
+  "name": "Plaine de jeux Neuberger",
+  "kind": "sport",
+  "commune": "Ganshoren",
+  "lat": 50.87635,
+  "lon": 4.3051,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-rue-roobaert",
+  "name": "Rue Roobaert",
+  "kind": "sport",
+  "commune": "Ganshoren",
+  "lat": 50.87702,
+  "lon": 4.30311,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-marguerite",
+  "name": "Square Marguerite",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84698,
+  "lon": 4.38542,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-keith-haring",
+  "name": "Parc Keith Haring",
+  "kind": "sport",
+  "commune": "Etterbeek",
+  "lat": 50.83629,
+  "lon": 4.38591,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-robert-willame",
+  "name": "Rue Robert Willame",
+  "kind": "sport",
+  "commune": "Auderghem",
+  "lat": 50.81644,
+  "lon": 4.42394,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-jacques-franck",
+  "name": "Square Jacques Franck",
+  "kind": "sport",
+  "commune": "Saint-Gilles",
+  "lat": 50.83228,
+  "lon": 4.3413,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-saint-remy",
+  "name": "Parc Saint-Rémy",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.86259,
+  "lon": 4.33952,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-astrid",
+  "name": "Parc Astrid",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.833,
+  "lon": 4.29501,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-dries",
+  "name": "Dries",
+  "kind": "sport",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.80221,
+  "lon": 4.39732,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-felix-delhaye",
+  "name": "Square Félix Delhaye",
+  "kind": "sport",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85169,
+  "lon": 4.37987,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-avenue-georges-benoidt",
+  "name": "Avenue Georges Benoidt",
+  "kind": "sport",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.79976,
+  "lon": 4.41407,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-de-la-duchesse-de-brabant",
+  "name": "Place de la Duchesse de Brabant",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.84968,
+  "lon": 4.32926,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-des-muses",
+  "name": "Parc des Muses",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85465,
+  "lon": 4.3172,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-des-resedas",
+  "name": "Parc des Résédas",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.82385,
+  "lon": 4.3011,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque",
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-avenue-de-la-gazelle",
+  "name": "Avenue de la Gazelle",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.77962,
+  "lon": 4.34438,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-avenue-du-gibet",
+  "name": "Avenue du Gibet",
+  "kind": "sport",
+  "commune": "Evere",
+  "lat": 50.86507,
+  "lon": 4.42373,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-sainte-elisabeth",
+  "name": "Rue Sainte-Elisabeth",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89316,
+  "lon": 4.41804,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-place-de-linde",
+  "name": "Place de Linde",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.8358,
+  "lon": 4.29958,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-dreve-des-equipages",
+  "name": "Drève des Équipages",
+  "kind": "sport",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.78796,
+  "lon": 4.42332,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-huybrechts",
+  "name": "Parc Huybrechts",
+  "kind": "sport",
+  "commune": "Jette",
+  "lat": 50.87093,
+  "lon": 4.33603,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-avenue-de-la-fecondite",
+  "name": "Avenue de la Fécondité",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.83787,
+  "lon": 4.27696,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-petit-chemin-vert",
+  "name": "Petit chemin Vert",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89845,
+  "lon": 4.39523,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-de-la-porte-de-ninove",
+  "name": "Parc de la Porte de Ninove",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.84913,
+  "lon": 4.33401,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-parc-de-biestebroeck",
+  "name": "Parc de Biestebroeck",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.83468,
+  "lon": 4.31124,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-des-chalets",
+  "name": "Rue des Châlets",
+  "kind": "sport",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86859,
+  "lon": 4.28653,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-de-tour-taxis",
+  "name": "Parc de Tour & Taxis",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.87099,
+  "lon": 4.3419,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-des-etangs",
+  "name": "Parc des Étangs",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.82541,
+  "lon": 4.28537,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-rue-picardie",
+  "name": "Rue Picardie",
+  "kind": "sport",
+  "commune": "Evere",
+  "lat": 50.87735,
+  "lon": 4.39535,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-montagne-de-saint-job",
+  "name": "Montagne de Saint-Job",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.79072,
+  "lon": 4.36533,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-du-melkriek",
+  "name": "Rue du Melkriek",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.78771,
+  "lon": 4.32514,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-du-bon-pasteur",
+  "name": "Parc du Bon Pasteur",
+  "kind": "sport",
+  "commune": "Evere",
+  "lat": 50.88119,
+  "lon": 4.39913,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-gaucheret",
+  "name": "Parc Gaucheret",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.86429,
+  "lon": 4.36021,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-josaphat-chaussee-de-haecht",
+  "name": "Parc Josaphat (chaussée de Haecht)",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.86833,
+  "lon": 4.38382,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-du-verregat",
+  "name": "Parc du Verregat",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89835,
+  "lon": 4.33181,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "petanque",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-victoria",
+  "name": "Parc Victoria",
+  "kind": "sport",
+  "commune": "Koekelberg",
+  "lat": 50.85925,
+  "lon": 4.32945,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-bonnevie",
+  "name": "Parc Bonnevie",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85631,
+  "lon": 4.33672,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-cite-de-l-amitie",
+  "name": "Cité de l'Amitié",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.84535,
+  "lon": 4.46394,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-pirsoul",
+  "name": "Parc Pirsoul",
+  "kind": "sport",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86443,
+  "lon": 4.29304,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-sentier-du-zircon",
+  "name": "Sentier du Zircon",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89542,
+  "lon": 4.32258,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "petanque",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-du-nouveau-marche-aux-grains",
+  "name": "Place du Nouveau Marché aux Grains",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.85092,
+  "lon": 4.34465,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-du-busselenberg",
+  "name": "Parc du Busselenberg",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.83009,
+  "lon": 4.30246,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-parc-pierron",
+  "name": "Parc Pierron",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85038,
+  "lon": 4.33535,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-rasquinet",
+  "name": "Parc Rasquinet",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.8595,
+  "lon": 4.37365,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-saint-francois",
+  "name": "Parc Saint-François",
+  "kind": "sport",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85716,
+  "lon": 4.36535,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parc-maximilien-avenue-de-l-heliport",
+  "name": "Parc Maximilien (avenue de l'Héliport)",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.86229,
+  "lon": 4.35519,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-de-l-arrosoir",
+  "name": "Rue de l'Arrosoir",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.8358,
+  "lon": 4.34382,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-prince-leopold",
+  "name": "Square Prince Léopold",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.88366,
+  "lon": 4.34071,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "petanque",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mail-de-la-haquenee",
+  "name": "Mail de la Haquenée",
+  "kind": "sport",
+  "commune": "Evere",
+  "lat": 50.86006,
+  "lon": 4.40789,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-clemenceau",
+  "name": "Place Clemenceau",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.8413,
+  "lon": 4.33068,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-jardin-du-chat",
+  "name": "Jardin du Chat",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.81104,
+  "lon": 4.34323,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-place-du-rinsdelle",
+  "name": "Place du Rinsdelle",
+  "kind": "sport",
+  "commune": "Etterbeek",
+  "lat": 50.83376,
+  "lon": 4.39577,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plaine-de-liverpool",
+  "name": "Plaine de Liverpool",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.84453,
+  "lon": 4.33218,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-palfyn",
+  "name": "Square Palfyn",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89365,
+  "lon": 4.32786,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "petanque",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-de-la-pede",
+  "name": "Parc de la Pede",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.82804,
+  "lon": 4.29865,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-forestier-place-du-repos",
+  "name": "Parc Forestier (place du Repos)",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.84018,
+  "lon": 4.31206,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-forestier-rue-demosthene",
+  "name": "Parc Forestier (rue Démosthène)",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.84211,
+  "lon": 4.31138,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-parc-de-la-porte-de-hal",
+  "name": "Parc de la Porte de Hal",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.833,
+  "lon": 4.34818,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-maximilien-boulevard-simon-bolivar",
+  "name": "Parc Maximilien (boulevard Simon Bolivar)",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.86255,
+  "lon": 4.35281,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-de-la-querelle",
+  "name": "Rue de la Querelle",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.83942,
+  "lon": 4.34468,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-jean-baptiste-verheyden",
+  "name": "Rue Jean-Baptiste Verheyden",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Pierre",
+  "lat": 50.84429,
+  "lon": 4.45997,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-avenue-henri-lafontaine",
+  "name": "Avenue Henri Lafontaine",
+  "kind": "sport",
+  "commune": "Woluwe-Saint-Lambert",
+  "lat": 50.85889,
+  "lon": 4.44175,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-skatepark-des-ursulines",
+  "name": "Skatepark des Ursulines",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84182,
+  "lon": 4.35026,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-rue-de-jerusalem",
+  "name": "Rue de Jérusalem",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.86601,
+  "lon": 4.37829,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-place-lehon",
+  "name": "Place Lehon",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.86446,
+  "lon": 4.37124,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-chome-wyns",
+  "name": "Rue Chomé-Wyns",
+  "kind": "sport",
+  "commune": "Anderlecht",
+  "lat": 50.83879,
+  "lon": 4.32522,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-boulevard-de-l-abattoir",
+  "name": "Boulevard de l'Abattoir",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84537,
+  "lon": 4.33861,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-reine-verte",
+  "name": "Parc Reine-Verte",
+  "kind": "sport",
+  "commune": "Schaerbeek",
+  "lat": 50.86,
+  "lon": 4.36605,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rue-de-montserrat",
+  "name": "Rue de Montserrat",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.8348,
+  "lon": 4.34928,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-skatepark-place-leopold-wiener",
+  "name": "Skatepark, place Léopold Wiener",
+  "kind": "sport",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.79844,
+  "lon": 4.41859,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-chaussee-de-neerstalle",
+  "name": "Chaussée de Neerstalle",
+  "kind": "sport",
+  "commune": "Uccle",
+  "lat": 50.79868,
+  "lon": 4.31904,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-de-chatelaillon-plage",
+  "name": "Square de Châtelaillon-Plage",
+  "kind": "sport",
+  "commune": "Ixelles",
+  "lat": 50.83447,
+  "lon": 4.36817,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-skatepark-chaussee-de-vilvorde",
+  "name": "Skatepark, chaussée de Vilvorde",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89043,
+  "lon": 4.39326,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-tour-taxis-place-de-la-musique",
+  "name": "Tour & Taxis, place de la Musique",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.86547,
+  "lon": 4.34914,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "petanque",
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-avenue-wannecouter",
+  "name": "Avenue Wannecouter",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89943,
+  "lon": 4.35931,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-allee-de-l-amethyste",
+  "name": "Allée de l'Améthyste",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89638,
+  "lon": 4.32485,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "petanque",
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-parc-de-laeken",
+  "name": "Parc de Laeken",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89303,
+  "lon": 4.35012,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-bruyn",
+  "name": "Parc Bruyn",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.90874,
+  "lon": 4.38804,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-quai-au-foin",
+  "name": "Quai au Foin",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.85467,
+  "lon": 4.34672,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-rue-du-rempart-des-moines-sud",
+  "name": "Rue du Rempart des Moines (sud)",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84993,
+  "lon": 4.34267,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-rue-de-la-verdure",
+  "name": "Rue de la Verdure",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.84444,
+  "lon": 4.34376,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-square-jean-jacobs",
+  "name": "Square Jean Jacobs",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.83523,
+  "lon": 4.35208,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "pingpong"
+  ]
+ },
+ {
+  "id": "sport-parc-t-sleutelgat",
+  "name": "Parc 't Sleutelgat",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.89202,
+  "lon": 4.41705,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "fitness",
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-quai-des-materiaux-avenue-du-port",
+  "name": "Quai des Matériaux, avenue du Port",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.85987,
+  "lon": 4.34651,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-avenue-jules-bordet",
+  "name": "Avenue Jules Bordet",
+  "kind": "sport",
+  "commune": "Bruxelles",
+  "lat": 50.87755,
+  "lon": 4.41127,
+  "note": "bxlCity",
+  "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-marie-jose",
+  "name": "Parc Marie-José",
+  "kind": "sport",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85156,
+  "lon": 4.32008,
+  "note": "bxlSport",
+  "source": "https://geodata.environnement.brussels/client/view/d0f7bbf4-1916-4e2c-8b71-84e66ffd1f9d",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "musee-de-la-banque-nationale",
+  "name": "Musée de la Banque nationale",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84985,
+  "lon": 4.35728,
+  "address": "Rue Montagne aux Herbes Potagères 57",
+  "hours": "{1}–{5} 9:00–17:00",
+  "note": "freeEntry",
+  "source": "https://museum.nbb.be/fr/informations-pratiques",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "parlamentarium",
+  "name": "Parlamentarium",
+  "kind": "culture",
+  "commune": "Ixelles",
+  "lat": 50.83966,
+  "lon": 4.37248,
+  "address": "Place du Luxembourg 100",
+  "hours": "{1} 13:00–18:00 · {2}–{5} 9:00–18:00 · {6} {7} 10:00–18:00",
+  "note": "parlamentarium",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "maison-de-l-histoire-europeenne",
+  "name": "Maison de l'histoire européenne",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.83938,
+  "lon": 4.37864,
+  "address": "Rue Belliard 135",
+  "hours": "{1} 13:00–18:00 · {2}–{5} 9:00–18:00 · {6} {7} 10:00–18:00",
+  "note": "freeEntry",
+  "source": "https://historia.europa.eu/fr",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "experience-europe",
+  "name": "Experience Europe",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84294,
+  "lon": 4.38417,
+  "address": "Rue Archimède 1",
+  "hours": "{1} 13:00–18:00 · {2}–{5} 9:00–18:00 · {6} {7} 10:00–18:00",
+  "note": "freeEntry",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "musee-meunier",
+  "name": "Musée Meunier",
+  "kind": "culture",
+  "commune": "Ixelles",
+  "lat": 50.81912,
+  "lon": 4.3671,
+  "address": "Rue de l'Abbaye 59",
+  "hours": "{2}–{5} 10:00–12:00, 12:45–17:00",
+  "note": "freeEntry",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "musee-de-la-resistance",
+  "name": "Musée de la Résistance",
+  "kind": "culture",
+  "commune": "Anderlecht",
+  "lat": 50.83933,
+  "lon": 4.32791,
+  "address": "Rue Van Lint 14",
+  "hours": "{1}–{5} 9:00–17:00",
+  "note": "freeMuseumList",
+  "source": "https://www.museumresistance.be/",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "halles-saint-gery",
+  "name": "Halles Saint-Géry",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84802,
+  "lon": 4.34743,
+  "address": "Place Saint-Géry 1",
+  "hours": "10:00–18:00",
+  "note": "freeExpo",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "archiefstuk-amvb",
+  "name": "Archiefstuk (AMVB)",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.85527,
+  "lon": 4.34898,
+  "address": "Quai aux Pierres de Taille 28",
+  "hours": "{1}–{5} 9:00–16:00",
+  "note": "freeEntryHol",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "archives-et-musee-de-la-litterature",
+  "name": "Archives et Musée de la Littérature",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84366,
+  "lon": 4.35534,
+  "address": "Mont des Arts 28",
+  "hours": "{1}–{5} 9:00–17:00",
+  "note": "aml",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "musee-de-mineralogie-ulb",
+  "name": "Musée de minéralogie (ULB)",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.81192,
+  "lon": 4.38443,
+  "address": "Avenue Antoine Depage 30",
+  "hours": "10:00–16:00",
+  "note": "univMuseum",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "espace-allende-ulb",
+  "name": "Espace Allende (ULB)",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.81323,
+  "lon": 4.38174,
+  "address": "Avenue Paul Héger 22",
+  "note": "univMuseum",
+  "source": "https://www.brusselsmuseums.be/fr/musees",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "kanal",
+  "name": "Kanal",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.85867,
+  "lon": 4.34791,
+  "address": "Square Sainctelette 21",
+  "hours": "{3}–{7} 8:00–24:00",
+  "note": "kanal",
+  "source": "https://kanal.brussels/fr/visite",
+  "types": [
+   "art",
+   "sites"
+  ]
+ },
+ {
+  "id": "iselp",
+  "name": "ISELP",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.83791,
+  "lon": 4.35795,
+  "address": "Boulevard de Waterloo 31",
+  "hours": "{2}–{6} 11:00–18:00",
+  "note": "freeEntryHol",
+  "private": true,
+  "source": "https://iselp.be/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "la-loge",
+  "name": "La Loge",
+  "kind": "culture",
+  "commune": "Ixelles",
+  "lat": 50.82846,
+  "lon": 4.36565,
+  "address": "Rue de l'Ermitage 86",
+  "hours": "{4}–{7} 13:00–18:00",
+  "note": "laloge",
+  "private": true,
+  "source": "https://www.la-loge.be/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "contretype",
+  "name": "Contretype",
+  "kind": "culture",
+  "commune": "Saint-Gilles",
+  "lat": 50.83385,
+  "lon": 4.34171,
+  "address": "Cité Fontainas 4A",
+  "hours": "{3}–{5} 12:00–18:00 · {6} {7} 13:00–18:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://www.contretype.org/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "geopolis",
+  "name": "Géopolis",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84002,
+  "lon": 4.34673,
+  "address": "Rue des Tanneurs 58",
+  "hours": "{2}–{7} 13:00–17:30",
+  "note": "geopolis",
+  "private": true,
+  "source": "https://geopolis.brussels/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "maison-des-arts-de-schaerbeek",
+  "name": "Maison des Arts de Schaerbeek",
+  "kind": "culture",
+  "commune": "Schaerbeek",
+  "lat": 50.85951,
+  "lon": 4.37063,
+  "address": "Chaussée de Haecht 147",
+  "hours": "{2}–{5} 11:00–17:00 · {6} {7} 11:00–18:00",
+  "note": "expo",
+  "source": "https://www.lamaisondesarts.be/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "cathedrale-saints-michel-et-gudule",
+  "name": "Cathédrale Saints-Michel-et-Gudule",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84785,
+  "lon": 4.36017,
+  "address": "Place Sainte-Gudule",
+  "hours": "{1}–{5} 8:00–18:00 · {6} 8:00–17:00 · {7} 13:00–18:00",
+  "note": "bxlCathedral",
+  "source": "https://cathedralisbruxellensis.be/fr/visite/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "basilique-de-koekelberg",
+  "name": "Basilique de Koekelberg",
+  "kind": "culture",
+  "commune": "Koekelberg",
+  "lat": 50.86672,
+  "lon": 4.31712,
+  "address": "Parvis de la Basilique",
+  "hours": "{m4}–{m10} 9:00–18:00 · {m11}–{m3} 10:00–17:00",
+  "note": "basilica",
+  "source": "https://www.basilicakoekelberg.be/",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "eglise-notre-dame-du-sablon",
+  "name": "Église Notre-Dame du Sablon",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84036,
+  "lon": 4.35603,
+  "address": "Rue des Sablons",
+  "note": "church",
+  "source": "https://www.visit.brussels/en/visitors/what-to-do/brussels-on-a-budget/la-ville-est-a-vous---balades-gratuites-et-parcs-",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "grotte-notre-dame-de-lourdes",
+  "name": "Grotte Notre-Dame de Lourdes",
+  "kind": "culture",
+  "commune": "Jette",
+  "lat": 50.87559,
+  "lon": 4.33764,
+  "address": "Rue Léopold Ier 296",
+  "note": "church",
+  "source": "https://www.visit.brussels/en/visitors/what-to-do/brussels-on-a-budget/la-ville-est-a-vous---balades-gratuites-et-parcs-",
+  "types": [
+   "sites"
+  ]
+ },
+ {
+  "id": "muntpunt",
+  "name": "Muntpunt",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84941,
+  "lon": 4.35355,
+  "address": "Place de la Monnaie 6",
+  "hours": "{1}–{5} 11:00–18:00",
+  "note": "muntpunt",
+  "source": "https://www.muntpunt.be/huisregels",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-saint-gilles",
+  "name": "Bibliothèque de Saint-Gilles",
+  "kind": "culture",
+  "commune": "Saint-Gilles",
+  "lat": 50.82976,
+  "lon": 4.34582,
+  "address": "Rue de Rome 28",
+  "hours": "{2} 12:00–17:00 · {3} 14:00–19:00 · {4} {5} 14:00–18:00 · {6} 9:00–13:00",
+  "note": "bxlibNoCard",
+  "source": "https://www.bibliosaintgilles.be/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-jette",
+  "name": "Bibliothèque de Jette",
+  "kind": "culture",
+  "commune": "Jette",
+  "lat": 50.88054,
+  "lon": 4.32788,
+  "address": "Place Cardinal Mercier 10",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-l-espace-careme",
+  "name": "Bibliothèque de l'Espace Carême",
+  "kind": "culture",
+  "commune": "Anderlecht",
+  "lat": 50.83697,
+  "lon": 4.30695,
+  "address": "Rue du Chapelain 1",
+  "hours": "{2} {4} {5} 14:00–18:00 · {3} 10:00–18:00 · {6} 10:00–16:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-d-auderghem",
+  "name": "Bibliothèque d'Auderghem",
+  "kind": "culture",
+  "commune": "Auderghem",
+  "lat": 50.81721,
+  "lon": 4.42782,
+  "address": "Boulevard du Souverain 187",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-berchem-sainte-agathe",
+  "name": "Bibliothèque de Berchem-Sainte-Agathe",
+  "kind": "culture",
+  "commune": "Berchem-Sainte-Agathe",
+  "lat": 50.86245,
+  "lon": 4.2964,
+  "address": "Rue des Soldats 21",
+  "hours": "{1} 13:30–20:00 · {2} {5} 13:30–18:00 · {3} 11:30–18:00 · {6} 9:00–13:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-herge",
+  "name": "Bibliothèque Hergé",
+  "kind": "culture",
+  "commune": "Etterbeek",
+  "lat": 50.836,
+  "lon": 4.39507,
+  "address": "Avenue de la Chasse 211",
+  "hours": "{2} 14:00–18:00 · {3} {5} 14:00–19:00 · {4} 10:00–18:00 · {6} 9:00–13:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-romain-rolland",
+  "name": "Bibliothèque Romain Rolland",
+  "kind": "culture",
+  "commune": "Evere",
+  "lat": 50.87252,
+  "lon": 4.4033,
+  "address": "Square Hoedemaekers 10",
+  "hours": "{2} 15:30–19:30 · {3} 10:00–12:00, 13:00–17:00 · {4} {5} 14:00–18:00 · {6} 9:00–13:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-forest-biblif",
+  "name": "Bibliothèque de Forest (Biblif)",
+  "kind": "culture",
+  "commune": "Forest",
+  "lat": 50.82774,
+  "lon": 4.32934,
+  "address": "Rue de Belgrade 17",
+  "hours": "{2} {3} 14:00–19:00 · {4} 10:00–13:00 · {5} 12:00–17:00 · {6} 9:30–13:30",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-d-ixelles",
+  "name": "Bibliothèque d'Ixelles",
+  "kind": "culture",
+  "commune": "Ixelles",
+  "lat": 50.83231,
+  "lon": 4.36538,
+  "address": "Rue Mercelis 19",
+  "hours": "{2} 10:00–18:00 · {3} 13:00–19:00 · {4} {5} 13:00–18:00 · {6} 10:00–16:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-molenbeek-n-1",
+  "name": "Bibliothèque de Molenbeek n° 1",
+  "kind": "culture",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85743,
+  "lon": 4.33555,
+  "address": "Rue Tazieaux 25",
+  "hours": "{1} 15:00–18:00 · {2} 15:00–17:00 · {3} 13:00–18:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-jacqueline-harpman",
+  "name": "Bibliothèque Jacqueline Harpman",
+  "kind": "culture",
+  "commune": "Molenbeek-Saint-Jean",
+  "lat": 50.85774,
+  "lon": 4.31208,
+  "address": "Rue des Béguines 103",
+  "hours": "{2} 9:00–13:00 · {3} 10:00–13:00, 14:00–18:00 · {4} 13:00–18:00 · {5} 10:00–13:00, 14:00–17:00 · {6} 9:00–13:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-mille-et-une-pages",
+  "name": "Bibliothèque Mille et une Pages",
+  "kind": "culture",
+  "commune": "Schaerbeek",
+  "lat": 50.85963,
+  "lon": 4.36835,
+  "address": "Place de la Reine 1",
+  "hours": "{2} 13:00–19:00 · {3} 10:00–12:00, 13:00–19:00 · {4} 12:00–18:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-sesame",
+  "name": "Bibliothèque Sésame",
+  "kind": "culture",
+  "commune": "Schaerbeek",
+  "lat": 50.87027,
+  "lon": 4.38373,
+  "address": "Boulevard Lambermont 200",
+  "hours": "{1} 10:00–12:00, 13:00–18:00 · {2} 13:00–19:00 · {3} 10:00–12:00, 13:00–19:00 · {4} 12:00–18:00 · {6} 9:30–15:30",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-thomas-owen",
+  "name": "Bibliothèque Thomas Owen",
+  "kind": "culture",
+  "commune": "Schaerbeek",
+  "lat": 50.84818,
+  "lon": 4.39989,
+  "address": "Avenue de Roodebeek 111",
+  "hours": "{1} 13:00–17:00 · {3} 13:00–19:00 · {5} 15:00–19:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-saint-josse",
+  "name": "Bibliothèque de Saint-Josse",
+  "kind": "culture",
+  "commune": "Saint-Josse-ten-Noode",
+  "lat": 50.85244,
+  "lon": 4.37007,
+  "address": "Rue de la Limite 2",
+  "hours": "{1} 15:00–18:00 · {2} {4} 11:00–17:00 · {3} 12:00–19:00 · {6} 9:00–13:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-d-uccle-centre",
+  "name": "Bibliothèque d'Uccle Centre",
+  "kind": "culture",
+  "commune": "Uccle",
+  "lat": 50.80541,
+  "lon": 4.33909,
+  "address": "Rue du Doyenné 64",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-du-homborch",
+  "name": "Bibliothèque du Homborch",
+  "kind": "culture",
+  "commune": "Uccle",
+  "lat": 50.77657,
+  "lon": 4.34171,
+  "address": "Avenue d'Homborchveld 30",
+  "hours": "{1} {5} 15:00–18:00 · {3} 14:00–18:00 · {6} 10:00–16:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-le-phare",
+  "name": "Bibliothèque Le Phare",
+  "kind": "culture",
+  "commune": "Uccle",
+  "lat": 50.80718,
+  "lon": 4.3707,
+  "address": "Chaussée de Waterloo 935",
+  "hours": "{2} 13:00–19:00 · {3} 10:00–18:00 · {4} 13:00–18:00 · {5} 12:00–18:00 · {6} 10:00–17:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-des-riches-claires",
+  "name": "Bibliothèque des Riches Claires",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84688,
+  "lon": 4.34637,
+  "address": "Rue des Riches Claires 24",
+  "hours": "{1} {2} 12:00–18:00 · {3}–{5} 10:00–18:00 · {6} 9:00–15:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-laeken",
+  "name": "Bibliothèque de Laeken",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.87634,
+  "lon": 4.34796,
+  "address": "Boulevard Emile Bockstael 246",
+  "hours": "{1} 14:00–19:00 · {2} {4} {5} 10:00–13:00, 14:00–18:00 · {3} 12:30–18:00 · {6} 9:00–12:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-bruegel",
+  "name": "Bibliothèque Bruegel",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.83656,
+  "lon": 4.34793,
+  "address": "Rue Haute 245",
+  "hours": "{1} 12:00–18:00 · {2} {3} {5} 10:00–18:00 · {6} 9:00–12:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-brunfaut",
+  "name": "Bibliothèque Brunfaut",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.89427,
+  "lon": 4.32202,
+  "address": "Cité Modèle",
+  "hours": "{2}–{5} 13:00–18:00 · {6} 9:00–12:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-haren",
+  "name": "Bibliothèque de Haren",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.89258,
+  "lon": 4.42064,
+  "address": "Rue de la Paroisse 34",
+  "hours": "{1} 15:00–18:00 · {2} 9:00–13:00 · {3} {4} 14:00–18:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-adolphe-max",
+  "name": "Bibliothèque Adolphe Max",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84857,
+  "lon": 4.37836,
+  "address": "Rue des Éburons 11",
+  "hours": "{1} {3} {4} {5} 13:00–18:00 · {6} 9:00–12:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-brand-whitlock-bdtheque",
+  "name": "Bibliothèque Brand Whitlock (BDthèque)",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.84149,
+  "lon": 4.35608,
+  "address": "Rue Sainte-Anne 10",
+  "hours": "{2}–{5} 12:30–18:00 · {6} 9:00–12:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-charles-janssen",
+  "name": "Bibliothèque Charles Janssen",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.8537,
+  "lon": 4.35368,
+  "address": "Boulevard Emile Jacqmain 62",
+  "hours": "{1} {2} {4} {5} 13:00–18:00 · {3} 10:00–18:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-de-neder-over-heembeek",
+  "name": "Bibliothèque de Neder-Over-Heembeek",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.89555,
+  "lon": 4.38984,
+  "address": "Rue François Vekemans 63",
+  "hours": "{1} 13:00–18:00 · {2} {3} {5} 9:00–12:00, 13:00–18:00 · {6} 9:00–12:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-du-mutsaard",
+  "name": "Bibliothèque du Mutsaard",
+  "kind": "culture",
+  "commune": "Bruxelles",
+  "lat": 50.89915,
+  "lon": 4.35852,
+  "address": "Rue Gustave Demanet 82",
+  "hours": "{3} {5} 12:30–18:00 · {6} 9:00–12:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-espace-delvaux",
+  "name": "Bibliothèque Espace Delvaux",
+  "kind": "culture",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.80901,
+  "lon": 4.40266,
+  "address": "Rue Gratès 3",
+  "hours": "{2} {4} {5} 15:00–18:30 · {3} 11:30–19:00 · {6} 10:00–16:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "bibliotheque-des-trois-tilleuls",
+  "name": "Bibliothèque des Trois Tilleuls",
+  "kind": "culture",
+  "commune": "Watermael-Boitsfort",
+  "lat": 50.79986,
+  "lon": 4.41635,
+  "address": "Rue des Trois Tilleuls 32",
+  "hours": "{1} 15:30–19:00 · {3} 14:00–18:00 · {5} 11:30–13:30 · {6} 10:00–13:00",
+  "note": "bxlib",
+  "source": "https://biblio.brussels/page/infos-pratiques",
+  "types": [
+   "books"
+  ]
+ }
+]

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>Slargo, Marseille — Mindsence</title>
-<meta name="claude:search" content="A plain black and white map of places in Marseille that are free to enter: parks, squares, seaside, sport and cultural places. Pick a place to see its hours and share an invitation to meet there. In French, English and Italian.">
-<meta name="description" content="Une carte des lieux ouverts à tous à Marseille.">
+<meta name="claude:search" content="A plain black and white map of places in Marseille and Brussels that are free to enter: parks, squares, seaside, sport and cultural places. Pick a place to see its hours and share an invitation to meet there. In French, English, Italian and Portuguese.">
+<meta name="description" content="Une carte des lieux ouverts à tous, à Marseille et à Bruxelles.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://mindsence.fr/slargo/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Slargo, Marseille">
-<meta property="og:description" content="Une carte des lieux ouverts à tous à Marseille.">
+<meta property="og:title" content="Slargo">
+<meta property="og:description" content="Une carte des lieux ouverts à tous, à Marseille et à Bruxelles.">
 <meta property="og:url" content="https://mindsence.fr/slargo/">
 <link rel="icon" href="../assets/img/favicon.png" type="image/png">
 <link rel="stylesheet" href="vendor/leaflet.css">
@@ -18,14 +18,15 @@
 <body>
 <header>
   <h1 data-t="title">Slargo</h1>
-  <nav id="langs" aria-label="Langue / Language / Lingua">
-    <button lang="fr" data-lang="fr">fr</button><button lang="en" data-lang="en">en</button><button lang="it" data-lang="it">it</button>
+  <nav id="langs" aria-label="Langue / Language / Lingua / Língua">
+    <button lang="fr" data-lang="fr">fr</button><button lang="en" data-lang="en">en</button><button lang="it" data-lang="it">it</button><button lang="pt" data-lang="pt">pt</button>
   </nav>
 </header>
 <main>
   <div id="map" role="region" data-t-label="map"></div>
   <section id="panel">
     <div id="list-view">
+      <div id="cities" role="group" data-t-label="city"></div>
       <p data-t="intro"></p>
       <input id="search" type="search" autocomplete="off" data-t-placeholder="search" data-t-label="search">
       <div id="filters" role="group" data-t-label="filter"></div>

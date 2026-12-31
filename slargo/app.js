@@ -10,9 +10,21 @@
   if (!TEXT[lang]) lang = 'en';
   let kind = 'all', type = null, places = [], current = null, view = 'list', listScroll = 0;
   const markers = new Map();
-  const t = k => TEXT[lang][k];
+  // In a sentence, {city} becomes the name of the city shown.
+  const t = k => { const s = TEXT[lang][k]; return typeof s === 'string' ? s.replace('{city}', () => cityName(city)) : s; };
+  const cityName = c => CONFIG.cities[c].name[lang];
 
-  const map = L.map('map', { zoomControl: false, minZoom: 11, maxZoom: 18, maxBounds: [[43.195, 5.27], [43.40, 5.54]], maxBoundsViscosity: 1, fadeAnimation: false }).setView(CONFIG.center, CONFIG.zoom);
+  // Address of a place: #<id> in the first city, #<city>/<id> in the others. #<city> alone opens a city.
+  // A link always wins. Without one, the last city chosen is shown.
+  const CITIES = Object.keys(CONFIG.cities), HOME = CITIES[0];
+  function readHash() {
+    const [a, b] = location.hash.slice(1).split('/');
+    return CITIES.includes(a) ? { city: a, id: b || '' } : { city: HOME, id: a };
+  }
+  const hashOf = id => city === HOME ? (id ? '#' + id : '') : '#' + city + (id ? '/' + id : '');
+  let city = HOME, base = null;
+
+  const map = L.map('map', { zoomControl: false, minZoom: 11, maxZoom: 18, maxBoundsViscosity: 1, fadeAnimation: false });
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   let zoom;
 
@@ -64,16 +76,16 @@
   const types = p => (p.types || []).map(s => t('typeNames')[s]).join(', ');
   function shown() {
     const q = plain($('search').value.trim());
-    return places.filter(p => (kind === 'all' || p.kind === kind) && (!type || (p.types || []).includes(type)) && (!q || plain(p.name + ' ' + (p.address || '') + ' ' + types(p)).includes(q)));
+    return places.filter(p => (kind === 'all' || p.kind === kind) && (!type || (p.types || []).includes(type)) && (!q || plain(p.name + ' ' + (p.address || '') + ' ' + (p.commune || '') + ' ' + types(p)).includes(q)));
   }
   function hoursText(p) {
     if (!p.hours) return t('noHours');
-    return t('hoursOf')[p.hours] || p.hours.replace(/\{(\d)\}/g, (_, d) => t('days')[d - 1]);
+    return t('hoursOf')[p.hours] || p.hours.replace(/\{(m?)(\d+)\}/g, (_, m, n) => t(m ? 'months' : 'days')[n - 1]);
   }
   function drawList() {
     const items = shown();
     $('list').replaceChildren(...items.map(p => {
-      const b = el('button', { onclick: () => go(p.id) }, el('span', { textContent: p.name }, ...(p.types ? [el('small', { textContent: types(p) })] : [])), el('span', { textContent: t('arr')(p.arr) }));
+      const b = el('button', { onclick: () => go(p.id) }, el('span', { textContent: p.name }, ...(p.types ? [el('small', { textContent: types(p) })] : [])), el('span', { textContent: area(p) }));
       return el('li', {}, b);
     }));
     $('empty').hidden = items.length > 0 || !places.length;
@@ -82,14 +94,18 @@
       if (on && !map.hasLayer(m)) m.addTo(map); else if (!on && map.hasLayer(m)) m.remove();
     }
   }
+  // The commune in Brussels, the arrondissement in Marseille.
+  const area = p => p.commune || t('arr')(p.arr);
   function drawFilters() {
-    $('filters').replaceChildren(...KINDS.map(k => {
-      const b = el('button', { textContent: t(k), onclick: () => { kind = k; type = null; drawFilters(); drawList(); $('filters').children[KINDS.indexOf(k)].focus(); } });
+    // Words without any place in this city are left out.
+    const kinds = KINDS.filter(k => k === 'all' || !places.length || places.some(p => p.kind === k));
+    $('filters').replaceChildren(...kinds.map(k => {
+      const b = el('button', { textContent: t(k), onclick: () => { kind = k; type = null; drawFilters(); drawList(); $('filters').children[kinds.indexOf(k)].focus(); } });
       b.setAttribute('aria-pressed', k === kind);
       return b;
     }));
     // Second row, only while Sport or Culture is selected. Pressing the chosen word again shows them all.
-    const row = $('type-filters'), list = TYPES[kind] || [];
+    const row = $('type-filters'), list = (TYPES[kind] || []).filter(s => places.some(p => p.kind === kind && p.types?.includes(s)));
     row.hidden = !list.length;
     if (list.length) row.setAttribute('aria-label', t(kind === 'sport' ? 'filterSport' : 'filterCulture'));
     row.replaceChildren(...list.map(s => {
@@ -101,18 +117,21 @@
   // What "copy address" copies: something a map app can find. The name of a sports ground alone would not be found, so it gives coordinates.
   function addressOf(p) {
     if (!p.address && p.kind === 'sport') return p.lat + ', ' + p.lon;
-    return (p.address || p.name) + ', ' + (13000 + p.arr) + ' Marseille';
+    const town = CONFIG.cities[city].town;
+    return [...new Set([p.address || p.name, p.commune || 13000 + p.arr + ' ' + town, ...(p.commune ? [town] : [])])].join(', ');
   }
   function drawPlace() {
     const p = current, box = $('place-view');
     if (!p) return;
     const dl = el('dl'), row = (k, v) => dl.append(el('dt', { textContent: t(k) }), el('dd', {}, v));
-    row('address', (p.address ? p.address + ', ' : '') + 'Marseille ' + t('arr')(p.arr));
+    row('address', (p.address ? p.address + ', ' : '') + (p.commune || 'Marseille ' + area(p)));
     const copyStatus = el('p', { className: 'small' });
     copyStatus.setAttribute('role', 'status');
     dl.lastChild.append(el('br'), el('button', { className: 'link small', textContent: t('copyAddress'), onclick: () => copy(addressOf(p), copyStatus, t('copied') + ' ' + addressOf(p)) }), copyStatus);
     if (p.types) row(p.kind, types(p));
     if (p.kind !== 'square' && p.kind !== 'sea' && (p.kind !== 'sport' || p.hours)) row('hours', hoursText(p));
+    if (p.market) row('market', p.market.length === 7 ? t('days')[0] + '–' + t('days')[6] : p.market.map(d => t('days')[d - 1]).join(', '));
+    if (p.has) row('has', p.has.map(h => t('hasNames')[h]).join(', ').replace(/^./, c => c.toUpperCase()));
     const notes = [p.private && t('isPrivate'), p.note && t('notes')[p.note]].filter(Boolean).join(' ');
     if (notes) row('access', notes);
     const status = el('p', { className: 'small' });
@@ -161,21 +180,61 @@
     if (e) e.setAttribute('aria-label', p.name);
   }
   // The place in the address bar (#parc-borely) is the one shown, so a link to a place can be shared.
-  const go = id => { if (location.hash === '#' + id) route(); else location.hash = id; };
-  function route() { select(places.find(p => p.id === location.hash.slice(1)) || null); if (current) $('place-view').querySelector('h2').focus({ preventScroll: true }); }
+  const go = id => { if (location.hash === hashOf(id)) route(); else location.hash = hashOf(id); };
+  function route() {
+    const h = readHash();
+    if (h.city !== city) return setCity(h.city);
+    select(places.find(p => p.id === h.id) || null);
+    if (current) $('place-view').querySelector('h2').focus({ preventScroll: true });
+  }
   function back() {
-    if (current) location.hash = '';
+    if (current) location.hash = hashOf('');
     show('list');
   }
+
+  // Only the files of the city shown are loaded, each at most once.
+  const files = new Map();
+  function load(f) {
+    if (!files.has(f)) files.set(f, fetch(f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); }).catch(e => { files.delete(f); throw e; }));
+    return files.get(f);
+  }
+  function setCity(c) {
+    const { center, zoom, bounds, places: placesFile, map: mapFile } = CONFIG.cities[c];
+    city = c; store.set('slargo-city', c);
+    markers.forEach(m => m.remove()); markers.clear();
+    base?.remove(); base = null; me?.remove(); me = null;
+    places = []; current = null; kind = 'all'; type = null; listScroll = 0; $('search').value = '';
+    show('list');
+    map.setMaxBounds(null).setView(center, zoom, { animate: false }).setMaxBounds(bounds);
+    setLang(lang);
+    const fail = e => { console.error(e); if (c === city) { $('empty').hidden = false; $('empty').textContent = t('loadFail'); } };
+    load(placesFile).then(list => {
+      if (c !== city) return;
+      places = [...list].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+      for (const p of places) {
+        const m = L.marker([p.lat, p.lon], { icon: icon(p), title: '', alt: p.name, keyboard: true }).bindTooltip(p.name, { direction: 'top', offset: [0, -10] });
+        m.on('add', () => label(p)).on('click', () => go(p.id));
+        markers.set(p.id, m);
+      }
+      drawFilters(); drawList(); route();
+    }).catch(fail);
+    load(mapFile).then(d => { if (c === city) base = makeBasemap(d).addTo(map); }).catch(fail);
+  }
+  $('cities').replaceChildren(...CITIES.map(c => {
+    const b = el('button', { type: 'button', onclick: () => { if (c !== city) location.hash = c === HOME ? '' : c; } });
+    b.dataset.city = c;
+    return b;
+  }));
 
   function setLang(l) {
     lang = l; store.set('slargo-lang', l);
     document.documentElement.lang = l;
-    document.title = t('title') + ', Marseille — Mindsence';
+    document.title = t('title') + ', ' + cityName(city) + ' — Mindsence';
     document.querySelectorAll('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
     document.querySelectorAll('[data-t-label]').forEach(e => e.setAttribute('aria-label', t(e.dataset.tLabel)));
     document.querySelectorAll('[data-t-placeholder]').forEach(e => e.placeholder = t(e.dataset.tPlaceholder));
     document.querySelectorAll('[data-lang]').forEach(e => e.setAttribute('aria-pressed', e.dataset.lang === l));
+    document.querySelectorAll('[data-city]').forEach(e => { e.textContent = cityName(e.dataset.city); e.setAttribute('aria-pressed', e.dataset.city === city); });
     $('s-send').textContent = t(CONFIG.suggestEmail ? 'send' : 'copy');
     $('s-status').textContent = '';
     note();
@@ -196,7 +255,7 @@
   $('suggest-view').oninput = () => store.set('slargo-draft', JSON.stringify(Object.fromEntries(fields.map(f => [f, $(f).value]))));
   $('suggest-view').onsubmit = e => {
     e.preventDefault();
-    const text = [t('suggest'), ...[['fName', 's-name'], ['fWhere', 's-where'], ['fWhy', 's-why']].map(([k, f]) => t(k) + ' : ' + $(f).value.trim())].join('\n');
+    const text = [t('suggest') + (city === HOME ? '' : ', ' + cityName(city)), ...[['fName', 's-name'], ['fWhere', 's-where'], ['fWhy', 's-why']].map(([k, f]) => t(k) + ' : ' + $(f).value.trim())].join('\n');
     if (CONFIG.suggestEmail) {
       $('s-status').textContent = t('mailHint') + ' ' + CONFIG.suggestEmail;
       location.href = `mailto:${CONFIG.suggestEmail}?subject=${encodeURIComponent(t('suggest'))}&body=${encodeURIComponent(text)}`;
@@ -206,18 +265,7 @@
 
   addEventListener('hashchange', route);
   new ResizeObserver(() => map.invalidateSize()).observe($('map'));
-  setLang(lang);
-
-  const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
-  load('data/places.json').then(list => {
-    places = list.sort((a, b) => a.name.localeCompare(b.name, 'fr'));
-    for (const p of places) {
-      const m = L.marker([p.lat, p.lon], { icon: icon(p), title: '', alt: p.name, keyboard: true }).bindTooltip(p.name, { direction: 'top', offset: [0, -10] });
-      m.on('add', () => label(p)).on('click', () => go(p.id));
-      markers.set(p.id, m);
-    }
-    drawList(); route();
-  }).catch(fail);
-  load('data/basemap.json').then(d => makeBasemap(d).addTo(map)).catch(fail);
-  function fail(e) { console.error(e); $('empty').hidden = false; $('empty').textContent = t('loadFail'); }
+  const saved = store.get('slargo-city');
+  if (!location.hash.slice(1) && saved !== HOME && CITIES.includes(saved)) history.replaceState(null, '', '#' + saved);
+  setCity(readHash().city);
 }
