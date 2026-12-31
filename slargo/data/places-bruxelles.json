@@ -4651,64 +4651,6 @@
   ]
  },
  {
-  "id": "cathedrale-saints-michel-et-gudule",
-  "name": "Cathédrale Saints-Michel-et-Gudule",
-  "kind": "culture",
-  "commune": "Bruxelles",
-  "lat": 50.84785,
-  "lon": 4.36017,
-  "address": "Place Sainte-Gudule",
-  "hours": "{1}–{5} 8:00–18:00 · {6} 8:00–17:00 · {7} 13:00–18:00",
-  "note": "bxlCathedral",
-  "source": "https://cathedralisbruxellensis.be/fr/visite/",
-  "types": [
-   "sites"
-  ]
- },
- {
-  "id": "basilique-de-koekelberg",
-  "name": "Basilique de Koekelberg",
-  "kind": "culture",
-  "commune": "Koekelberg",
-  "lat": 50.86672,
-  "lon": 4.31712,
-  "address": "Parvis de la Basilique",
-  "hours": "{m4}–{m10} 9:00–18:00 · {m11}–{m3} 10:00–17:00",
-  "note": "basilica",
-  "source": "https://www.basilicakoekelberg.be/",
-  "types": [
-   "sites"
-  ]
- },
- {
-  "id": "eglise-notre-dame-du-sablon",
-  "name": "Église Notre-Dame du Sablon",
-  "kind": "culture",
-  "commune": "Bruxelles",
-  "lat": 50.84036,
-  "lon": 4.35603,
-  "address": "Rue des Sablons",
-  "note": "church",
-  "source": "https://www.visit.brussels/en/visitors/what-to-do/brussels-on-a-budget/la-ville-est-a-vous---balades-gratuites-et-parcs-",
-  "types": [
-   "sites"
-  ]
- },
- {
-  "id": "grotte-notre-dame-de-lourdes",
-  "name": "Grotte Notre-Dame de Lourdes",
-  "kind": "culture",
-  "commune": "Jette",
-  "lat": 50.87559,
-  "lon": 4.33764,
-  "address": "Rue Léopold Ier 296",
-  "note": "church",
-  "source": "https://www.visit.brussels/en/visitors/what-to-do/brussels-on-a-budget/la-ville-est-a-vous---balades-gratuites-et-parcs-",
-  "types": [
-   "sites"
-  ]
- },
- {
   "id": "muntpunt",
   "name": "Muntpunt",
   "kind": "culture",
