@@ -5755,36 +5755,6 @@
   ]
  },
  {
-  "id": "bibliotheque-de-ganshoren",
-  "name": "Bibliothèque de Ganshoren",
-  "kind": "culture",
-  "commune": "Ganshoren",
-  "lat": 50.87032,
-  "lon": 4.31105,
-  "address": "Rue François Beeckmans 35",
-  "hours": "{2} 9:00–12:30 · {3} 13:00–18:30 · {4} {5} 14:00–18:30 · {6} 9:00–13:00",
-  "note": "bxlibPaid",
-  "source": "https://biblio.brussels/ganshoren",
-  "types": [
-   "books"
-  ]
- },
- {
-  "id": "bibliotheque-du-temps-libre",
-  "name": "Bibliothèque du Temps Libre",
-  "kind": "culture",
-  "commune": "Woluwe-Saint-Lambert",
-  "lat": 50.84857,
-  "lon": 4.4377,
-  "address": "Rue Lola Bobesco 11",
-  "hours": "{2} 9:30–17:30 · {3} 14:00–19:00 · {4}–{6} 13:30–17:30",
-  "note": "bxlibPaid",
-  "source": "https://biblio.brussels/woluwe-saint-lambert-temps-libre",
-  "types": [
-   "books"
-  ]
- },
- {
   "id": "bibliotheque-du-centre-woluwe-saint-pierre",
   "name": "Bibliothèque du Centre (Woluwe-Saint-Pierre)",
   "kind": "culture",
