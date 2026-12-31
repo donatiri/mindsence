@@ -51,11 +51,19 @@
       return b;
     }));
   }
+  // What "copy address" copies: something a map app can find. The name of a sports ground alone would not be found, so it gives coordinates.
+  function addressOf(p) {
+    if (!p.address && p.kind === 'sport') return p.lat + ', ' + p.lon;
+    return (p.address || p.name) + ', ' + (13000 + p.arr) + ' Marseille';
+  }
   function drawPlace() {
     const p = current, box = $('place-view');
     if (!p) return;
     const dl = el('dl'), row = (k, v) => dl.append(el('dt', { textContent: t(k) }), el('dd', {}, v));
     row('address', (p.address ? p.address + ', ' : '') + 'Marseille ' + t('arr')(p.arr));
+    const copyStatus = el('p', { className: 'small' });
+    copyStatus.setAttribute('role', 'status');
+    dl.lastChild.append(el('br'), el('button', { className: 'link small', textContent: t('copyAddress'), onclick: () => copy(addressOf(p), copyStatus, t('copied') + ' ' + addressOf(p)) }), copyStatus);
     if (p.sports) row('sport', sports(p));
     if (p.kind !== 'square' && p.kind !== 'sea' && (p.kind !== 'sport' || p.hours)) row('hours', hoursText(p));
     const notes = [p.private && t('isPrivate'), p.note && t('notes')[p.note]].filter(Boolean).join(' ');
@@ -68,7 +76,7 @@
       el('button', { className: 'link back', textContent: t('back'), onclick: back }),
       el('h2', { textContent: p.name, tabIndex: -1 }), dl,
       el('button', { className: 'main', textContent: t('invite'), onclick: () => invite(p, url, status) }), status,
-      link(url, t('osm')), ...(p.source ? [link(p.source, t('source'))] : []));
+      ...(p.source ? [link(p.source, t('source'))] : []));
   }
   async function copy(text, status, ok) {
     try { await navigator.clipboard.writeText(text); status.textContent = ok; }
