@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Slargo, Marseille — Mindsence</title>
+<meta name="claude:search" content="A plain black and white map of places in Marseille that are free to enter: parks, squares, seaside and indoor places. Pick a place to see its hours and share an invitation to meet there. In French, English and Italian.">
+<meta name="description" content="Une carte des lieux ouverts à tous à Marseille.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://mindsence.fr/slargo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Slargo, Marseille">
+<meta property="og:description" content="Une carte des lieux ouverts à tous à Marseille.">
+<meta property="og:url" content="https://mindsence.fr/slargo/">
+<link rel="icon" href="../assets/img/favicon.png" type="image/png">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 data-t="title">Slargo</h1>
+  <nav id="langs" aria-label="Langue / Language / Lingua">
+    <button lang="fr" data-lang="fr">fr</button><button lang="en" data-lang="en">en</button><button lang="it" data-lang="it">it</button>
+  </nav>
+</header>
+<main>
+  <div id="map" role="region" data-t-label="map"></div>
+  <section id="panel">
+    <div id="list-view">
+      <p data-t="intro"></p>
+      <input id="search" type="search" autocomplete="off" data-t-placeholder="search" data-t-label="search">
+      <div id="filters" role="group" data-t-label="filter"></div>
+      <ul id="list"></ul>
+      <p id="empty" hidden data-t="empty"></p>
+      <p class="end"><button class="link" id="open-suggest" data-t="suggest"></button></p>
+      <p class="small" data-t="about"></p>
+      <p class="small"><a href="https://mindsence.fr/">Mindsence</a></p>
+    </div>
+    <article id="place-view" hidden></article>
+    <form id="suggest-view" hidden>
+      <button type="button" class="link back" data-t="back"></button>
+      <h2 data-t="suggest"></h2>
+      <p data-t="suggestIntro"></p>
+      <label><span data-t="fName"></span><input id="s-name" required maxlength="120"></label>
+      <label><span data-t="fWhere"></span><input id="s-where" required maxlength="200"></label>
+      <label><span data-t="fWhy"></span><textarea id="s-why" rows="4" maxlength="800"></textarea></label>
+      <button class="main" id="s-send"></button>
+      <p id="s-status" class="small" role="status"></p>
+    </form>
+  </section>
+</main>
+<script src="vendor/leaflet.js"></script>
+<script src="config.js"></script>
+<script src="text.js"></script>
+<script src="basemap.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

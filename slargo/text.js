@@ -1,0 +1,69 @@
+// All words on the site, in the three languages.
+const TEXT = {
+  fr: {
+    title: 'Slargo', map: 'Carte', intro: 'Des endroits de Marseille où l’on peut entrer, rester et se retrouver sans payer.',
+    search: 'Chercher un lieu', filter: 'Type de lieu', all: 'Tous', green: 'Parcs', square: 'Places', sea: 'Mer', indoor: 'À l’intérieur',
+    empty: 'Aucun lieu ne correspond.', suggest: 'Proposer un lieu', back: 'Retour à la liste',
+    about: 'Première version. Un point plein est un lieu public, un cercle vide est un lieu géré par une structure privée et ouvert à tous. Les horaires peuvent changer : vérifiez avant de vous déplacer.',
+    suggestIntro: 'Un lieu public, ou privé mais libre d’accès, où l’on peut rester sans rien acheter.',
+    fName: 'Nom du lieu', fWhere: 'Adresse ou repère', fWhy: 'Pourquoi s’y retrouver ? Horaires, accès…',
+    send: 'Envoyer par e-mail', mailHint: 'Votre messagerie va s’ouvrir. Sinon, écrivez à', copy: 'Copier la proposition', copied: 'Copié.', copyFail: 'La copie n’a pas marché. Voici le texte :', notSet: 'L’envoi n’est pas encore activé sur cette version. Votre texte est copié, rien n’est envoyé.',
+    invite: 'Inviter quelqu’un ici', inviteText: 'On se retrouve ici ? {name}, Marseille', osm: 'Ouvrir dans OpenStreetMap',
+    address: 'Adresse', hours: 'Horaires', access: 'Accès', source: 'Source des informations', noHours: 'Horaires à vérifier', isPrivate: 'Lieu géré par une structure privée, ouvert à tous.',
+    days: ['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'], arr: n => n === 1 ? '1er' : n + 'e',
+    loadFail: 'La carte n’a pas pu se charger. Rechargez la page.', zoomIn: 'Zoomer', zoomOut: 'Dézoomer',
+    hoursOf: {
+      seasonal: 'Horaires généraux des parcs municipaux : 7:00–19:00 de septembre à mai, 7:00–21:00 de juin à août', late: '6:30–21:00 toute l’année', pharo: '7:00–21:00 toute l’année', always: 'Ouvert jour et nuit',
+      varies: 'Variables selon la date, voir la source', mucem: 'Tous les jours sauf mardi, dès 10:00. Fermeture à 18:00 en hiver, plus tard en été'
+    },
+    notes: {
+      library: 'Entrée libre, sans inscription. Fermé le lundi et les jours fériés.', archives: 'Expositions et services gratuits pour tous. Horaires à vérifier.', museum: 'Collections permanentes gratuites. Fermé le lundi.',
+      mucem: 'Les espaces extérieurs du fort et la traversée du musée sont gratuits. Les expositions sont payantes.', church: 'Entrée gratuite. Lieu de culte.',
+      friche: 'Site culturel avec aire de jeux et de sport. Certains spectacles sont payants. Conditions d’accès à vérifier.', levat: 'Devient un parc municipal le 1er janvier 2027. Conditions d’accès à vérifier.'
+    }
+  },
+  en: {
+    title: 'Slargo', map: 'Map', intro: 'Places in Marseille where you can walk in, stay and meet people without paying.',
+    search: 'Search for a place', filter: 'Type of place', all: 'All', green: 'Parks', square: 'Squares', sea: 'Sea', indoor: 'Indoors',
+    empty: 'No place matches.', suggest: 'Suggest a place', back: 'Back to the list',
+    about: 'First version. A solid dot is a public place, an open circle is run by a private organisation and open to everyone. Hours can change, so check before you go.',
+    suggestIntro: 'A public place, or a private one with free access, where people can stay without buying anything.',
+    fName: 'Name of the place', fWhere: 'Address or landmark', fWhy: 'Why meet there? Hours, access…',
+    send: 'Send by email', mailHint: 'Your mail app will open. If it does not, write to', copy: 'Copy the suggestion', copied: 'Copied.', copyFail: 'Copying did not work. Here is the text:', notSet: 'Sending is not switched on in this version. Your text is copied, nothing is sent.',
+    invite: 'Invite someone here', inviteText: 'Shall we meet here? {name}, Marseille', osm: 'Open in OpenStreetMap',
+    address: 'Address', hours: 'Hours', access: 'Access', source: 'Source of this information', noHours: 'Hours to be checked', isPrivate: 'Run by a private organisation, open to everyone.',
+    days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], arr: n => n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'),
+    loadFail: 'The map could not load. Reload the page.', zoomIn: 'Zoom in', zoomOut: 'Zoom out',
+    hoursOf: {
+      seasonal: 'General hours of city parks: 7:00–19:00 from September to May, 7:00–21:00 from June to August', late: '6:30–21:00 all year', pharo: '7:00–21:00 all year', always: 'Open day and night',
+      varies: 'They vary by date, see the source', mucem: 'Every day except Tuesday, from 10:00. Closes at 18:00 in winter, later in summer'
+    },
+    notes: {
+      library: 'Free entry, no card needed. Closed on Mondays and public holidays.', archives: 'Exhibitions and services are free for everyone. Hours to be checked.', museum: 'Permanent collections are free. Closed on Mondays.',
+      mucem: 'The outdoor areas of the fort and the walk through the museum are free. Exhibitions need a ticket.', church: 'Free entry. Place of worship.',
+      friche: 'Cultural site with a play and sports area. Some shows need a ticket. Access conditions to be checked.', levat: 'Becomes a city park on 1 January 2027. Access conditions to be checked.'
+    }
+  },
+  it: {
+    title: 'Slargo', map: 'Mappa', intro: 'Luoghi di Marsiglia dove si può entrare, restare e incontrarsi senza pagare.',
+    search: 'Cerca un luogo', filter: 'Tipo di luogo', all: 'Tutti', green: 'Parchi', square: 'Piazze', sea: 'Mare', indoor: 'Al chiuso',
+    empty: 'Nessun luogo corrisponde.', suggest: 'Proponi un luogo', back: 'Torna alla lista',
+    about: 'Prima versione. Un punto pieno è un luogo pubblico, un cerchio vuoto è un luogo gestito da un ente privato e aperto a tutti. Gli orari possono cambiare: controlla prima di andare.',
+    suggestIntro: 'Un luogo pubblico, o privato ma ad accesso libero, dove si può restare senza comprare nulla.',
+    fName: 'Nome del luogo', fWhere: 'Indirizzo o punto di riferimento', fWhy: 'Perché incontrarsi lì? Orari, accesso…',
+    send: 'Invia per e-mail', mailHint: 'Si aprirà la tua posta. Altrimenti scrivi a', copy: 'Copia la proposta', copied: 'Copiato.', copyFail: 'La copia non è riuscita. Ecco il testo:', notSet: 'L’invio non è ancora attivo in questa versione. Il testo è copiato, non viene inviato nulla.',
+    invite: 'Invita qualcuno qui', inviteText: 'Ci vediamo qui? {name}, Marsiglia', osm: 'Apri in OpenStreetMap',
+    address: 'Indirizzo', hours: 'Orari', access: 'Accesso', source: 'Fonte delle informazioni', noHours: 'Orari da verificare', isPrivate: 'Gestito da un ente privato, aperto a tutti.',
+    days: ['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'], arr: n => n + '°',
+    loadFail: 'La mappa non si è caricata. Ricarica la pagina.', zoomIn: 'Ingrandisci', zoomOut: 'Riduci',
+    hoursOf: {
+      seasonal: 'Orari generali dei parchi comunali: 7:00–19:00 da settembre a maggio, 7:00–21:00 da giugno ad agosto', late: '6:30–21:00 tutto l’anno', pharo: '7:00–21:00 tutto l’anno', always: 'Aperto giorno e notte',
+      varies: 'Variabili secondo la data, vedi la fonte', mucem: 'Tutti i giorni tranne il martedì, dalle 10:00. Chiude alle 18:00 in inverno, più tardi in estate'
+    },
+    notes: {
+      library: 'Ingresso libero, senza iscrizione. Chiuso il lunedì e nei giorni festivi.', archives: 'Mostre e servizi gratuiti per tutti. Orari da verificare.', museum: 'Collezioni permanenti gratuite. Chiuso il lunedì.',
+      mucem: 'Gli spazi esterni del forte e il passaggio attraverso il museo sono gratuiti. Le mostre sono a pagamento.', church: 'Ingresso gratuito. Luogo di culto.',
+      friche: 'Sito culturale con area giochi e sport. Alcuni spettacoli sono a pagamento. Condizioni di accesso da verificare.', levat: 'Diventa un parco comunale il 1° gennaio 2027. Condizioni di accesso da verificare.'
+    }
+  }
+};

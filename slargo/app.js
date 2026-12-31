@@ -1,0 +1,155 @@
+{
+  const $ = id => document.getElementById(id);
+  const KINDS = ['all', 'green', 'square', 'sea', 'indoor'];
+  const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+
+  let lang = store.get('slargo-lang') || (navigator.language || 'fr').slice(0, 2);
+  if (!TEXT[lang]) lang = 'en';
+  let kind = 'all', places = [], current = null, view = 'list', listScroll = 0;
+  const markers = new Map();
+  const t = k => TEXT[lang][k];
+
+  const map = L.map('map', { zoomControl: false, minZoom: 11, maxZoom: 18, maxBounds: [[43.195, 5.27], [43.40, 5.54]], maxBoundsViscosity: 1, fadeAnimation: false }).setView(CONFIG.center, CONFIG.zoom);
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
+  let zoom;
+
+  function shown() {
+    const q = plain($('search').value.trim());
+    return places.filter(p => (kind === 'all' || p.kind === kind) && (!q || plain(p.name + ' ' + (p.address || '')).includes(q)));
+  }
+  function hoursText(p) {
+    if (!p.hours) return t('noHours');
+    return t('hoursOf')[p.hours] || p.hours.replace(/\{(\d)\}/g, (_, d) => t('days')[d - 1]);
+  }
+  function drawList() {
+    const items = shown();
+    $('list').replaceChildren(...items.map(p => {
+      const b = el('button', { onclick: () => go(p.id) }, el('span', { textContent: p.name }), el('span', { textContent: t('arr')(p.arr) }));
+      return el('li', {}, b);
+    }));
+    $('empty').hidden = items.length > 0 || !places.length;
+    for (const p of places) {
+      const m = markers.get(p.id), on = items.includes(p) || p === current;
+      if (on && !map.hasLayer(m)) m.addTo(map); else if (!on && map.hasLayer(m)) m.remove();
+    }
+  }
+  function drawFilters() {
+    $('filters').replaceChildren(...KINDS.map(k => {
+      const b = el('button', { textContent: t(k), onclick: () => { kind = k; drawFilters(); drawList(); $('filters').children[KINDS.indexOf(k)].focus(); } });
+      b.setAttribute('aria-pressed', k === kind);
+      return b;
+    }));
+  }
+  function drawPlace() {
+    const p = current, box = $('place-view');
+    if (!p) return;
+    const dl = el('dl'), row = (k, v) => dl.append(el('dt', { textContent: t(k) }), el('dd', {}, v));
+    row('address', (p.address ? p.address + ', ' : '') + 'Marseille ' + t('arr')(p.arr));
+    if (p.kind !== 'square' && p.kind !== 'sea') row('hours', hoursText(p));
+    const notes = [p.private && t('isPrivate'), p.note && t('notes')[p.note]].filter(Boolean).join(' ');
+    if (notes) row('access', notes);
+    const status = el('p', { className: 'small' });
+    status.setAttribute('role', 'status');
+    const url = `https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=17/${p.lat}/${p.lon}`;
+    const link = (href, label) => el('p', {}, el('a', { href, target: '_blank', rel: 'noopener', textContent: label }));
+    box.replaceChildren(
+      el('button', { className: 'link back', textContent: t('back'), onclick: back }),
+      el('h2', { textContent: p.name, tabIndex: -1 }), dl,
+      el('button', { className: 'main', textContent: t('invite'), onclick: () => invite(p, url, status) }), status,
+      link(url, t('osm')), ...(p.source ? [link(p.source, t('source'))] : []));
+  }
+  async function copy(text, status, ok) {
+    try { await navigator.clipboard.writeText(text); status.textContent = ok; }
+    catch { status.textContent = t('copyFail') + ' ' + text; }
+  }
+  async function invite(p, url, status) {
+    const text = t('inviteText').replace('{name}', p.name) + '\n' + url;
+    if (navigator.share) {
+      try { await navigator.share({ text }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    copy(text, status, t('copied'));
+  }
+
+  function show(v) {
+    if (view === 'list' && v !== 'list') listScroll = $('panel').scrollTop;
+    view = v;
+    $('list-view').hidden = v !== 'list'; $('place-view').hidden = v !== 'place'; $('suggest-view').hidden = v !== 'suggest';
+    $('panel').scrollTop = v === 'list' ? listScroll : 0;
+  }
+  function icon(p) {
+    const s = 32;
+    return L.divIcon({ className: 'dot' + (p.private ? ' private' : '') + (p === current ? ' on' : ''), html: '<i></i>', iconSize: [s, s] });
+  }
+  function select(p) {
+    const old = current;
+    current = p;
+    for (const q of [old, p]) if (q) { markers.get(q.id).setIcon(icon(q)).setZIndexOffset(q === p ? 1000 : 0); label(q); }
+    drawList();
+    if (p) { drawPlace(); show('place'); map.setView([p.lat, p.lon], Math.max(map.getZoom(), 15), { animate: !matchMedia('(prefers-reduced-motion: reduce)').matches }); }
+    else if (view === 'place') show('list');
+  }
+  function label(p) {
+    const e = markers.get(p.id).getElement();
+    if (e) e.setAttribute('aria-label', p.name);
+  }
+  // The place in the address bar (#parc-borely) is the one shown, so a link to a place can be shared.
+  const go = id => { if (location.hash === '#' + id) route(); else location.hash = id; };
+  function route() { select(places.find(p => p.id === location.hash.slice(1)) || null); if (current) $('place-view').querySelector('h2').focus({ preventScroll: true }); }
+  function back() {
+    if (current) location.hash = '';
+    show('list');
+  }
+
+  function setLang(l) {
+    lang = l; store.set('slargo-lang', l);
+    document.documentElement.lang = l;
+    document.title = t('title') + ', Marseille — Mindsence';
+    document.querySelectorAll('[data-t]').forEach(e => e.textContent = t(e.dataset.t));
+    document.querySelectorAll('[data-t-label]').forEach(e => e.setAttribute('aria-label', t(e.dataset.tLabel)));
+    document.querySelectorAll('[data-t-placeholder]').forEach(e => e.placeholder = t(e.dataset.tPlaceholder));
+    document.querySelectorAll('[data-lang]').forEach(e => e.setAttribute('aria-pressed', e.dataset.lang === l));
+    $('s-send').textContent = t(CONFIG.suggestEmail ? 'send' : 'copy');
+    $('s-status').textContent = '';
+    zoom?.remove();
+    zoom = L.control.zoom({ position: 'topright', zoomInTitle: t('zoomIn'), zoomOutTitle: t('zoomOut') }).addTo(map);
+    drawFilters(); drawList(); drawPlace();
+  }
+
+  $('langs').onclick = e => e.target.dataset.lang && setLang(e.target.dataset.lang);
+  $('search').oninput = drawList;
+  $('open-suggest').onclick = () => { show('suggest'); $('s-name').focus(); };
+  document.querySelector('#suggest-view .back').onclick = back;
+
+  // Keep an unfinished suggestion in this browser until it is sent.
+  const fields = ['s-name', 's-where', 's-why'];
+  try { const d = JSON.parse(store.get('slargo-draft') || '{}'); fields.forEach(f => $(f).value = d[f] || ''); } catch { }
+  $('suggest-view').oninput = () => store.set('slargo-draft', JSON.stringify(Object.fromEntries(fields.map(f => [f, $(f).value]))));
+  $('suggest-view').onsubmit = e => {
+    e.preventDefault();
+    const text = [t('suggest'), ...[['fName', 's-name'], ['fWhere', 's-where'], ['fWhy', 's-why']].map(([k, f]) => t(k) + ' : ' + $(f).value.trim())].join('\n');
+    if (CONFIG.suggestEmail) {
+      $('s-status').textContent = t('mailHint') + ' ' + CONFIG.suggestEmail;
+      location.href = `mailto:${CONFIG.suggestEmail}?subject=${encodeURIComponent(t('suggest'))}&body=${encodeURIComponent(text)}`;
+    }
+    else copy(text, $('s-status'), t('notSet'));
+  };
+
+  addEventListener('hashchange', route);
+  new ResizeObserver(() => map.invalidateSize()).observe($('map'));
+  setLang(lang);
+
+  const load = f => fetch(f).then(r => { if (!r.ok) throw new Error(f + ' ' + r.status); return r.json(); });
+  load('data/places.json').then(list => {
+    places = list.sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+    for (const p of places) {
+      const m = L.marker([p.lat, p.lon], { icon: icon(p), title: '', alt: p.name, keyboard: true }).bindTooltip(p.name, { direction: 'top', offset: [0, -10] });
+      m.on('add', () => label(p)).on('click', () => go(p.id));
+      markers.set(p.id, m);
+    }
+    drawList(); route();
+  }).catch(fail);
+  load('data/basemap.json').then(d => makeBasemap(d).addTo(map)).catch(fail);
+  function fail(e) { console.error(e); $('empty').hidden = false; $('empty').textContent = t('loadFail'); }
+}

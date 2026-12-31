@@ -1,0 +1,638 @@
+[
+ {
+  "id": "parc-borely",
+  "name": "Parc Borély",
+  "kind": "green",
+  "arr": 8,
+  "lat": 43.25961,
+  "lon": 5.38289,
+  "hours": "late",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "grand-parc-jean-claude-gaudin-26e-centenaire",
+  "name": "Grand parc Jean-Claude Gaudin (26e Centenaire)",
+  "kind": "green",
+  "arr": 10,
+  "lat": 43.28022,
+  "lon": 5.39586,
+  "hours": "late",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-bougainville",
+  "name": "Parc Bougainville",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.31898,
+  "lon": 5.37184,
+  "hours": "late",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "jardin-du-pharo",
+  "name": "Jardin du Pharo",
+  "kind": "green",
+  "arr": 7,
+  "lat": 43.2936,
+  "lon": 5.35909,
+  "hours": "pharo",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-longchamp",
+  "name": "Parc Longchamp",
+  "kind": "green",
+  "arr": 4,
+  "lat": 43.30603,
+  "lon": 5.3975,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-pastre",
+  "name": "Parc Pastré",
+  "kind": "green",
+  "arr": 8,
+  "lat": 43.23358,
+  "lon": 5.37255,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-valmer",
+  "name": "Parc Valmer",
+  "kind": "green",
+  "arr": 7,
+  "lat": 43.27917,
+  "lon": 5.35469,
+  "hours": "varies",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "jardin-de-corinthe",
+  "name": "Jardin de Corinthe",
+  "kind": "green",
+  "arr": 6,
+  "lat": 43.28361,
+  "lon": 5.39099,
+  "hours": "always",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-athena",
+  "name": "Parc Athéna",
+  "kind": "green",
+  "arr": 13,
+  "lat": 43.3396,
+  "lon": 5.44406,
+  "hours": "always",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-de-l-oasis",
+  "name": "Parc de l'Oasis",
+  "kind": "green",
+  "arr": 15,
+  "lat": 43.35136,
+  "lon": 5.37228,
+  "hours": "always",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "jardin-de-la-colline-puget",
+  "name": "Jardin de la Colline Puget",
+  "kind": "green",
+  "arr": 7,
+  "lat": 43.28976,
+  "lon": 5.37059,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "jardin-de-la-magalone",
+  "name": "Jardin de la Magalone",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.26165,
+  "lon": 5.3986,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-de-font-obscure",
+  "name": "Parc de Font Obscure",
+  "kind": "green",
+  "arr": 13,
+  "lat": 43.3269,
+  "lon": 5.40142,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-de-la-moline",
+  "name": "Parc de la Moline",
+  "kind": "green",
+  "arr": 12,
+  "lat": 43.3129,
+  "lon": 5.42402,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-saint-cyr",
+  "name": "Parc Saint-Cyr",
+  "kind": "green",
+  "arr": 10,
+  "lat": 43.28308,
+  "lon": 5.44034,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-du-grand-seminaire",
+  "name": "Parc du Grand Séminaire",
+  "kind": "green",
+  "arr": 14,
+  "lat": 43.34478,
+  "lon": 5.37999,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-francois-billoux",
+  "name": "Parc François Billoux",
+  "kind": "green",
+  "arr": 15,
+  "lat": 43.33318,
+  "lon": 5.36605,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "jardin-public-de-la-calade",
+  "name": "Jardin public de la Calade",
+  "kind": "green",
+  "arr": 15,
+  "lat": 43.34019,
+  "lon": 5.35448,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-de-la-mirabelle",
+  "name": "Parc de la Mirabelle",
+  "kind": "green",
+  "arr": 12,
+  "lat": 43.29715,
+  "lon": 5.44555,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-de-la-porte-d-aix",
+  "name": "Parc de la Porte d'Aix",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.30369,
+  "lon": 5.37487,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-du-vieux-moulin",
+  "name": "Parc du Vieux Moulin",
+  "kind": "green",
+  "arr": 10,
+  "lat": 43.28373,
+  "lon": 5.43151,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-de-la-ravelle",
+  "name": "Parc de la Ravelle",
+  "kind": "green",
+  "arr": 13,
+  "lat": 43.33234,
+  "lon": 5.44584,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "espace-mistral",
+  "name": "Espace Mistral",
+  "kind": "green",
+  "arr": 16,
+  "lat": 43.3613,
+  "lon": 5.3107,
+  "hours": "seasonal",
+  "source": "https://www.marseille.fr/node/149"
+ },
+ {
+  "id": "parc-balneaire-du-prado",
+  "name": "Parc balnéaire du Prado",
+  "kind": "sea",
+  "arr": 8,
+  "lat": 43.2627,
+  "lon": 5.37313
+ },
+ {
+  "id": "jardin-levat",
+  "name": "Jardin Levat",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.31,
+  "lon": 5.38845,
+  "note": "levat",
+  "source": "https://madeinmarseille.net/urbanisme-marseille/211103-a-la-belle-de-mai-le-jardin-du-couvent-levat-va-devenir-un-parc-municipal-des-le-1er-janvier/"
+ },
+ {
+  "id": "place-jean-jaures",
+  "name": "Place Jean Jaurès",
+  "kind": "square",
+  "arr": 5,
+  "lat": 43.29509,
+  "lon": 5.38656
+ },
+ {
+  "id": "cours-julien",
+  "name": "Cours Julien",
+  "kind": "square",
+  "arr": 6,
+  "lat": 43.29347,
+  "lon": 5.38333
+ },
+ {
+  "id": "cours-honore-d-estienne-d-orves",
+  "name": "Cours Honoré d'Estienne d'Orves",
+  "kind": "square",
+  "arr": 1,
+  "lat": 43.29271,
+  "lon": 5.37339
+ },
+ {
+  "id": "place-de-lenche",
+  "name": "Place de Lenche",
+  "kind": "square",
+  "arr": 2,
+  "lat": 43.29757,
+  "lon": 5.3657
+ },
+ {
+  "id": "place-des-moulins",
+  "name": "Place des Moulins",
+  "kind": "square",
+  "arr": 2,
+  "lat": 43.2987,
+  "lon": 5.36848
+ },
+ {
+  "id": "place-jules-guesde",
+  "name": "Place Jules Guesde",
+  "kind": "square",
+  "arr": 3,
+  "lat": 43.30193,
+  "lon": 5.3752
+ },
+ {
+  "id": "place-sebastopol",
+  "name": "Place Sébastopol",
+  "kind": "square",
+  "arr": 4,
+  "lat": 43.29916,
+  "lon": 5.39748
+ },
+ {
+  "id": "place-notre-dame-du-mont",
+  "name": "Place Notre-Dame du Mont",
+  "kind": "square",
+  "arr": 6,
+  "lat": 43.29192,
+  "lon": 5.38452
+ },
+ {
+  "id": "esplanade-saint-charles",
+  "name": "Esplanade Saint-Charles",
+  "kind": "square",
+  "arr": 1,
+  "lat": 43.30267,
+  "lon": 5.38001
+ },
+ {
+  "id": "esplanade-jean-paul-ii",
+  "name": "Esplanade Jean-Paul II",
+  "kind": "square",
+  "arr": 2,
+  "lat": 43.29997,
+  "lon": 5.36432
+ },
+ {
+  "id": "place-de-la-joliette",
+  "name": "Place de la Joliette",
+  "kind": "square",
+  "arr": 2,
+  "lat": 43.30492,
+  "lon": 5.36622
+ },
+ {
+  "id": "square-stalingrad",
+  "name": "Square Stalingrad",
+  "kind": "square",
+  "arr": 1,
+  "lat": 43.29956,
+  "lon": 5.38559
+ },
+ {
+  "id": "place-gabriel-senatore",
+  "name": "Place Gabriel Sénatore",
+  "kind": "square",
+  "arr": 8,
+  "lat": 43.27005,
+  "lon": 5.39886
+ },
+ {
+  "id": "place-caire",
+  "name": "Place Caire",
+  "kind": "square",
+  "arr": 12,
+  "lat": 43.30371,
+  "lon": 5.41894
+ },
+ {
+  "id": "promenade-robert-laffont",
+  "name": "Promenade Robert Laffont",
+  "kind": "square",
+  "arr": 2,
+  "lat": 43.29763,
+  "lon": 5.36144
+ },
+ {
+  "id": "place-de-lorette",
+  "name": "Place de Lorette",
+  "kind": "square",
+  "arr": 2,
+  "lat": 43.29991,
+  "lon": 5.36925
+ },
+ {
+  "id": "plage-des-catalans",
+  "name": "Plage des Catalans",
+  "kind": "sea",
+  "arr": 7,
+  "lat": 43.29073,
+  "lon": 5.3555
+ },
+ {
+  "id": "plage-du-prophete",
+  "name": "Plage du Prophète",
+  "kind": "sea",
+  "arr": 7,
+  "lat": 43.27317,
+  "lon": 5.36208
+ },
+ {
+  "id": "plage-de-bonneveine",
+  "name": "Plage de Bonneveine",
+  "kind": "sea",
+  "arr": 8,
+  "lat": 43.25346,
+  "lon": 5.37449
+ },
+ {
+  "id": "plage-borely",
+  "name": "Plage Borély",
+  "kind": "sea",
+  "arr": 8,
+  "lat": 43.25639,
+  "lon": 5.37527
+ },
+ {
+  "id": "plage-de-la-pointe-rouge",
+  "name": "Plage de la Pointe Rouge",
+  "kind": "sea",
+  "arr": 8,
+  "lat": 43.24468,
+  "lon": 5.37086
+ },
+ {
+  "id": "plage-de-maldorme",
+  "name": "Plage de Maldormé",
+  "kind": "sea",
+  "arr": 7,
+  "lat": 43.28046,
+  "lon": 5.35019
+ },
+ {
+  "id": "plage-du-fortin",
+  "name": "Plage du Fortin",
+  "kind": "sea",
+  "arr": 16,
+  "lat": 43.3576,
+  "lon": 5.29028
+ },
+ {
+  "id": "plage-de-la-lave",
+  "name": "Plage de la Lave",
+  "kind": "sea",
+  "arr": 16,
+  "lat": 43.3586,
+  "lon": 5.29411
+ },
+ {
+  "id": "plage-de-la-bonne-brise",
+  "name": "Plage de la Bonne Brise",
+  "kind": "sea",
+  "arr": 8,
+  "lat": 43.23603,
+  "lon": 5.36001
+ },
+ {
+  "id": "plage-du-bain-des-dames",
+  "name": "Plage du Bain des Dames",
+  "kind": "sea",
+  "arr": 8,
+  "lat": 43.23988,
+  "lon": 5.36247
+ },
+ {
+  "id": "bibliotheque-de-l-alcazar",
+  "name": "Bibliothèque de l'Alcazar",
+  "kind": "indoor",
+  "arr": 1,
+  "lat": 43.29898,
+  "lon": 5.37672,
+  "address": "58 cours Belsunce",
+  "hours": "{2} {4} 13:00–19:00 · {3} {5} {6} 10:00–19:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "bibliotheque-de-bonneveine",
+  "name": "Bibliothèque de Bonneveine",
+  "kind": "indoor",
+  "arr": 8,
+  "lat": 43.24892,
+  "lon": 5.38841,
+  "address": "124 avenue de Hambourg",
+  "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "bibliotheque-des-cinq-avenues",
+  "name": "Bibliothèque des Cinq-Avenues",
+  "kind": "indoor",
+  "arr": 4,
+  "lat": 43.30223,
+  "lon": 5.39636,
+  "address": "Impasse Fissiaux",
+  "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "bibliotheque-de-la-grognarde",
+  "name": "Bibliothèque de la Grognarde",
+  "kind": "indoor",
+  "arr": 11,
+  "lat": 43.2942,
+  "lon": 5.43399,
+  "address": "2 square Berthier",
+  "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "bibliotheque-du-merlan",
+  "name": "Bibliothèque du Merlan",
+  "kind": "indoor",
+  "arr": 14,
+  "lat": 43.33064,
+  "lon": 5.39843,
+  "address": "Avenue Raimu",
+  "hours": "{2} {4} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "bibliotheque-du-panier",
+  "name": "Bibliothèque du Panier",
+  "kind": "indoor",
+  "arr": 2,
+  "lat": 43.29686,
+  "lon": 5.36956,
+  "address": "Maison Diamantée, place Villeneuve-Bargemon",
+  "hours": "{2} 14:00–18:00 · {3} {6} 9:30–13:00, 14:00–18:00 · {4} {5} 9:30–13:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "bibliotheque-saint-andre",
+  "name": "Bibliothèque Saint-André",
+  "kind": "indoor",
+  "arr": 16,
+  "lat": 43.35716,
+  "lon": 5.34263,
+  "address": "6 boulevard Salducci",
+  "hours": "{2} {5} 13:00–18:00 · {3} {6} 10:00–13:00, 14:00–18:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "bibliotheque-salim-hatubou",
+  "name": "Bibliothèque Salim-Hatubou",
+  "kind": "indoor",
+  "arr": 15,
+  "lat": 43.3688,
+  "lon": 5.3517,
+  "address": "1 rue des Frégates",
+  "hours": "{2}–{6} 10:00–18:00",
+  "note": "library",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "archives-et-bibliotheque-departementales",
+  "name": "Archives et bibliothèque départementales",
+  "kind": "indoor",
+  "arr": 3,
+  "lat": 43.31123,
+  "lon": 5.36978,
+  "address": "18-20 rue Mirès",
+  "note": "archives",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "musee-d-histoire-de-marseille",
+  "name": "Musée d'Histoire de Marseille",
+  "kind": "indoor",
+  "arr": 1,
+  "lat": 43.2974,
+  "lon": 5.3748,
+  "address": "2 rue Henri-Barbusse",
+  "hours": "{2}–{7} 9:00–18:00",
+  "note": "museum",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "centre-de-la-vieille-charite",
+  "name": "Centre de la Vieille Charité",
+  "kind": "indoor",
+  "arr": 2,
+  "lat": 43.3,
+  "lon": 5.36788,
+  "address": "2 rue de la Charité",
+  "hours": "{2}–{7} 9:00–18:00",
+  "note": "museum",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "musee-des-beaux-arts",
+  "name": "Musée des Beaux-Arts",
+  "kind": "indoor",
+  "arr": 4,
+  "lat": 43.3046,
+  "lon": 5.3939,
+  "address": "Palais Longchamp",
+  "hours": "{2}–{7} 9:00–18:00",
+  "note": "museum",
+  "source": "https://admin.mucem.org/wp-content/uploads/2025/12/guide_pratique_des_sorties_culturelles_forum_vivre_ensemble_marseille_2025_general-V1.pdf"
+ },
+ {
+  "id": "fort-saint-jean-et-mucem",
+  "name": "Fort Saint-Jean et Mucem",
+  "kind": "indoor",
+  "arr": 2,
+  "lat": 43.29533,
+  "lon": 5.36171,
+  "address": "Promenade Robert Laffont",
+  "hours": "mucem",
+  "note": "mucem",
+  "source": "https://mucem.org/en/questions-frequentes/"
+ },
+ {
+  "id": "notre-dame-de-la-garde",
+  "name": "Notre-Dame de la Garde",
+  "kind": "indoor",
+  "arr": 6,
+  "lat": 43.28396,
+  "lon": 5.37124,
+  "address": "Rue Fort-du-Sanctuaire",
+  "hours": "{1}–{7} 7:00–18:00",
+  "note": "church",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/basilique-notre-dame-de-la-garde-marseille-7eme-fr-2799547/",
+  "private": true
+ },
+ {
+  "id": "friche-la-belle-de-mai",
+  "name": "Friche la Belle de Mai",
+  "kind": "indoor",
+  "arr": 3,
+  "lat": 43.31009,
+  "lon": 5.39032,
+  "address": "41 rue Jobin",
+  "note": "friche",
+  "source": "https://www.lafriche.org/",
+  "private": true
+ }
+]
