@@ -17,7 +17,7 @@ Addresses: `#<id>` opens a place in Marseille, `#bruxelles` opens Brussels, `#br
 To try it on a computer, run `python3 -m http.server` in this folder and open http://localhost:8000.
 Opening `index.html` directly does not work, because the browser blocks the data files.
 
-Sports places come from the City of Marseille's list of free-access equipment, OpenStreetMap and the national register of sports facilities (Data ES, equipements.sports.gouv.fr), December 2026.
+Sports places come from the City of Marseille's list of free-access equipment, OpenStreetMap and the national register of sports facilities (Data ES, equipements.sports.gouv.fr), December 2026. The parks and gardens also come from the City's park pages and the websites of the eight district town halls, and the shared gardens from the City's list and charter (June 2026).
 
 In Brussels, parks come from gardens.brussels and the City's open data, sports places from the Region's inventory checked against OpenStreetMap and the City's list, squares from the Region's list of markets and visit.brussels, cultural places from their own sites, the Brussels Museums Council and biblio.brussels, December 2026.
 

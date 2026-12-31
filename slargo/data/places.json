@@ -1985,7 +1985,7 @@
   "id": "sport-petanque-font-vert",
   "name": "Pétanque Font Vert",
   "kind": "sport",
-  "arr": 13,
+  "arr": 14,
   "lat": 43.32585,
   "lon": 5.39247,
   "note": "cityapprox",
@@ -1998,7 +1998,7 @@
   "id": "sport-petanque-jardin-du-centre-urbain",
   "name": "Pétanque Jardin du Centre Urbain",
   "kind": "sport",
-  "arr": 13,
+  "arr": 14,
   "lat": 43.33191,
   "lon": 5.39925,
   "note": "cityapprox",
@@ -3648,6 +3648,1177 @@
   "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/halle-de-puget-marseille-1er-fr-2799614/",
   "types": [
    "sites"
+  ]
+ },
+ {
+  "id": "parc-de-la-mathilde",
+  "name": "Parc de la Mathilde",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.25813,
+  "lon": 5.41396,
+  "address": "267 boulevard de la Gaye",
+  "hours": "always",
+  "has": [
+   "picnic",
+   "water",
+   "wc",
+   "dogs",
+   "garden"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-9e-arrondissement"
+ },
+ {
+  "id": "jardin-du-bois-sacre",
+  "name": "Jardin du Bois Sacré",
+  "kind": "green",
+  "arr": 7,
+  "lat": 43.28258,
+  "lon": 5.37041,
+  "address": "avenue du Bois Sacré",
+  "hours": "always",
+  "has": [
+   "play",
+   "water",
+   "dogs"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-7e-arrondissement"
+ },
+ {
+  "id": "parc-bregante",
+  "name": "Parc Brégante",
+  "kind": "green",
+  "arr": 15,
+  "lat": 43.35497,
+  "lon": 5.35584,
+  "address": "1 avenue de la Viste",
+  "hours": "always",
+  "has": [
+   "play",
+   "water"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-15e-arrondissement"
+ },
+ {
+  "id": "parc-de-la-buzine",
+  "name": "Parc de la Buzine",
+  "kind": "green",
+  "arr": 11,
+  "lat": 43.29487,
+  "lon": 5.50244,
+  "address": "56 traverse de la Buzine",
+  "hours": "seasonal",
+  "has": [
+   "picnic",
+   "water"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-11e-arrondissement"
+ },
+ {
+  "id": "parc-de-la-colline-saint-joseph",
+  "name": "Parc de la colline Saint-Joseph",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.25057,
+  "lon": 5.41992,
+  "address": "boulevard du Redon",
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "wc"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-9e-arrondissement"
+ },
+ {
+  "id": "parc-de-l-esperance",
+  "name": "Parc de l'Espérance",
+  "kind": "green",
+  "arr": 14,
+  "lat": 43.32755,
+  "lon": 5.37911,
+  "address": "boulevard Charles Moretti",
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-14e-arrondissement"
+ },
+ {
+  "id": "parc-de-la-jarre",
+  "name": "Parc de la Jarre",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.23743,
+  "lon": 5.40291,
+  "address": "56 avenue de la Jarre",
+  "hours": "seasonal",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "wc"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-9e-arrondissement"
+ },
+ {
+  "id": "parc-de-la-jougarelle",
+  "name": "Parc de la Jougarelle",
+  "kind": "green",
+  "arr": 15,
+  "lat": 43.36899,
+  "lon": 5.34412,
+  "address": "allée de la Jougarelle",
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water",
+   "garden"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-15e-arrondissement"
+ },
+ {
+  "id": "parc-de-la-pelouque",
+  "name": "Parc de la Pelouque",
+  "kind": "green",
+  "arr": 16,
+  "lat": 43.36392,
+  "lon": 5.33495,
+  "address": "16 chemin de la Pelouque",
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-16e-arrondissement"
+ },
+ {
+  "id": "parc-des-bruyeres",
+  "name": "Parc des Bruyères",
+  "kind": "green",
+  "arr": 10,
+  "lat": 43.27472,
+  "lon": 5.44107,
+  "address": "chemin des Prud'Hommes",
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-10e-arrondissement"
+ },
+ {
+  "id": "plaine-des-sports-de-la-busserine",
+  "name": "Plaine des sports de la Busserine",
+  "kind": "green",
+  "arr": 14,
+  "lat": 43.33053,
+  "lon": 5.39624,
+  "address": "boulevard Charles Mattéi",
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-14e-arrondissement"
+ },
+ {
+  "id": "parc-val-plan",
+  "name": "Parc Val-Plan",
+  "kind": "green",
+  "arr": 13,
+  "lat": 43.33461,
+  "lon": 5.4352,
+  "address": "rue Antonin Régnier",
+  "hours": "always",
+  "has": [
+   "picnic",
+   "water"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-13e-arrondissement"
+ },
+ {
+  "id": "parc-henri-fabre",
+  "name": "Parc Henri Fabre",
+  "kind": "green",
+  "arr": 8,
+  "lat": 43.26382,
+  "lon": 5.38459,
+  "address": "20 boulevard de Gabès",
+  "hours": "always",
+  "has": [
+   "picnic",
+   "water",
+   "dogs",
+   "wc"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-8e-arrondissement"
+ },
+ {
+  "id": "parc-central-de-bonneveine",
+  "name": "Parc Central de Bonneveine",
+  "kind": "green",
+  "arr": 8,
+  "lat": 43.24947,
+  "lon": 5.3914,
+  "address": "87 avenue de Hambourg",
+  "hours": "always",
+  "has": [
+   "water",
+   "wc"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-8e-arrondissement"
+ },
+ {
+  "id": "parc-vernazza",
+  "name": "Parc Vernazza",
+  "kind": "green",
+  "arr": 16,
+  "lat": 43.36021,
+  "lon": 5.32413,
+  "address": "rue du Docteur Zamenhof",
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-16e-arrondissement"
+ },
+ {
+  "id": "jardin-beausoleil",
+  "name": "Jardin Beausoleil",
+  "kind": "green",
+  "arr": 4,
+  "lat": 43.30703,
+  "lon": 5.4103,
+  "address": "154 boulevard Roux prolongé",
+  "hours": "9:00–19:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "district45",
+  "source": "https://www.marseille4-5.fr/green-space/jardin-beausoleil/"
+ },
+ {
+  "id": "square-stephan",
+  "name": "Square Stéphan",
+  "kind": "green",
+  "arr": 4,
+  "lat": 43.30491,
+  "lon": 5.39378,
+  "address": "boulevard Montricher",
+  "hours": "9:00–19:00",
+  "has": [
+   "play",
+   "water",
+   "dogs"
+  ],
+  "note": "district45",
+  "source": "https://www.marseille4-5.fr/green-space/square-stephan/"
+ },
+ {
+  "id": "jardin-les-platanes",
+  "name": "Jardin les Platanes",
+  "kind": "green",
+  "arr": 4,
+  "lat": 43.31544,
+  "lon": 5.39437,
+  "address": "76 B allée des Troènes",
+  "hours": "9:00–19:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "district45",
+  "source": "https://www.marseille4-5.fr/green-space/jardin-chutes-lavies-les-platanes/"
+ },
+ {
+  "id": "jardin-antoine-maurel",
+  "name": "Jardin Antoine Maurel",
+  "kind": "green",
+  "arr": 5,
+  "lat": 43.29448,
+  "lon": 5.39909,
+  "address": "11 boulevard Jeanne d'Arc",
+  "hours": "9:00–19:00",
+  "has": [
+   "play",
+   "picnic",
+   "garden"
+  ],
+  "note": "district45",
+  "source": "https://www.marseille4-5.fr/green-space/jardin-antoine-maurel-2/"
+ },
+ {
+  "id": "jardin-fraissinet",
+  "name": "Jardin Fraissinet",
+  "kind": "green",
+  "arr": 5,
+  "lat": 43.29248,
+  "lon": 5.39963,
+  "address": "196 rue Saint-Pierre",
+  "hours": "9:00–19:00",
+  "has": [
+   "play",
+   "picnic",
+   "water"
+  ],
+  "note": "district45",
+  "source": "https://www.marseille4-5.fr/green-space/jardin-fraissinet/"
+ },
+ {
+  "id": "square-labadie",
+  "name": "Square Labadié",
+  "kind": "green",
+  "arr": 1,
+  "lat": 43.301,
+  "lon": 5.38441,
+  "address": "place Labadié",
+  "hours": "9:00–18:00 ({m11}–{m2}) · 9:00–19:00 ({m3}–{m5}) · 9:00–20:00 ({m6}–{m10})",
+  "note": "labadie",
+  "source": "https://mairie1-7.marseille.fr/pages/nos-parcs-et-jardins"
+ },
+ {
+  "id": "square-berty-albrecht",
+  "name": "Square Berty Albrecht",
+  "kind": "green",
+  "arr": 7,
+  "lat": 43.29066,
+  "lon": 5.36527,
+  "address": "abbaye Saint-Victor",
+  "hours": "9:00–18:00 ({m11}–{m2}) · 9:00–19:00 ({m3}–{m5}) · 9:00–20:00 ({m6}–{m10})",
+  "note": "berty",
+  "source": "https://mairie1-7.marseille.fr/pages/nos-parcs-et-jardins"
+ },
+ {
+  "id": "jardin-velten",
+  "name": "Jardin Velten",
+  "kind": "green",
+  "arr": 1,
+  "lat": 43.30131,
+  "lon": 5.37713,
+  "address": "16 rue Bernard Dubois",
+  "hours": "9:00–18:00 ({m11}–{m2}) · 9:00–19:00 ({m3}–{m5}) · 9:00–20:00 ({m6}–{m10})",
+  "has": [
+   "play",
+   "garden"
+  ],
+  "source": "https://mairie1-7.marseille.fr/pages/nos-parcs-et-jardins"
+ },
+ {
+  "id": "jardin-benedetti",
+  "name": "Jardin Benedetti",
+  "kind": "green",
+  "arr": 7,
+  "lat": 43.28715,
+  "lon": 5.35314,
+  "address": "12 rue Félix Frégier",
+  "hours": "9:00–18:00 ({m11}–{m2}) · 9:00–19:00 ({m3}–{m5}) · 9:00–20:00 ({m6}–{m10})",
+  "has": [
+   "play"
+  ],
+  "source": "https://mairie1-7.marseille.fr/pages/nos-parcs-et-jardins"
+ },
+ {
+  "id": "jardin-de-la-maternite",
+  "name": "Jardin de la Maternité",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.31354,
+  "lon": 5.39078,
+  "address": "boulevard Ricard",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://mairie-marseille2-3.com/node/2967"
+ },
+ {
+  "id": "parc-joseph-chabaud",
+  "name": "Parc Joseph Chabaud",
+  "kind": "green",
+  "arr": 8,
+  "lat": 43.24824,
+  "lon": 5.38767,
+  "address": "22 avenue Elsa Triolet",
+  "hours": "7:00–21:00",
+  "has": [
+   "picnic",
+   "wc"
+  ],
+  "source": "https://mairie-marseille6-8.fr/node/3531"
+ },
+ {
+  "id": "parc-valbelle",
+  "name": "Parc Valbelle",
+  "kind": "green",
+  "arr": 8,
+  "lat": 43.26378,
+  "lon": 5.37628,
+  "address": "584 avenue du Prado",
+  "hours": "7:00–21:00",
+  "has": [
+   "water",
+   "garden"
+  ],
+  "source": "https://mairie-marseille6-8.fr/node/3532"
+ },
+ {
+  "id": "jardin-de-la-barasse",
+  "name": "Jardin de la Barasse",
+  "kind": "green",
+  "arr": 11,
+  "lat": 43.28517,
+  "lon": 5.48087,
+  "address": "100 boulevard de la Barasse",
+  "hours": "{1}–{5} 9:00–19:00",
+  "has": [
+   "play"
+  ],
+  "note": "barasse",
+  "source": "https://marseille1112.fr/lieux/jardin-de-la-barasse"
+ },
+ {
+  "id": "parc-de-la-denise",
+  "name": "Parc de la Denise",
+  "kind": "green",
+  "arr": 11,
+  "lat": 43.29772,
+  "lon": 5.49073,
+  "address": "route des Camoins",
+  "has": [
+   "play"
+  ],
+  "source": "https://marseille1112.fr/lieux/parc-departemental-de-la-denise"
+ },
+ {
+  "id": "jardin-franck-fernandel",
+  "name": "Jardin Franck Fernandel",
+  "kind": "green",
+  "arr": 12,
+  "lat": 43.31353,
+  "lon": 5.46378,
+  "address": "place des Trois Lucs",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://marseille1112.fr/lieux/jardin-franck-fernandel"
+ },
+ {
+  "id": "jardin-infossi",
+  "name": "Jardin Infossi",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.25624,
+  "lon": 5.41654,
+  "address": "23 avenue Alexis Breysse",
+  "has": [
+   "play"
+  ],
+  "note": "court",
+  "source": "https://www.marseille9-10.fr/parcs-jardins"
+ },
+ {
+  "id": "jardin-la-pauline",
+  "name": "Jardin La Pauline",
+  "kind": "green",
+  "arr": 9,
+  "lat": 43.27358,
+  "lon": 5.41076,
+  "address": "18 square de la Pauline",
+  "has": [
+   "play"
+  ],
+  "note": "court",
+  "source": "https://www.marseille9-10.fr/parcs-jardins"
+ },
+ {
+  "id": "jardin-guy-azais",
+  "name": "Jardin Guy Azaïs",
+  "kind": "green",
+  "arr": 10,
+  "lat": 43.2801,
+  "lon": 5.41091,
+  "address": "245 avenue de la Capelette",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "note": "court",
+  "source": "https://www.marseille9-10.fr/parcs-jardins"
+ },
+ {
+  "id": "jardin-partage-du-panier",
+  "name": "Jardin partagé du Panier",
+  "kind": "green",
+  "arr": 2,
+  "lat": 43.29868,
+  "lon": 5.36691,
+  "address": "4 rue des Repenties",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-de-ruffi",
+  "name": "Jardin partagé de Ruffi",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.30873,
+  "lon": 5.37341,
+  "address": "14 rue de Ruffi",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-d-arzial",
+  "name": "Jardin partagé d'Arzial",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.31275,
+  "lon": 5.37605,
+  "address": "rue Félix Pyat",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-spinelly",
+  "name": "Jardin partagé Spinelly",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.31501,
+  "lon": 5.37837,
+  "address": "23 rue Spinelly",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-de-la-busserade",
+  "name": "Jardin partagé de la Busserade",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.30747,
+  "lon": 5.38298,
+  "address": "29 rue du Génie",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-de-gibraltar",
+  "name": "Jardin partagé de Gibraltar",
+  "kind": "green",
+  "arr": 3,
+  "lat": 43.31607,
+  "lon": 5.39077,
+  "address": "14 traverse de Gibraltar",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-longchamp",
+  "name": "Jardin partagé Longchamp",
+  "kind": "green",
+  "arr": 4,
+  "lat": 43.30883,
+  "lon": 5.39708,
+  "address": "6 rue Jeanne Jugan",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-de-la-colline-vauban",
+  "name": "Jardin partagé de la colline Vauban",
+  "kind": "green",
+  "arr": 6,
+  "lat": 43.28189,
+  "lon": 5.37296,
+  "address": "traverse des Amoureux",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "le-bancau-de-silvette",
+  "name": "Le Bancaù de Silvette",
+  "kind": "green",
+  "arr": 7,
+  "lat": 43.28112,
+  "lon": 5.35494,
+  "address": "chemin du Pont",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "la-bastide-a-fruits",
+  "name": "La Bastide à fruits",
+  "kind": "green",
+  "arr": 12,
+  "lat": 43.30236,
+  "lon": 5.42403,
+  "address": "allée Archam Babayan",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "jardin-partage-du-belvedere",
+  "name": "Jardin partagé du Belvédère",
+  "kind": "green",
+  "arr": 15,
+  "lat": 43.35752,
+  "lon": 5.35552,
+  "address": "18 boulevard de Hanoï",
+  "has": [
+   "garden"
+  ],
+  "note": "sharedCharter",
+  "source": "https://www.marseille.fr/sites/default/files/contenu/mairie/AMI-AAP/6-2026-charte-jardins-partages.pdf"
+ },
+ {
+  "id": "place-castellane",
+  "name": "Place Castellane",
+  "kind": "square",
+  "arr": 6,
+  "lat": 43.28599,
+  "lon": 5.38366,
+  "hours": "always",
+  "note": "castellaneSq",
+  "source": "https://madeinmarseille.net/?p=182195"
+ },
+ {
+  "id": "place-leon-blum",
+  "name": "Place Léon Blum",
+  "kind": "square",
+  "arr": 1,
+  "lat": 43.29861,
+  "lon": 5.38311,
+  "hours": "always",
+  "note": "kiosk",
+  "source": "https://mairie1-7.marseille.fr/pages/kiosque-musique"
+ },
+ {
+  "id": "place-de-l-honnetete",
+  "name": "Place de l’Honnêteté",
+  "kind": "square",
+  "arr": 8,
+  "lat": 43.26441,
+  "lon": 5.37481,
+  "hours": "always",
+  "note": "honesty",
+  "source": "https://madeinmarseille.net/?p=165221"
+ },
+ {
+  "id": "sport-jardin-albert-bouffier",
+  "name": "Jardin Albert Bouffier",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.28868,
+  "lon": 5.50012,
+  "address": "avenue de Saint-Menet",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/jardin-albert-bouffier",
+  "types": [
+   "petanque",
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardin-des-camoins",
+  "name": "Jardin des Camoins",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.30248,
+  "lon": 5.51303,
+  "address": "chemin des Mines",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/jardin-des-camoins",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-parc-felicien-david",
+  "name": "Parc Félicien David",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.29835,
+  "lon": 5.41397,
+  "address": "67 avenue d'Haïti",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/parc-felicien-david",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-jardin-du-chateau-saint-jacques",
+  "name": "Jardin du Château Saint-Jacques",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.28327,
+  "lon": 5.4498,
+  "address": "56 boulevard de la Valbarelle",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/jardin-du-chateau-saint-jacques",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-parc-marius-briata",
+  "name": "Parc Marius Briata",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.32036,
+  "lon": 5.43836,
+  "address": "rue Marius Briata",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/parc-marius-briata",
+  "types": [
+   "pingpong",
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-street-workout-beaumont",
+  "name": "Street workout Beaumont",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31744,
+  "lon": 5.43645,
+  "address": "avenue Jean Compadieu",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/street-workout-beaumont",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-skatepark-saint-jean-du-desert",
+  "name": "Skatepark Saint-Jean-du-Désert",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.29183,
+  "lon": 5.42443,
+  "address": "603 rue Saint-Pierre",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/skatepark-saint-jean-du-desert",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-des-faienciers",
+  "name": "Mini-foot des Faïenciers",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.29481,
+  "lon": 5.43407,
+  "address": "traverse des Faïenciers",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/minifoot-des-faienciers",
+  "types": [
+   "ball",
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-plateau-du-collet-des-comtes",
+  "name": "Plateau du Collet des Comtes",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.30004,
+  "lon": 5.4545,
+  "address": "traverse des Butris",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/plateau-sportif-collet-des-comtes",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plateau-des-felibres",
+  "name": "Plateau des Félibres",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31082,
+  "lon": 5.42467,
+  "address": "12 avenue de Provence",
+  "note": "district",
+  "source": "https://marseille1112.fr/lieux/plateau-sportif-des-felibres",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-petanque-saint-marcel",
+  "name": "Pétanque Saint-Marcel",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.28625,
+  "lon": 5.46862,
+  "address": "boulevard de Saint-Marcel",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-playground-de-la-friche",
+  "name": "Playground de la Friche",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.30964,
+  "lon": 5.39075,
+  "address": "41 rue Jobin",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plateau-jean-bouin",
+  "name": "Plateau Jean Bouin",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.25896,
+  "lon": 5.38742,
+  "address": "65 avenue Clot-Bey",
+  "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-city-stade-villecroze",
+  "name": "City stade Villecroze",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32756,
+  "lon": 5.40627,
+  "address": "rue Néoule",
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-le-mail",
+  "name": "Mini-foot Le Mail",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.33475,
+  "lon": 5.39217,
+  "address": "traverse Cade",
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-consolat",
+  "name": "Mini-foot Consolat",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.3489,
+  "lon": 5.3542,
+  "address": "rue des Musardises",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-petanque-square-des-grands-pins",
+  "name": "Pétanque Square des Grands Pins",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.36301,
+  "lon": 5.37408,
+  "address": "boulevard des Grands Pins",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-petanque-jardin-josette-reibaut",
+  "name": "Pétanque Jardin Josette Reibaut",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.33085,
+  "lon": 5.35905,
+  "address": "209 chemin de la Madrague Ville",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-petanque-square-veuve-d-aime",
+  "name": "Pétanque Square Veuve d'Aimé",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.33908,
+  "lon": 5.36271,
+  "address": "10 chemin de la Commanderie",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-petanque-place-lucien-frappas",
+  "name": "Pétanque Place Lucien Frappas",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.38461,
+  "lon": 5.35852,
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces",
+  "types": [
+   "petanque"
+  ]
+ },
+ {
+  "id": "sport-playground-de-la-rose-begude",
+  "name": "Playground de la Rose Bégude",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33258,
+  "lon": 5.43737,
+  "address": "84 avenue de la Croix Rouge",
+  "note": "basket3",
+  "source": "https://madeinmarseille.net/?p=205739",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-jardin-bleu",
+  "name": "Jardin Bleu",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.3149,
+  "lon": 5.37718,
+  "address": "impasse Abeille",
+  "note": "district",
+  "source": "https://mairie-marseille2-3.com/node/2963",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parcours-du-canal-saint-julien",
+  "name": "Parcours du canal Saint-Julien",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31032,
+  "lon": 5.44989,
+  "address": "112 traverse du Diable",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/environnement/parcs-et-jardins-du-12e-arrondissement",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-de-la-maurelle",
+  "name": "Mini-foot de la Maurelle",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32275,
+  "lon": 5.44085,
+  "address": "traverse de la Maurelle",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132130051",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plateau-saint-theodore",
+  "name": "Plateau Saint-Théodore",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32997,
+  "lon": 5.43584,
+  "address": "43 allée des Bergeronnettes",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132130040",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-plateau-de-chateau-gombert",
+  "name": "Plateau de Château-Gombert",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.35468,
+  "lon": 5.43637,
+  "address": "60 chemin des Mourets",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132130006",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-fondacle",
+  "name": "Mini-foot Fondacle",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.31999,
+  "lon": 5.45097,
+  "address": "traverse des Plâtrières",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132130050",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-de-la-pounche",
+  "name": "Mini-foot de la Pounche",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33121,
+  "lon": 5.45703,
+  "address": "avenue de Fournacle",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132130046",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-saint-just-corot",
+  "name": "Mini-foot Saint-Just Corot",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32387,
+  "lon": 5.40722,
+  "address": "impasse Signoret",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132130048",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-les-borromees",
+  "name": "Mini-foot Les Borromées",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.30244,
+  "lon": 5.43243,
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120021",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-des-escourtines",
+  "name": "Mini-foot des Escourtines",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.28033,
+  "lon": 5.5046,
+  "address": "32 boulevard de la Solitude",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132110044",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-terrain-multisports-des-nereides",
+  "name": "Terrain multisports des Néréides",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.28387,
+  "lon": 5.45848,
+  "address": "rue de la Granière",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132110022",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-mini-foot-real-cayol",
+  "name": "Mini-foot Réal Cayol",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.34358,
+  "lon": 5.36981,
+  "address": "traverse de la Chèvre",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150053",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-terrain-gherzo",
+  "name": "Terrain Gherzo",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.35863,
+  "lon": 5.37128,
+  "address": "traverse de la Michèle",
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150058",
+  "types": [
+   "ball"
   ]
  }
 ]
