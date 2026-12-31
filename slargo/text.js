@@ -2,7 +2,7 @@
 const TEXT = {
   fr: {
     title: 'Slargo', map: 'Carte', intro: 'Des endroits de Marseille où l’on peut entrer, rester et se retrouver sans payer.',
-    search: 'Chercher un lieu', filter: 'Type de lieu', all: 'Tous', green: 'Parcs', square: 'Places', sea: 'Mer', indoor: 'À l’intérieur',
+    search: 'Chercher un lieu', filter: 'Type de lieu', filterSport: 'Type de sport', all: 'Tous', green: 'Parcs', square: 'Places', sea: 'Mer', indoor: 'À l’intérieur', sport: 'Sport',
     empty: 'Aucun lieu ne correspond.', suggest: 'Proposer un lieu', back: 'Retour à la liste',
     about: 'Première version. Un point plein est un lieu public, un cercle vide est un lieu géré par une structure privée et ouvert à tous. Les horaires peuvent changer : vérifiez avant de vous déplacer.',
     suggestIntro: 'Un lieu public, ou privé mais libre d’accès, où l’on peut rester sans rien acheter.',
@@ -16,7 +16,10 @@ const TEXT = {
       seasonal: 'Horaires généraux des parcs municipaux : 7:00–19:00 de septembre à mai, 7:00–21:00 de juin à août', late: '6:30–21:00 toute l’année', pharo: '7:00–21:00 toute l’année', always: 'Ouvert jour et nuit',
       varies: 'Variables selon la date, voir la source', mucem: 'Tous les jours sauf mardi, dès 10:00. Fermeture à 18:00 en hiver, plus tard en été'
     },
+    sportNames: { fitness: 'Street workout, musculation', petanque: 'Pétanque et boules', pingpong: 'Ping-pong', basket: 'Basket', multi: 'Terrain multisports', skate: 'Skate' },
     notes: {
+      cityfree: 'Équipement en libre accès, selon la Ville de Marseille.', cityPart: 'Une partie des équipements est en libre accès selon la Ville de Marseille. Le reste vient d’autres sources publiques, non vérifié sur place.', tourism: 'Accès gratuit, selon l’office de tourisme.', bowl: 'Accès gratuit, selon la Ville de Marseille. Certains créneaux sont réservés au BMX, voir la source.', cityapprox: 'Équipement en libre accès, selon la Ville de Marseille. Position approximative sur la carte.',
+      sportOsm: 'OpenStreetMap situe cet équipement dans un espace public. Accès et état non vérifiés sur place.', sportRegister: 'Déclaré en accès libre dans le registre national des équipements sportifs. Accès et état non vérifiés sur place.',
       library: 'Entrée libre, sans inscription. Fermé le lundi et les jours fériés.', archives: 'Expositions et services gratuits pour tous. Horaires à vérifier.', museum: 'Collections permanentes gratuites. Fermé le lundi.',
       mucem: 'Les espaces extérieurs du fort et la traversée du musée sont gratuits. Les expositions sont payantes.', church: 'Entrée gratuite. Lieu de culte.',
       friche: 'Site culturel avec aire de jeux et de sport. Certains spectacles sont payants. Conditions d’accès à vérifier.', levat: 'Devient un parc municipal le 1er janvier 2027. Conditions d’accès à vérifier.'
@@ -24,7 +27,7 @@ const TEXT = {
   },
   en: {
     title: 'Slargo', map: 'Map', intro: 'Places in Marseille where you can walk in, stay and meet people without paying.',
-    search: 'Search for a place', filter: 'Type of place', all: 'All', green: 'Parks', square: 'Squares', sea: 'Sea', indoor: 'Indoors',
+    search: 'Search for a place', filter: 'Type of place', filterSport: 'Type of sport', all: 'All', green: 'Parks', square: 'Squares', sea: 'Sea', indoor: 'Indoors', sport: 'Sports',
     empty: 'No place matches.', suggest: 'Suggest a place', back: 'Back to the list',
     about: 'First version. A solid dot is a public place, an open circle is run by a private organisation and open to everyone. Hours can change, so check before you go.',
     suggestIntro: 'A public place, or a private one with free access, where people can stay without buying anything.',
@@ -38,7 +41,10 @@ const TEXT = {
       seasonal: 'General hours of city parks: 7:00–19:00 from September to May, 7:00–21:00 from June to August', late: '6:30–21:00 all year', pharo: '7:00–21:00 all year', always: 'Open day and night',
       varies: 'They vary by date, see the source', mucem: 'Every day except Tuesday, from 10:00. Closes at 18:00 in winter, later in summer'
     },
+    sportNames: { fitness: 'Street workout', petanque: 'Pétanque and boules', pingpong: 'Ping-pong', basket: 'Basketball', multi: 'Multi-sport court', skate: 'Skateboarding' },
     notes: {
+      cityfree: 'Free-access equipment, according to the City of Marseille.', cityPart: 'Some of the equipment is free to use according to the City of Marseille. The rest comes from other public sources and was not checked on site.', tourism: 'Free access, according to the tourist office.', bowl: 'Free access, according to the City of Marseille. Some time slots are kept for BMX, see the source.', cityapprox: 'Free-access equipment, according to the City of Marseille. Its position on the map is approximate.',
+      sportOsm: 'OpenStreetMap places this equipment in a public space. Access and condition not checked on site.', sportRegister: 'Listed as open access in the French national register of sports facilities. Access and condition not checked on site.',
       library: 'Free entry, no card needed. Closed on Mondays and public holidays.', archives: 'Exhibitions and services are free for everyone. Hours to be checked.', museum: 'Permanent collections are free. Closed on Mondays.',
       mucem: 'The outdoor areas of the fort and the walk through the museum are free. Exhibitions need a ticket.', church: 'Free entry. Place of worship.',
       friche: 'Cultural site with a play and sports area. Some shows need a ticket. Access conditions to be checked.', levat: 'Becomes a city park on 1 January 2027. Access conditions to be checked.'
@@ -46,7 +52,7 @@ const TEXT = {
   },
   it: {
     title: 'Slargo', map: 'Mappa', intro: 'Luoghi di Marsiglia dove si può entrare, restare e incontrarsi senza pagare.',
-    search: 'Cerca un luogo', filter: 'Tipo di luogo', all: 'Tutti', green: 'Parchi', square: 'Piazze', sea: 'Mare', indoor: 'Al chiuso',
+    search: 'Cerca un luogo', filter: 'Tipo di luogo', filterSport: 'Tipo di sport', all: 'Tutti', green: 'Parchi', square: 'Piazze', sea: 'Mare', indoor: 'Al chiuso', sport: 'Sport',
     empty: 'Nessun luogo corrisponde.', suggest: 'Proponi un luogo', back: 'Torna alla lista',
     about: 'Prima versione. Un punto pieno è un luogo pubblico, un cerchio vuoto è un luogo gestito da un ente privato e aperto a tutti. Gli orari possono cambiare: controlla prima di andare.',
     suggestIntro: 'Un luogo pubblico, o privato ma ad accesso libero, dove si può restare senza comprare nulla.',
@@ -60,7 +66,10 @@ const TEXT = {
       seasonal: 'Orari generali dei parchi comunali: 7:00–19:00 da settembre a maggio, 7:00–21:00 da giugno ad agosto', late: '6:30–21:00 tutto l’anno', pharo: '7:00–21:00 tutto l’anno', always: 'Aperto giorno e notte',
       varies: 'Variabili secondo la data, vedi la fonte', mucem: 'Tutti i giorni tranne il martedì, dalle 10:00. Chiude alle 18:00 in inverno, più tardi in estate'
     },
+    sportNames: { fitness: 'Street workout', petanque: 'Pétanque e bocce', pingpong: 'Ping-pong', basket: 'Basket', multi: 'Campo polivalente', skate: 'Skate' },
     notes: {
+      cityfree: 'Attrezzatura ad accesso libero, secondo la Città di Marsiglia.', cityPart: 'Una parte delle attrezzature è ad accesso libero secondo la Città di Marsiglia. Il resto viene da altre fonti pubbliche e non è stato verificato sul posto.', tourism: 'Accesso gratuito, secondo l’ufficio del turismo.', bowl: 'Accesso gratuito, secondo la Città di Marsiglia. Alcune fasce orarie sono riservate alla BMX, vedi la fonte.', cityapprox: 'Attrezzatura ad accesso libero, secondo la Città di Marsiglia. Posizione approssimativa sulla mappa.',
+      sportOsm: 'OpenStreetMap colloca questa attrezzatura in uno spazio pubblico. Accesso e stato non verificati sul posto.', sportRegister: 'Indicato ad accesso libero nel registro nazionale francese degli impianti sportivi. Accesso e stato non verificati sul posto.',
       library: 'Ingresso libero, senza iscrizione. Chiuso il lunedì e nei giorni festivi.', archives: 'Mostre e servizi gratuiti per tutti. Orari da verificare.', museum: 'Collezioni permanenti gratuite. Chiuso il lunedì.',
       mucem: 'Gli spazi esterni del forte e il passaggio attraverso il museo sono gratuiti. Le mostre sono a pagamento.', church: 'Ingresso gratuito. Luogo di culto.',
       friche: 'Sito culturale con area giochi e sport. Alcuni spettacoli sono a pagamento. Condizioni di accesso da verificare.', levat: 'Diventa un parco comunale il 1° gennaio 2027. Condizioni di accesso da verificare.'

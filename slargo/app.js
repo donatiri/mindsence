@@ -1,13 +1,14 @@
 {
   const $ = id => document.getElementById(id);
-  const KINDS = ['all', 'green', 'square', 'sea', 'indoor'];
+  const KINDS = ['all', 'green', 'square', 'sea', 'sport', 'indoor'];
+  const SPORTS = ['fitness', 'petanque', 'pingpong', 'basket', 'multi', 'skate'];
   const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { } } };
-  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/-/g, ' ').toLowerCase();
   const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 
   let lang = store.get('slargo-lang') || (navigator.language || 'fr').slice(0, 2);
   if (!TEXT[lang]) lang = 'en';
-  let kind = 'all', places = [], current = null, view = 'list', listScroll = 0;
+  let kind = 'all', sport = null, places = [], current = null, view = 'list', listScroll = 0;
   const markers = new Map();
   const t = k => TEXT[lang][k];
 
@@ -15,9 +16,10 @@
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   let zoom;
 
+  const sports = p => (p.sports || []).map(s => t('sportNames')[s]).join(', ');
   function shown() {
     const q = plain($('search').value.trim());
-    return places.filter(p => (kind === 'all' || p.kind === kind) && (!q || plain(p.name + ' ' + (p.address || '')).includes(q)));
+    return places.filter(p => (kind === 'all' || p.kind === kind) && (!sport || (p.sports || []).includes(sport)) && (!q || plain(p.name + ' ' + (p.address || '') + ' ' + sports(p)).includes(q)));
   }
   function hoursText(p) {
     if (!p.hours) return t('noHours');
@@ -26,7 +28,7 @@
   function drawList() {
     const items = shown();
     $('list').replaceChildren(...items.map(p => {
-      const b = el('button', { onclick: () => go(p.id) }, el('span', { textContent: p.name }), el('span', { textContent: t('arr')(p.arr) }));
+      const b = el('button', { onclick: () => go(p.id) }, el('span', { textContent: p.name }, ...(p.sports ? [el('small', { textContent: sports(p) })] : [])), el('span', { textContent: t('arr')(p.arr) }));
       return el('li', {}, b);
     }));
     $('empty').hidden = items.length > 0 || !places.length;
@@ -37,8 +39,15 @@
   }
   function drawFilters() {
     $('filters').replaceChildren(...KINDS.map(k => {
-      const b = el('button', { textContent: t(k), onclick: () => { kind = k; drawFilters(); drawList(); $('filters').children[KINDS.indexOf(k)].focus(); } });
+      const b = el('button', { textContent: t(k), onclick: () => { kind = k; sport = null; drawFilters(); drawList(); $('filters').children[KINDS.indexOf(k)].focus(); } });
       b.setAttribute('aria-pressed', k === kind);
+      return b;
+    }));
+    // Second row, only while Sport is selected. Pressing the chosen sport again shows them all.
+    $('sport-filters').hidden = kind !== 'sport';
+    $('sport-filters').replaceChildren(...SPORTS.map(s => {
+      const b = el('button', { textContent: t('sportNames')[s], onclick: () => { sport = sport === s ? null : s; drawFilters(); drawList(); $('sport-filters').children[SPORTS.indexOf(s)].focus(); } });
+      b.setAttribute('aria-pressed', s === sport);
       return b;
     }));
   }
@@ -47,7 +56,8 @@
     if (!p) return;
     const dl = el('dl'), row = (k, v) => dl.append(el('dt', { textContent: t(k) }), el('dd', {}, v));
     row('address', (p.address ? p.address + ', ' : '') + 'Marseille ' + t('arr')(p.arr));
-    if (p.kind !== 'square' && p.kind !== 'sea') row('hours', hoursText(p));
+    if (p.sports) row('sport', sports(p));
+    if (p.kind !== 'square' && p.kind !== 'sea' && (p.kind !== 'sport' || p.hours)) row('hours', hoursText(p));
     const notes = [p.private && t('isPrivate'), p.note && t('notes')[p.note]].filter(Boolean).join(' ');
     if (notes) row('access', notes);
     const status = el('p', { className: 'small' });

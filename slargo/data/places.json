@@ -634,5 +634,1680 @@
   "note": "friche",
   "source": "https://www.lafriche.org/",
   "private": true
+ },
+ {
+  "id": "sport-bowl-du-prado",
+  "name": "Bowl du Prado",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.25186,
+  "lon": 5.37472,
+  "sports": [
+   "skate"
+  ],
+  "note": "bowl",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/bowl-du-prado"
+ },
+ {
+  "id": "sport-jeu-de-boules-notre-dame-du-bon-secours",
+  "name": "Jeu de boules Notre-Dame du Bon Secours",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31454,
+  "lon": 5.38604,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132030010"
+ },
+ {
+  "id": "sport-boulodrome-de-menpenti",
+  "name": "Boulodrome de Menpenti",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.2825,
+  "lon": 5.39656,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132100009"
+ },
+ {
+  "id": "sport-parc-de-la-mirabelle",
+  "name": "Parc de la Mirabelle",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.29695,
+  "lon": 5.44693,
+  "sports": [
+   "petanque",
+   "basket",
+   "multi"
+  ],
+  "hours": "seasonal",
+  "note": "cityPart",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-jardin-de-la-perrine",
+  "name": "Jardin de la Perrine",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.30155,
+  "lon": 5.43213,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-du-sphinx",
+  "name": "Parc du Sphinx",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31564,
+  "lon": 5.41502,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120030"
+ },
+ {
+  "id": "sport-jeu-de-boules-rue-beau",
+  "name": "Jeu de boules, rue Beau",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.29964,
+  "lon": 5.40832,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120031"
+ },
+ {
+  "id": "sport-jeu-de-boules-des-fauvettes",
+  "name": "Jeu de boules des Fauvettes",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31578,
+  "lon": 5.43978,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132120041"
+ },
+ {
+  "id": "sport-boulodrome-paul-preboist",
+  "name": "Boulodrome Paul Préboist",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33032,
+  "lon": 5.43457,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-boulodrome-francois-carriere",
+  "name": "Boulodrome François Carrière",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.34365,
+  "lon": 5.3803,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140032"
+ },
+ {
+  "id": "sport-jeu-de-boules-des-bessons",
+  "name": "Jeu de boules des Bessons",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.34448,
+  "lon": 5.39228,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-place-alphonse-canovas",
+  "name": "Place Alphonse Canovas",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.37093,
+  "lon": 5.35542,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150030"
+ },
+ {
+  "id": "sport-jeu-de-boules-du-ruisseau-mirabeau",
+  "name": "Jeu de boules du Ruisseau Mirabeau",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.35133,
+  "lon": 5.35319,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132160003"
+ },
+ {
+  "id": "sport-place-raphel",
+  "name": "Place Raphel",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.36087,
+  "lon": 5.33093,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132160018"
+ },
+ {
+  "id": "sport-parc-ludico-sportif-du-baou-de-sormiou",
+  "name": "Parc ludico-sportif du Baou de Sormiou",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.23039,
+  "lon": 5.40141,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132090004"
+ },
+ {
+  "id": "sport-plateau-olmetta-verrerie",
+  "name": "Plateau Olmetta-Verrerie",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.23473,
+  "lon": 5.35956,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-terrain-des-trois-ponts",
+  "name": "Terrain des Trois Ponts",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.27424,
+  "lon": 5.43596,
+  "sports": [
+   "multi"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132100030"
+ },
+ {
+  "id": "sport-terrain-du-vallon-chaumery",
+  "name": "Terrain du Vallon Chaumery",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.28475,
+  "lon": 5.47796,
+  "sports": [
+   "multi"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132110012"
+ },
+ {
+  "id": "sport-terrain-de-saint-gabriel",
+  "name": "Terrain de Saint-Gabriel",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.31975,
+  "lon": 5.38306,
+  "sports": [
+   "multi"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140004"
+ },
+ {
+  "id": "sport-terrain-du-vallon-des-tuves",
+  "name": "Terrain du Vallon des Tuves",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.37257,
+  "lon": 5.36887,
+  "sports": [
+   "multi"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132150031"
+ },
+ {
+  "id": "sport-terrain-des-bourrely",
+  "name": "Terrain des Bourrely",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.38504,
+  "lon": 5.3658,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-terrain-le-pelletier",
+  "name": "Terrain Le Pelletier",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.36275,
+  "lon": 5.32261,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-terrain-des-flamants",
+  "name": "Terrain des Flamants",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.33222,
+  "lon": 5.39837,
+  "sports": [
+   "basket"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E001I132140023"
+ },
+ {
+  "id": "sport-terrain-du-cap-janet",
+  "name": "Terrain du Cap Janet",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.33793,
+  "lon": 5.35185,
+  "sports": [
+   "basket"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E002I132150055"
+ },
+ {
+  "id": "sport-centre-sportif-departemental-de-fontainieu",
+  "name": "Centre sportif départemental de Fontainieu",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.35184,
+  "lon": 5.37991,
+  "sports": [
+   "fitness",
+   "multi",
+   "skate"
+  ],
+  "note": "sportRegister",
+  "source": "https://equipements.sports.gouv.fr/explore/dataset/data-es/table/?q=E004I132140001"
+ },
+ {
+  "id": "sport-jardin-sylvain-bettini",
+  "name": "Jardin Sylvain Bettini",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.36182,
+  "lon": 5.30686,
+  "sports": [
+   "pingpong"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/4789890566"
+ },
+ {
+  "id": "sport-parc-balneaire-du-prado",
+  "name": "Parc balnéaire du Prado",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.2604,
+  "lon": 5.37395,
+  "sports": [
+   "fitness"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-grand-parc-jean-claude-gaudin-26e-centenaire",
+  "name": "Grand parc Jean-Claude Gaudin (26e Centenaire)",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.28208,
+  "lon": 5.39183,
+  "sports": [
+   "fitness",
+   "petanque",
+   "basket"
+  ],
+  "hours": "late",
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/6564890985"
+ },
+ {
+  "id": "sport-parc-athena",
+  "name": "Parc Athéna",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33994,
+  "lon": 5.44434,
+  "sports": [
+   "fitness",
+   "basket",
+   "skate"
+  ],
+  "hours": "always",
+  "note": "cityPart",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-jardin-le-micocoulier",
+  "name": "Jardin Le Micocoulier",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.26852,
+  "lon": 5.41867,
+  "sports": [
+   "fitness",
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/8175997633"
+ },
+ {
+  "id": "sport-parc-de-la-moline",
+  "name": "Parc de la Moline",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.3125,
+  "lon": 5.42398,
+  "sports": [
+   "fitness",
+   "petanque",
+   "basket"
+  ],
+  "hours": "seasonal",
+  "note": "cityPart",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-foresta",
+  "name": "Parc Foresta",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.35745,
+  "lon": 5.35289,
+  "sports": [
+   "fitness"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/8987971117"
+ },
+ {
+  "id": "sport-parc-foresta-2",
+  "name": "Parc Foresta",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.35939,
+  "lon": 5.35117,
+  "sports": [
+   "fitness"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/8987971138"
+ },
+ {
+  "id": "sport-jardin-parc-vert",
+  "name": "Jardin Parc Vert",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.26496,
+  "lon": 5.41707,
+  "sports": [
+   "petanque",
+   "pingpong"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/12128595983"
+ },
+ {
+  "id": "sport-parc-departemental-de-la-pintade",
+  "name": "Parc départemental de la Pintade",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.27462,
+  "lon": 5.4207,
+  "sports": [
+   "fitness"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/12134771872"
+ },
+ {
+  "id": "sport-parc-de-l-oasis",
+  "name": "Parc de l'Oasis",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.35044,
+  "lon": 5.37095,
+  "sports": [
+   "fitness",
+   "petanque"
+  ],
+  "hours": "always",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-place-des-malouins",
+  "name": "Place des Malouins",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.36998,
+  "lon": 5.35133,
+  "sports": [
+   "fitness",
+   "pingpong",
+   "basket"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/12667799280"
+ },
+ {
+  "id": "sport-parc-de-la-porte-d-aix",
+  "name": "Parc de la Porte d'Aix",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.303,
+  "lon": 5.37467,
+  "sports": [
+   "pingpong"
+  ],
+  "hours": "seasonal",
+  "note": "tourism",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/parc-de-la-porte-daix-marseille-3eme-fr-3740197/"
+ },
+ {
+  "id": "sport-promenade-georges-pompidou",
+  "name": "Promenade Georges Pompidou",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.26481,
+  "lon": 5.37022,
+  "sports": [
+   "fitness"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/node/13962808842"
+ },
+ {
+  "id": "sport-plaine-des-sports-de-la-busserine",
+  "name": "Plaine des sports de la Busserine",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.33038,
+  "lon": 5.39675,
+  "sports": [
+   "fitness"
+  ],
+  "note": "tourism",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/plaine-des-sports-et-loisirs-de-la-busserine-marseille-14eme-fr-5226422/",
+  "hours": "always"
+ },
+ {
+  "id": "sport-boulodrome-andre-benoit-espace-mistral",
+  "name": "Boulodrome André Benoit, Espace Mistral",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.361,
+  "lon": 5.31212,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/122113352"
+ },
+ {
+  "id": "sport-parc-adrienne-delavigne",
+  "name": "Parc Adrienne Delavigne",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.22916,
+  "lon": 5.35448,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/158900668"
+ },
+ {
+  "id": "sport-place-de-la-major",
+  "name": "Place de la Major",
+  "kind": "sport",
+  "arr": 2,
+  "lat": 43.29911,
+  "lon": 5.36523,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-borely",
+  "name": "Parc Borély",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.26187,
+  "lon": 5.38104,
+  "sports": [
+   "fitness"
+  ],
+  "hours": "late",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-jardin-beausoleil",
+  "name": "Jardin Beausoleil",
+  "kind": "sport",
+  "arr": 4,
+  "lat": 43.30653,
+  "lon": 5.41083,
+  "sports": [
+   "basket"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/217686583"
+ },
+ {
+  "id": "sport-jardin-de-la-maternite",
+  "name": "Jardin de la Maternité",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31352,
+  "lon": 5.39133,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/245092105"
+ },
+ {
+  "id": "sport-parc-francois-billoux",
+  "name": "Parc François Billoux",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.33262,
+  "lon": 5.36474,
+  "sports": [
+   "fitness",
+   "petanque"
+  ],
+  "hours": "seasonal",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-de-font-obscure",
+  "name": "Parc de Font Obscure",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.32699,
+  "lon": 5.40023,
+  "sports": [
+   "fitness",
+   "pingpong"
+  ],
+  "hours": "seasonal",
+  "note": "cityPart",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-de-la-ravelle",
+  "name": "Parc de la Ravelle",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.3334,
+  "lon": 5.44382,
+  "sports": [
+   "pingpong",
+   "multi"
+  ],
+  "hours": "seasonal",
+  "note": "cityPart",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-jardin-emmanuel-vitria",
+  "name": "Jardin Emmanuel Vitria",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.35546,
+  "lon": 5.34489,
+  "sports": [
+   "basket"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/312722473"
+ },
+ {
+  "id": "sport-jardin-guy-azais",
+  "name": "Jardin Guy Azaïs",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.28022,
+  "lon": 5.41146,
+  "sports": [
+   "basket"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/319986978"
+ },
+ {
+  "id": "sport-parc-de-l-oasis-2",
+  "name": "Parc de l'Oasis",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.353,
+  "lon": 5.37036,
+  "sports": [
+   "petanque"
+  ],
+  "hours": "always",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-longchamp",
+  "name": "Parc Longchamp",
+  "kind": "sport",
+  "arr": 4,
+  "lat": 43.30686,
+  "lon": 5.39719,
+  "sports": [
+   "basket"
+  ],
+  "hours": "seasonal",
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/441709258"
+ },
+ {
+  "id": "sport-square-de-la-grotte-rolland",
+  "name": "Square de la Grotte Rolland",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.22941,
+  "lon": 5.3664,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/459848401"
+ },
+ {
+  "id": "sport-square-jean-baptiste-auffan",
+  "name": "Square Jean-Baptiste Auffan",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.30154,
+  "lon": 5.52074,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-bonniot",
+  "name": "Parc Bonniot",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31597,
+  "lon": 5.45075,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/704627369"
+ },
+ {
+  "id": "sport-jardin-saint-gabriel",
+  "name": "Jardin Saint-Gabriel",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.3191,
+  "lon": 5.38419,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/736791732"
+ },
+ {
+  "id": "sport-square-dominique-tramoni",
+  "name": "Square Dominique Tramoni",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31514,
+  "lon": 5.38869,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/738223393"
+ },
+ {
+  "id": "sport-parc-de-la-mathilde",
+  "name": "Parc de la Mathilde",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.25802,
+  "lon": 5.4138,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/749194622"
+ },
+ {
+  "id": "sport-place-leon-foenquinos",
+  "name": "Place Léon Foenquinos",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32446,
+  "lon": 5.45629,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/783563349"
+ },
+ {
+  "id": "sport-parc-champetre",
+  "name": "Parc Champêtre",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.3444,
+  "lon": 5.43327,
+  "sports": [
+   "fitness",
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/817920274"
+ },
+ {
+  "id": "sport-parc-val-plan",
+  "name": "Parc Val Plan",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33442,
+  "lon": 5.43647,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/817920277"
+ },
+ {
+  "id": "sport-jardin-clos-fleuri",
+  "name": "Jardin Clos Fleuri",
+  "kind": "sport",
+  "arr": 5,
+  "lat": 43.28953,
+  "lon": 5.39616,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/824548227"
+ },
+ {
+  "id": "sport-jardin-du-bois-sacre",
+  "name": "Jardin du Bois Sacré",
+  "kind": "sport",
+  "arr": 6,
+  "lat": 43.28235,
+  "lon": 5.37235,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/843832443"
+ },
+ {
+  "id": "sport-square-saint-pierre",
+  "name": "Square Saint-Pierre",
+  "kind": "sport",
+  "arr": 5,
+  "lat": 43.292,
+  "lon": 5.40014,
+  "sports": [
+   "fitness"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/866701841"
+ },
+ {
+  "id": "sport-jardin-vallon-de-toulouse",
+  "name": "Jardin Vallon de Toulouse",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.26333,
+  "lon": 5.42222,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/872303532"
+ },
+ {
+  "id": "sport-parc-pastre",
+  "name": "Parc Pastré",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.2377,
+  "lon": 5.3667,
+  "sports": [
+   "petanque"
+  ],
+  "hours": "seasonal",
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/937061348"
+ },
+ {
+  "id": "sport-jardin-baya",
+  "name": "Jardin Baya",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31074,
+  "lon": 5.37807,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/940706908"
+ },
+ {
+  "id": "sport-jardin-sevigne",
+  "name": "Jardin Sévigné",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.26081,
+  "lon": 5.4004,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-jardin-de-la-colline-puget",
+  "name": "Jardin de la Colline Puget",
+  "kind": "sport",
+  "arr": 7,
+  "lat": 43.28953,
+  "lon": 5.37013,
+  "sports": [
+   "fitness"
+  ],
+  "hours": "seasonal",
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1017807117"
+ },
+ {
+  "id": "sport-parc-de-la-pelouque",
+  "name": "Parc de la Pelouque",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.36428,
+  "lon": 5.33525,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1044562530"
+ },
+ {
+  "id": "sport-rue-henriette-hoffer",
+  "name": "Rue Henriette Hoffer",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32935,
+  "lon": 5.41197,
+  "sports": [
+   "skate"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1051069420"
+ },
+ {
+  "id": "sport-parc-de-la-jarre",
+  "name": "Parc de la Jarre",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.23774,
+  "lon": 5.40333,
+  "sports": [
+   "fitness"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1078793580"
+ },
+ {
+  "id": "sport-jardin-de-la-falaise",
+  "name": "Jardin de la Falaise",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.36275,
+  "lon": 5.30813,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1099616402"
+ },
+ {
+  "id": "sport-parc-de-la-denise",
+  "name": "Parc de la Denise",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.29816,
+  "lon": 5.49062,
+  "sports": [
+   "fitness",
+   "petanque",
+   "pingpong"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1105734919"
+ },
+ {
+  "id": "sport-parc-central-de-bonneveine",
+  "name": "Parc Central de Bonneveine",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.24972,
+  "lon": 5.39017,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1164480660"
+ },
+ {
+  "id": "sport-parc-de-la-moline-2",
+  "name": "Parc de la Moline",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31773,
+  "lon": 5.42244,
+  "sports": [
+   "petanque"
+  ],
+  "hours": "seasonal",
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1169000089"
+ },
+ {
+  "id": "sport-parc-pastre-2",
+  "name": "Parc Pastré",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.2345,
+  "lon": 5.37171,
+  "sports": [
+   "petanque"
+  ],
+  "hours": "seasonal",
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1227402300"
+ },
+ {
+  "id": "sport-jardin-du-vallon-des-tuves",
+  "name": "Jardin du Vallon des Tuves",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.36912,
+  "lon": 5.36328,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1238381476"
+ },
+ {
+  "id": "sport-parc-bougainville",
+  "name": "Parc Bougainville",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31902,
+  "lon": 5.37201,
+  "sports": [
+   "fitness",
+   "pingpong",
+   "basket",
+   "skate"
+  ],
+  "hours": "late",
+  "note": "tourism",
+  "source": "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/parc-bougainville-marseille-3eme-fr-4707024/"
+ },
+ {
+  "id": "sport-jardin-joseph-chabaud",
+  "name": "Jardin Joseph Chabaud",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.24822,
+  "lon": 5.38811,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1341850555"
+ },
+ {
+  "id": "sport-plaine-des-sports-de-la-busserine-2",
+  "name": "Plaine des sports de la Busserine",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.33016,
+  "lon": 5.39349,
+  "sports": [
+   "basket",
+   "multi",
+   "skate"
+  ],
+  "note": "tourism",
+  "source": "https://www.marseille-tourisme.com/decouvrez-marseille/culture-et-patrimoine/plaine-des-sports-et-loisirs-de-la-busserine-marseille-14eme-fr-5226422/",
+  "hours": "always"
+ },
+ {
+  "id": "sport-parc-des-bruyeres",
+  "name": "Parc des Bruyères",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.27475,
+  "lon": 5.44159,
+  "sports": [
+   "petanque"
+  ],
+  "note": "sportOsm",
+  "source": "https://www.openstreetmap.org/way/1446679889"
+ },
+ {
+  "id": "sport-colline-saint-joseph",
+  "name": "Colline Saint-Joseph",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.25057,
+  "lon": 5.41992,
+  "sports": [
+   "fitness"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-parc-de-l-esperance",
+  "name": "Parc de l'Espérance",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.32755,
+  "lon": 5.37911,
+  "sports": [
+   "fitness"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-cathedrale-quai-de-la-tourette",
+  "name": "Pétanque Cathédrale (quai de la Tourette)",
+  "kind": "sport",
+  "arr": 2,
+  "lat": 43.29765,
+  "lon": 5.36466,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-ferdinand-de-lesseps",
+  "name": "Pétanque Ferdinand de Lesseps",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31964,
+  "lon": 5.37054,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-hoche",
+  "name": "Pétanque Hoche",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31002,
+  "lon": 5.37566,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-caujolle",
+  "name": "Pétanque Caujolle",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.2662,
+  "lon": 5.39343,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-jardin-des-aloades",
+  "name": "Pétanque Jardin des Aloades",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.23874,
+  "lon": 5.37312,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-jardin-gabes",
+  "name": "Pétanque Jardin Gabès",
+  "kind": "sport",
+  "arr": 8,
+  "lat": 43.26445,
+  "lon": 5.38454,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-village-des-trois-ponts",
+  "name": "Pétanque Village des Trois Ponts",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.273,
+  "lon": 5.4381,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-petit-seminaire",
+  "name": "Pétanque Petit Séminaire",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.32025,
+  "lon": 5.44137,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-place-des-trois-lucs",
+  "name": "Pétanque Place des Trois-Lucs",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31281,
+  "lon": 5.46452,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-balustres",
+  "name": "Pétanque Balustres",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33932,
+  "lon": 5.42232,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-charles-rougny",
+  "name": "Pétanque Charles Rougny",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32905,
+  "lon": 5.40575,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-les-floralies",
+  "name": "Pétanque Les Floralies",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.31681,
+  "lon": 5.40658,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-les-olives",
+  "name": "Pétanque Les Olives",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32457,
+  "lon": 5.45412,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-font-vert",
+  "name": "Pétanque Font Vert",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32585,
+  "lon": 5.39247,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-jardin-du-centre-urbain",
+  "name": "Pétanque Jardin du Centre Urbain",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33191,
+  "lon": 5.39925,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-abattoirs",
+  "name": "Pétanque Abattoirs",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.33929,
+  "lon": 5.35748,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-la-calade",
+  "name": "Pétanque La Calade",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.34252,
+  "lon": 5.35889,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-les-aygalades",
+  "name": "Pétanque Les Aygalades",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.35436,
+  "lon": 5.36613,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-jardin-ile-de-france",
+  "name": "Pétanque Jardin Île-de-France",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.38119,
+  "lon": 5.36346,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-parc-bregante",
+  "name": "Pétanque Parc Brégante",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.35497,
+  "lon": 5.35584,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-place-bernabo",
+  "name": "Pétanque Place Bernabo",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.33711,
+  "lon": 5.35737,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-petanque-jardin-mallot",
+  "name": "Pétanque Jardin Mallot",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.36222,
+  "lon": 5.31332,
+  "sports": [
+   "petanque"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-ruffi",
+  "name": "Plateau Ruffi",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31123,
+  "lon": 5.37085,
+  "sports": [
+   "multi"
+  ],
+  "hours": "{1}–{5} 12:00–14:00, 17:30–21:00 · {6} {7} 10:00–21:00",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-strasbourg",
+  "name": "Plateau Strasbourg",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.30692,
+  "lon": 5.3775,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-bellevue",
+  "name": "Plateau Bellevue",
+  "kind": "sport",
+  "arr": 3,
+  "lat": 43.31701,
+  "lon": 5.37336,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-du-bois-sacre",
+  "name": "Plateau du Bois Sacré",
+  "kind": "sport",
+  "arr": 6,
+  "lat": 43.28283,
+  "lon": 5.37232,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-desautel",
+  "name": "Plateau Desautel",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.25553,
+  "lon": 5.40546,
+  "sports": [
+   "multi"
+  ],
+  "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-la-pauline",
+  "name": "Plateau La Pauline",
+  "kind": "sport",
+  "arr": 9,
+  "lat": 43.27517,
+  "lon": 5.40966,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-rabatau",
+  "name": "Plateau Rabatau",
+  "kind": "sport",
+  "arr": 10,
+  "lat": 43.28274,
+  "lon": 5.39919,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-de-la-buzine",
+  "name": "Plateau de la Buzine",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.29414,
+  "lon": 5.504,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-bonniot",
+  "name": "Plateau Bonniot",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31521,
+  "lon": 5.44963,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-bois-luzy",
+  "name": "Plateau Bois Luzy",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.31272,
+  "lon": 5.42539,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-malpasse",
+  "name": "Plateau Malpassé",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.32828,
+  "lon": 5.41271,
+  "sports": [
+   "multi"
+  ],
+  "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-du-merlan",
+  "name": "Plateau du Merlan",
+  "kind": "sport",
+  "arr": 13,
+  "lat": 43.33449,
+  "lon": 5.40945,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-burel",
+  "name": "Plateau Burel",
+  "kind": "sport",
+  "arr": 14,
+  "lat": 43.31567,
+  "lon": 5.38804,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-de-l-hermitage",
+  "name": "Plateau de l'Hermitage",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.3649,
+  "lon": 5.35934,
+  "sports": [
+   "multi"
+  ],
+  "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-plateau-vernazza",
+  "name": "Plateau Vernazza",
+  "kind": "sport",
+  "arr": 16,
+  "lat": 43.36106,
+  "lon": 5.32517,
+  "sports": [
+   "multi"
+  ],
+  "hours": "{1}–{5} 12:00–14:00 · {6} {7} 10:00–21:00",
+  "note": "cityapprox",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-mini-foot-de-la-rouguiere",
+  "name": "Mini-foot de la Rouguière",
+  "kind": "sport",
+  "arr": 11,
+  "lat": 43.2952,
+  "lon": 5.45848,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-mini-foot-des-caillols",
+  "name": "Mini-foot des Caillols",
+  "kind": "sport",
+  "arr": 12,
+  "lat": 43.30252,
+  "lon": 5.44918,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
+ },
+ {
+  "id": "sport-mini-foot-de-la-jougarelle",
+  "name": "Mini-foot de la Jougarelle",
+  "kind": "sport",
+  "arr": 15,
+  "lat": 43.36871,
+  "lon": 5.34258,
+  "sports": [
+   "multi"
+  ],
+  "note": "cityfree",
+  "source": "https://www.marseille.fr/sports-loisirs/equipements-sportifs/equipements-sportifs-en-libre-acces"
  }
 ]
