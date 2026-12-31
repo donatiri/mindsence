@@ -1,0 +1,2054 @@
+[
+ {
+  "id": "parque-da-pedra",
+  "name": "Parque da Pedra",
+  "kind": "green",
+  "commune": "Ajuda",
+  "lat": 38.72263,
+  "lon": -9.19744,
+  "hours": "always",
+  "has": [
+   "picnic",
+   "water"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-da-pedra"
+ },
+ {
+  "id": "jardim-dos-montes-claros",
+  "name": "Jardim dos Montes Claros",
+  "kind": "green",
+  "commune": "Ajuda",
+  "lat": 38.71788,
+  "lon": -9.20111,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-avelar-brotero",
+  "name": "Jardim Avelar Brotero",
+  "kind": "green",
+  "commune": "Alcântara",
+  "lat": 38.70422,
+  "lon": -9.18456,
+  "hours": "always",
+  "has": [
+   "wc"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-recreativo-do-alvito",
+  "name": "Parque Recreativo do Alvito",
+  "kind": "green",
+  "commune": "Alcântara",
+  "lat": 38.71935,
+  "lon": -9.1864,
+  "hours": "{m10}–{m3} 9:00–18:00 · {m4}–{m9} 9:00–20:00",
+  "has": [
+   "play",
+   "wc"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-recreativo-do-alvito"
+ },
+ {
+  "id": "alameda-keil-do-amaral",
+  "name": "Alameda Keil do Amaral",
+  "kind": "green",
+  "commune": "Alcântara",
+  "lat": 38.72107,
+  "lon": -9.19268,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-cidade-universitaria",
+  "name": "Jardim da Cidade Universitária",
+  "kind": "green",
+  "commune": "Alvalade",
+  "lat": 38.7535,
+  "lon": -9.15583,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-mario-soares",
+  "name": "Jardim Mário Soares",
+  "kind": "green",
+  "commune": "Alvalade",
+  "lat": 38.75381,
+  "lon": -9.15157,
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-jose-gomes-ferreira",
+  "name": "Parque José Gomes Ferreira",
+  "kind": "green",
+  "commune": "Alvalade",
+  "lat": 38.75848,
+  "lon": -9.13208,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "alameda-dom-afonso-henriques",
+  "name": "Alameda Dom Afonso Henriques",
+  "kind": "green",
+  "commune": "Areeiro",
+  "lat": 38.73715,
+  "lon": -9.13273,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-irma-lucia",
+  "name": "Jardim Irmã Lúcia",
+  "kind": "green",
+  "commune": "Areeiro",
+  "lat": 38.74122,
+  "lon": -9.13832,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-fernando-pessa",
+  "name": "Jardim Fernando Pessa",
+  "kind": "green",
+  "commune": "Areeiro",
+  "lat": 38.74324,
+  "lon": -9.13767,
+  "hours": "always",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-campo-santana",
+  "name": "Jardim do Campo Santana",
+  "kind": "green",
+  "commune": "Arroios",
+  "lat": 38.72194,
+  "lon": -9.13996,
+  "hours": "always",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/jardim-do-campo-santana-jardim-braamcamp-freire"
+ },
+ {
+  "id": "jardim-antonio-feijo",
+  "name": "Jardim António Feijó",
+  "kind": "green",
+  "commune": "Arroios",
+  "lat": 38.72466,
+  "lon": -9.13453,
+  "hours": "always",
+  "has": [
+   "wc"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "miradouro-do-monte-agudo",
+  "name": "Miradouro do Monte Agudo",
+  "kind": "green",
+  "commune": "Arroios",
+  "lat": 38.72572,
+  "lon": -9.13117,
+  "hours": "{m4}–{m9} 7:30–23:00 · {m10}–{m3} 7:30–22:00",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-henrique-lopes-de-mendonca",
+  "name": "Jardim Henrique Lopes de Mendonça",
+  "kind": "green",
+  "commune": "Arroios",
+  "lat": 38.73016,
+  "lon": -9.14406,
+  "hours": "always",
+  "has": [
+   "water"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-constantino",
+  "name": "Jardim Constantino",
+  "kind": "green",
+  "commune": "Arroios",
+  "lat": 38.73101,
+  "lon": -9.13729,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-eduardo-vii",
+  "name": "Parque Eduardo VII",
+  "kind": "green",
+  "commune": "Avenidas Novas",
+  "lat": 38.7283,
+  "lon": -9.15302,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-amalia-rodrigues",
+  "name": "Jardim Amália Rodrigues",
+  "kind": "green",
+  "commune": "Avenidas Novas",
+  "lat": 38.73122,
+  "lon": -9.15535,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-arco-do-cego",
+  "name": "Jardim do Arco do Cego",
+  "kind": "green",
+  "commune": "Avenidas Novas",
+  "lat": 38.73591,
+  "lon": -9.14228,
+  "hours": "always",
+  "has": [
+   "dogs"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-gulbenkian",
+  "name": "Jardim Gulbenkian",
+  "kind": "green",
+  "commune": "Avenidas Novas",
+  "lat": 38.73698,
+  "lon": -9.15394,
+  "hours": "8:00–20:00",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-campo-pequeno",
+  "name": "Jardim do Campo Pequeno",
+  "kind": "green",
+  "commune": "Avenidas Novas",
+  "lat": 38.74301,
+  "lon": -9.14615,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "mata-da-madre-de-deus",
+  "name": "Mata da Madre de Deus",
+  "kind": "green",
+  "commune": "Beato",
+  "lat": 38.7327,
+  "lon": -9.11587,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "wc"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-praca-do-imperio",
+  "name": "Jardim da Praça do Império",
+  "kind": "green",
+  "commune": "Belém",
+  "lat": 38.69607,
+  "lon": -9.20602,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-vasco-da-gama",
+  "name": "Jardim Vasco da Gama",
+  "kind": "green",
+  "commune": "Belém",
+  "lat": 38.69628,
+  "lon": -9.20322,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-japao",
+  "name": "Jardim do Japão",
+  "kind": "green",
+  "commune": "Belém",
+  "lat": 38.69364,
+  "lon": -9.2093,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-afonso-de-albuquerque",
+  "name": "Jardim Afonso de Albuquerque",
+  "kind": "green",
+  "commune": "Belém",
+  "lat": 38.69661,
+  "lon": -9.2003,
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-ducla-soares",
+  "name": "Jardim Ducla Soares",
+  "kind": "green",
+  "commune": "Belém",
+  "lat": 38.701,
+  "lon": -9.21363,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-dos-moinhos-de-santana",
+  "name": "Parque dos Moinhos de Santana",
+  "kind": "green",
+  "commune": "Belém",
+  "lat": 38.70919,
+  "lon": -9.20595,
+  "hours": "{m10}–{m3} 9:00–18:00 · {m4}–{m9} 9:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "wc"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-recreativo-dos-moinhos-de-santana"
+ },
+ {
+  "id": "parque-do-alto-da-serafina",
+  "name": "Parque do Alto da Serafina",
+  "kind": "green",
+  "commune": "Benfica",
+  "lat": 38.73363,
+  "lon": -9.1773,
+  "hours": "{m10}–{m3} 9:00–18:00 · {m4}–{m9} 9:00–20:00",
+  "has": [
+   "play",
+   "wc"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-recreativo-do-alto-da-serafina"
+ },
+ {
+  "id": "mata-de-sao-domingos-de-benfica",
+  "name": "Mata de São Domingos de Benfica",
+  "kind": "green",
+  "commune": "Benfica",
+  "lat": 38.74251,
+  "lon": -9.18972,
+  "hours": "always",
+  "has": [
+   "play",
+   "wc"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-silva-porto",
+  "name": "Parque Silva Porto",
+  "kind": "green",
+  "commune": "Benfica",
+  "lat": 38.74833,
+  "lon": -9.20464,
+  "hours": "{m4}–{m9} 7:00–19:00 · {m10}–{m3} 8:00–18:00",
+  "has": [
+   "play",
+   "picnic",
+   "wc"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-silva-porto-mata-de-benfica"
+ },
+ {
+  "id": "parque-urbano-da-quinta-da-granja",
+  "name": "Parque Urbano da Quinta da Granja",
+  "kind": "green",
+  "commune": "Benfica",
+  "lat": 38.75202,
+  "lon": -9.19087,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "eucaliptal-de-benfica",
+  "name": "Eucaliptal de Benfica",
+  "kind": "green",
+  "commune": "Benfica",
+  "lat": 38.75509,
+  "lon": -9.19967,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-parada",
+  "name": "Jardim da Parada",
+  "kind": "green",
+  "commune": "Campo de Ourique",
+  "lat": 38.71793,
+  "lon": -9.1652,
+  "hours": "always",
+  "has": [
+   "play",
+   "wc"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardins-de-campolide",
+  "name": "Jardins de Campolide",
+  "kind": "green",
+  "commune": "Campolide",
+  "lat": 38.73656,
+  "lon": -9.16479,
+  "hours": "always",
+  "has": [
+   "play",
+   "garden"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-urbano-quinta-do-ze-pinto",
+  "name": "Parque Urbano Quinta do Zé Pinto",
+  "kind": "green",
+  "commune": "Campolide",
+  "lat": 38.73664,
+  "lon": -9.1677,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-largo-da-luz",
+  "name": "Jardim do Largo da Luz",
+  "kind": "green",
+  "commune": "Carnide",
+  "lat": 38.76107,
+  "lon": -9.18369,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-alameda-roentgen",
+  "name": "Jardim da Alameda Roentgen",
+  "kind": "green",
+  "commune": "Carnide",
+  "lat": 38.76216,
+  "lon": -9.17864,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-estrela",
+  "name": "Jardim da Estrela",
+  "kind": "green",
+  "commune": "Estrela",
+  "lat": 38.71462,
+  "lon": -9.15906,
+  "hours": "7:00–24:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-de-santos",
+  "name": "Jardim de Santos",
+  "kind": "green",
+  "commune": "Estrela",
+  "lat": 38.70705,
+  "lon": -9.15447,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-das-francesinhas",
+  "name": "Jardim das Francesinhas",
+  "kind": "green",
+  "commune": "Estrela",
+  "lat": 38.71149,
+  "lon": -9.15465,
+  "hours": "always",
+  "has": [
+   "dogs"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "quinta-das-conchas",
+  "name": "Quinta das Conchas",
+  "kind": "green",
+  "commune": "Lumiar",
+  "lat": 38.77027,
+  "lon": -9.15555,
+  "has": [
+   "play",
+   "picnic",
+   "wc"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-mahatma-gandhi",
+  "name": "Jardim Mahatma Gandhi",
+  "kind": "green",
+  "commune": "Lumiar",
+  "lat": 38.76926,
+  "lon": -9.1747,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-professor-francisco-caldeira-cabral",
+  "name": "Jardim Professor Francisco Caldeira Cabral",
+  "kind": "green",
+  "commune": "Lumiar",
+  "lat": 38.76013,
+  "lon": -9.16601,
+  "hours": "always",
+  "has": [
+   "garden"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-da-bela-vista",
+  "name": "Parque da Bela Vista",
+  "kind": "green",
+  "commune": "Marvila",
+  "lat": 38.75594,
+  "lon": -9.12832,
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-do-vale-fundao",
+  "name": "Parque do Vale Fundão",
+  "kind": "green",
+  "commune": "Marvila",
+  "lat": 38.75095,
+  "lon": -9.10783,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-urbano-do-vale-de-chelas",
+  "name": "Parque Urbano do Vale de Chelas",
+  "kind": "green",
+  "commune": "Marvila",
+  "lat": 38.75454,
+  "lon": -9.12157,
+  "hours": "always",
+  "has": [
+   "play",
+   "wc",
+   "garden"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "miradouro-de-santa-catarina",
+  "name": "Miradouro de Santa Catarina",
+  "kind": "green",
+  "commune": "Misericórdia",
+  "lat": 38.70953,
+  "lon": -9.14763,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "miradouro-de-sao-pedro-de-alcantara",
+  "name": "Miradouro de São Pedro de Alcântara",
+  "kind": "green",
+  "commune": "Misericórdia",
+  "lat": 38.71516,
+  "lon": -9.14424,
+  "hours": "always",
+  "has": [
+   "wc"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/jardim-antonio-nobre"
+ },
+ {
+  "id": "jardim-do-principe-real",
+  "name": "Jardim do Príncipe Real",
+  "kind": "green",
+  "commune": "Misericórdia",
+  "lat": 38.71629,
+  "lon": -9.14866,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "praca-das-flores",
+  "name": "Praça das Flores",
+  "kind": "green",
+  "commune": "Misericórdia",
+  "lat": 38.71506,
+  "lon": -9.15164,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "quinta-pedagogica-dos-olivais",
+  "name": "Quinta Pedagógica dos Olivais",
+  "kind": "green",
+  "commune": "Olivais",
+  "lat": 38.76317,
+  "lon": -9.11174,
+  "note": "lxFarm",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-contador-mor",
+  "name": "Jardim do Contador-Mor",
+  "kind": "green",
+  "commune": "Olivais",
+  "lat": 38.7635,
+  "lon": -9.11311,
+  "hours": "10:00–17:00",
+  "has": [
+   "wc"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/jardim-do-palacio-do-contador-mor"
+ },
+ {
+  "id": "parque-do-vale-do-silencio",
+  "name": "Parque do Vale do Silêncio",
+  "kind": "green",
+  "commune": "Olivais",
+  "lat": 38.76656,
+  "lon": -9.11876,
+  "hours": "always",
+  "has": [
+   "play",
+   "picnic",
+   "wc",
+   "dogs"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-do-vale-do-silencio"
+ },
+ {
+  "id": "jardim-do-cabeco-das-rolas",
+  "name": "Jardim do Cabeço das Rolas",
+  "kind": "green",
+  "commune": "Parque das Nações",
+  "lat": 38.76027,
+  "lon": -9.09801,
+  "hours": "always",
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/jardim-do-cabeco-das-rolas-parque-das-nacoes"
+ },
+ {
+  "id": "jardim-garcia-de-orta",
+  "name": "Jardim Garcia de Orta",
+  "kind": "green",
+  "commune": "Parque das Nações",
+  "lat": 38.77196,
+  "lon": -9.09196,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-tejo",
+  "name": "Parque Tejo",
+  "kind": "green",
+  "commune": "Parque das Nações",
+  "lat": 38.78444,
+  "lon": -9.09291,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-oeste",
+  "name": "Parque Oeste",
+  "kind": "green",
+  "commune": "Santa Clara",
+  "lat": 38.7784,
+  "lon": -9.15083,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "quinta-de-santa-clara",
+  "name": "Quinta de Santa Clara",
+  "kind": "green",
+  "commune": "Santa Clara",
+  "lat": 38.78018,
+  "lon": -9.16159,
+  "hours": "{m4}–{m9} 6:00–1:00 · {m10}–{m3} 6:00–23:00",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-quinta-alegre",
+  "name": "Jardim da Quinta Alegre",
+  "kind": "green",
+  "commune": "Santa Clara",
+  "lat": 38.78658,
+  "lon": -9.1433,
+  "hours": "always",
+  "has": [
+   "play",
+   "wc"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-torel",
+  "name": "Jardim do Torel",
+  "kind": "green",
+  "commune": "Santo António",
+  "lat": 38.71942,
+  "lon": -9.14206,
+  "hours": "8:00–20:00",
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/jardim-do-torel"
+ },
+ {
+  "id": "jardim-das-amoreiras",
+  "name": "Jardim das Amoreiras",
+  "kind": "green",
+  "commune": "Santo António",
+  "lat": 38.72208,
+  "lon": -9.15626,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-praca-da-alegria",
+  "name": "Jardim da Praça da Alegria",
+  "kind": "green",
+  "commune": "Santo António",
+  "lat": 38.71787,
+  "lon": -9.14527,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "parque-do-calhau",
+  "name": "Parque do Calhau",
+  "kind": "green",
+  "commune": "São Domingos de Benfica",
+  "lat": 38.73757,
+  "lon": -9.17701,
+  "hours": "always",
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-do-beau-sejour",
+  "name": "Jardim do Beau-Séjour",
+  "kind": "green",
+  "commune": "São Domingos de Benfica",
+  "lat": 38.74652,
+  "lon": -9.18294,
+  "hours": "{1}–{5} 8:30–20:00 · {6} {7} 9:00–18:00",
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/jardim-do-beau-sejour"
+ },
+ {
+  "id": "parque-bensaude",
+  "name": "Parque Bensaúde",
+  "kind": "green",
+  "commune": "São Domingos de Benfica",
+  "lat": 38.75333,
+  "lon": -9.17654,
+  "hours": "7:00–20:00",
+  "has": [
+   "play",
+   "picnic",
+   "wc",
+   "dogs",
+   "garden"
+  ],
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-bensaude"
+ },
+ {
+  "id": "jardim-botto-machado",
+  "name": "Jardim Botto Machado",
+  "kind": "green",
+  "commune": "São Vicente",
+  "lat": 38.71594,
+  "lon": -9.12419,
+  "hours": "always",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "jardim-da-cerca-da-graca",
+  "name": "Jardim da Cerca da Graça",
+  "kind": "green",
+  "commune": "São Vicente",
+  "lat": 38.7173,
+  "lon": -9.13205,
+  "hours": "{m4}–{m9} 7:00–23:00",
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "note": "lxWinter",
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/jardim-da-cerca-da-graca"
+ },
+ {
+  "id": "praca-do-comercio",
+  "name": "Praça do Comércio",
+  "kind": "square",
+  "commune": "Santa Maria Maior",
+  "lat": 38.70761,
+  "lon": -9.13655,
+  "source": "https://www.visitlisboa.com/pt-pt/locais/praca-do-comercio-terreiro-do-paco"
+ },
+ {
+  "id": "rossio",
+  "name": "Rossio",
+  "kind": "square",
+  "commune": "Santa Maria Maior",
+  "lat": 38.71377,
+  "lon": -9.13934,
+  "source": "https://www.visitlisboa.com/pt-pt/locais/rossio"
+ },
+ {
+  "id": "largo-do-carmo",
+  "name": "Largo do Carmo",
+  "kind": "square",
+  "commune": "Santa Maria Maior",
+  "lat": 38.71193,
+  "lon": -9.14085,
+  "source": "https://dados.gov.pt/datasets/feiras"
+ },
+ {
+  "id": "miradouro-de-santa-luzia",
+  "name": "Miradouro de Santa Luzia",
+  "kind": "square",
+  "commune": "Santa Maria Maior",
+  "lat": 38.71165,
+  "lon": -9.13036,
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/miradouro-de-santa-luzia"
+ },
+ {
+  "id": "miradouro-das-portas-do-sol",
+  "name": "Miradouro das Portas do Sol",
+  "kind": "square",
+  "commune": "Santa Maria Maior",
+  "lat": 38.71235,
+  "lon": -9.13037,
+  "source": "https://dados.gov.pt/datasets/miradouros"
+ },
+ {
+  "id": "miradouro-de-santo-estevao",
+  "name": "Miradouro de Santo Estêvão",
+  "kind": "square",
+  "commune": "Santa Maria Maior",
+  "lat": 38.71207,
+  "lon": -9.12773,
+  "source": "https://dados.gov.pt/datasets/miradouros"
+ },
+ {
+  "id": "miradouro-da-graca",
+  "name": "Miradouro da Graça",
+  "kind": "square",
+  "commune": "São Vicente",
+  "lat": 38.71643,
+  "lon": -9.13158,
+  "source": "https://www.visitlisboa.com/pt-pt/locais/miradouro-da-graca"
+ },
+ {
+  "id": "miradouro-da-senhora-do-monte",
+  "name": "Miradouro da Senhora do Monte",
+  "kind": "square",
+  "commune": "São Vicente",
+  "lat": 38.71898,
+  "lon": -9.13299,
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/miradouro-da-senhora-do-monte"
+ },
+ {
+  "id": "miradouro-da-penha-de-franca",
+  "name": "Miradouro da Penha de França",
+  "kind": "square",
+  "commune": "Penha de França",
+  "lat": 38.73063,
+  "lon": -9.13155,
+  "source": "https://dados.gov.pt/datasets/miradouros"
+ },
+ {
+  "id": "miradouro-de-santo-amaro",
+  "name": "Miradouro de Santo Amaro",
+  "kind": "square",
+  "commune": "Alcântara",
+  "lat": 38.70146,
+  "lon": -9.18237,
+  "source": "https://dados.gov.pt/datasets/miradouros"
+ },
+ {
+  "id": "campo-de-santa-clara",
+  "name": "Campo de Santa Clara",
+  "kind": "square",
+  "commune": "São Vicente",
+  "lat": 38.71532,
+  "lon": -9.12616,
+  "market": [
+   2,
+   6
+  ],
+  "source": "https://www.visitlisboa.com/pt-pt/locais/feira-da-ladra"
+ },
+ {
+  "id": "praca-paiva-couceiro",
+  "name": "Praça Paiva Couceiro",
+  "kind": "square",
+  "commune": "Penha de França",
+  "lat": 38.7311,
+  "lon": -9.12741,
+  "source": "https://dados.gov.pt/datasets/feiras"
+ },
+ {
+  "id": "largo-do-santo-condestavel",
+  "name": "Largo do Santo Condestável",
+  "kind": "square",
+  "commune": "Campo de Ourique",
+  "lat": 38.71532,
+  "lon": -9.16653,
+  "has": [
+   "picnic"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "praca-rainha-santa",
+  "name": "Praça Rainha Santa",
+  "kind": "square",
+  "commune": "Lumiar",
+  "lat": 38.7673,
+  "lon": -9.16185,
+  "has": [
+   "play",
+   "picnic"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "praca-de-santo-eugenio",
+  "name": "Praça de Santo Eugénio",
+  "kind": "square",
+  "commune": "Olivais",
+  "lat": 38.77345,
+  "lon": -9.11823,
+  "has": [
+   "picnic"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "praca-de-sao-bento",
+  "name": "Praça de São Bento",
+  "kind": "square",
+  "commune": "Estrela",
+  "lat": 38.71371,
+  "lon": -9.15364,
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+ },
+ {
+  "id": "sport-circuito-do-penedo",
+  "name": "Circuito do Penedo",
+  "kind": "sport",
+  "commune": "Alcântara",
+  "lat": 38.72219,
+  "lon": -9.19296,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-jose-gomes-ferreira",
+  "name": "Parque José Gomes Ferreira",
+  "kind": "sport",
+  "commune": "Alvalade",
+  "lat": 38.76009,
+  "lon": -9.13392,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-aquilino-ribeiro-machado",
+  "name": "Jardim Aquilino Ribeiro Machado",
+  "kind": "sport",
+  "commune": "Alvalade",
+  "lat": 38.75786,
+  "lon": -9.14289,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-park-olaias",
+  "name": "Park Olaias",
+  "kind": "sport",
+  "commune": "Areeiro",
+  "lat": 38.74049,
+  "lon": -9.12717,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-fernando-pessa",
+  "name": "Jardim Fernando Pessa",
+  "kind": "sport",
+  "commune": "Areeiro",
+  "lat": 38.74296,
+  "lon": -9.13694,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-alameda-dom-afonso-henriques",
+  "name": "Alameda Dom Afonso Henriques",
+  "kind": "sport",
+  "commune": "Arroios",
+  "lat": 38.73699,
+  "lon": -9.1324,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-campo-dos-martires-da-patria",
+  "name": "Campo dos Mártires da Pátria",
+  "kind": "sport",
+  "commune": "Arroios",
+  "lat": 38.7225,
+  "lon": -9.1398,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness",
+   "pingpong",
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-jardim-amalia-rodrigues",
+  "name": "Jardim Amália Rodrigues",
+  "kind": "sport",
+  "commune": "Avenidas Novas",
+  "lat": 38.72981,
+  "lon": -9.15745,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-mata-da-madre-de-deus",
+  "name": "Mata da Madre de Deus",
+  "kind": "sport",
+  "commune": "Beato",
+  "lat": 38.73243,
+  "lon": -9.11555,
+  "note": "lxCity",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-ativo-de-belem",
+  "name": "Parque Ativo de Belém",
+  "kind": "sport",
+  "commune": "Belém",
+  "lat": 38.6968,
+  "lon": -9.18893,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-do-japao",
+  "name": "Jardim do Japão",
+  "kind": "sport",
+  "commune": "Belém",
+  "lat": 38.69312,
+  "lon": -9.20884,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-vasco-da-gama",
+  "name": "Jardim Vasco da Gama",
+  "kind": "sport",
+  "commune": "Belém",
+  "lat": 38.6966,
+  "lon": -9.20263,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-carlos-consiglieri",
+  "name": "Jardim Carlos Consiglieri",
+  "kind": "sport",
+  "commune": "Benfica",
+  "lat": 38.75194,
+  "lon": -9.20229,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-quinta-da-granja",
+  "name": "Quinta da Granja",
+  "kind": "sport",
+  "commune": "Benfica",
+  "lat": 38.75236,
+  "lon": -9.19074,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardins-de-campolide",
+  "name": "Jardins de Campolide",
+  "kind": "sport",
+  "commune": "Campolide",
+  "lat": 38.7358,
+  "lon": -9.16458,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-corredor-verde",
+  "name": "Corredor Verde",
+  "kind": "sport",
+  "commune": "Campolide",
+  "lat": 38.73354,
+  "lon": -9.15805,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-goncalo-ribeiro-telles",
+  "name": "Parque Gonçalo Ribeiro Telles",
+  "kind": "sport",
+  "commune": "Campolide",
+  "lat": 38.73774,
+  "lon": -9.16317,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-bairro-da-horta-nova",
+  "name": "Bairro da Horta Nova",
+  "kind": "sport",
+  "commune": "Carnide",
+  "lat": 38.76567,
+  "lon": -9.17999,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-adao-barata",
+  "name": "Jardim Adão Barata",
+  "kind": "sport",
+  "commune": "Carnide",
+  "lat": 38.75877,
+  "lon": -9.1955,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-da-estrela",
+  "name": "Jardim da Estrela",
+  "kind": "sport",
+  "commune": "Estrela",
+  "lat": 38.71506,
+  "lon": -9.15869,
+  "note": "lxCity",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-quinta-da-paz",
+  "name": "Quinta da Paz",
+  "kind": "sport",
+  "commune": "Lumiar",
+  "lat": 38.76952,
+  "lon": -9.17615,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-jardim-professor-francisco-caldeira-cabral",
+  "name": "Jardim Professor Francisco Caldeira Cabral",
+  "kind": "sport",
+  "commune": "Lumiar",
+  "lat": 38.76034,
+  "lon": -9.16506,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-da-bela-vista-sul",
+  "name": "Parque da Bela Vista Sul",
+  "kind": "sport",
+  "commune": "Marvila",
+  "lat": 38.74478,
+  "lon": -9.12314,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-bairro-do-condado",
+  "name": "Bairro do Condado",
+  "kind": "sport",
+  "commune": "Marvila",
+  "lat": 38.74617,
+  "lon": -9.11199,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-do-vale-fundao",
+  "name": "Parque do Vale Fundão",
+  "kind": "sport",
+  "commune": "Marvila",
+  "lat": 38.75314,
+  "lon": -9.10888,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-rua-antonio-gedeao",
+  "name": "Rua António Gedeão",
+  "kind": "sport",
+  "commune": "Marvila",
+  "lat": 38.74035,
+  "lon": -9.11003,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-alameda-da-encarnacao",
+  "name": "Alameda da Encarnação",
+  "kind": "sport",
+  "commune": "Olivais",
+  "lat": 38.77206,
+  "lon": -9.12009,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-do-vale-do-silencio",
+  "name": "Parque do Vale do Silêncio",
+  "kind": "sport",
+  "commune": "Olivais",
+  "lat": 38.76769,
+  "lon": -9.11825,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-urbano-do-reguengo",
+  "name": "Parque Urbano do Reguengo",
+  "kind": "sport",
+  "commune": "Santa Clara",
+  "lat": 38.79235,
+  "lon": -9.14667,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-oeste",
+  "name": "Parque Oeste",
+  "kind": "sport",
+  "commune": "Santa Clara",
+  "lat": 38.77728,
+  "lon": -9.14904,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-vale-da-ameixoeira-rua-do-grafanil",
+  "name": "Vale da Ameixoeira (Rua do Grafanil)",
+  "kind": "sport",
+  "commune": "Santa Clara",
+  "lat": 38.79341,
+  "lon": -9.15456,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-parque-bensaude",
+  "name": "Parque Bensaúde",
+  "kind": "sport",
+  "commune": "São Domingos de Benfica",
+  "lat": 38.75303,
+  "lon": -9.17789,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
+  "types": [
+   "fitness"
+  ]
+ },
+ {
+  "id": "sport-skatepark-de-pedroucos",
+  "name": "Skatepark de Pedrouços",
+  "kind": "sport",
+  "commune": "Belém",
+  "lat": 38.6952,
+  "lon": -9.21953,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-actividadesradicais",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-skatepark-de-sao-sebastiao",
+  "name": "Skatepark de São Sebastião",
+  "kind": "sport",
+  "commune": "Avenidas Novas",
+  "lat": 38.73407,
+  "lon": -9.15882,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-actividadesradicais",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-skatepark-do-vale-de-chelas",
+  "name": "Skatepark do Vale de Chelas",
+  "kind": "sport",
+  "commune": "Marvila",
+  "lat": 38.7532,
+  "lon": -9.11964,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-actividadesradicais",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-skatepark-de-campolide",
+  "name": "Skatepark de Campolide",
+  "kind": "sport",
+  "commune": "Campolide",
+  "lat": 38.73466,
+  "lon": -9.16939,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-skatepark-carlos-pinhao",
+  "name": "Skatepark Carlos Pinhão",
+  "kind": "sport",
+  "commune": "Alvalade",
+  "lat": 38.75302,
+  "lon": -9.13479,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-street-art-park-do-lumiar",
+  "name": "Street Art Park do Lumiar",
+  "kind": "sport",
+  "commune": "Lumiar",
+  "lat": 38.7748,
+  "lon": -9.15523,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-actividadesradicais",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-parque-tejo",
+  "name": "Parque Tejo",
+  "kind": "sport",
+  "commune": "Parque das Nações",
+  "lat": 38.78713,
+  "lon": -9.09168,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "ball",
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-bairro-do-horizonte",
+  "name": "Bairro do Horizonte",
+  "kind": "sport",
+  "commune": "Penha de França",
+  "lat": 38.73472,
+  "lon": -9.12582,
+  "note": "lxOsm",
+  "source": "https://dados.gov.pt/datasets/desporto-actividadesradicais",
+  "types": [
+   "fitness",
+   "ball",
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-parque-dos-moinhos-de-santana",
+  "name": "Parque dos Moinhos de Santana",
+  "kind": "sport",
+  "commune": "Belém",
+  "lat": 38.70821,
+  "lon": -9.20502,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-skatepark-do-vale-da-ameixoeira",
+  "name": "Skatepark do Vale da Ameixoeira",
+  "kind": "sport",
+  "commune": "Santa Clara",
+  "lat": 38.7876,
+  "lon": -9.15968,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "skate"
+  ]
+ },
+ {
+  "id": "sport-campo-de-basquetebol-do-moinho",
+  "name": "Campo de Basquetebol do Moinho",
+  "kind": "sport",
+  "commune": "Ajuda",
+  "lat": 38.72051,
+  "lon": -9.19655,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-campo-jose-calheiros-caselas",
+  "name": "Campo José Calheiros (Caselas)",
+  "kind": "sport",
+  "commune": "Belém",
+  "lat": 38.71643,
+  "lon": -9.218,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-rua-da-quinta-do-loureiro",
+  "name": "Rua da Quinta do Loureiro",
+  "kind": "sport",
+  "commune": "Campo de Ourique",
+  "lat": 38.71624,
+  "lon": -9.17444,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-quinta-da-luz",
+  "name": "Quinta da Luz",
+  "kind": "sport",
+  "commune": "Carnide",
+  "lat": 38.75881,
+  "lon": -9.18628,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-casal-dos-machados",
+  "name": "Casal dos Machados",
+  "kind": "sport",
+  "commune": "Parque das Nações",
+  "lat": 38.77251,
+  "lon": -9.10326,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "sport-largo-conde-de-ottolini",
+  "name": "Largo Conde de Ottolini",
+  "kind": "sport",
+  "commune": "São Domingos de Benfica",
+  "lat": 38.74298,
+  "lon": -9.17754,
+  "note": "lxOld",
+  "source": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Desporto_Instalacoes/FeatureServer/0",
+  "types": [
+   "ball"
+  ]
+ },
+ {
+  "id": "museu-do-dinheiro",
+  "name": "Museu do Dinheiro",
+  "kind": "culture",
+  "commune": "Santa Maria Maior",
+  "lat": 38.70862,
+  "lon": -9.13879,
+  "address": "Largo de São Julião",
+  "hours": "{3}–{7} 10:00–18:00",
+  "note": "freeEntry",
+  "source": "https://www.museudodinheiro.pt/",
+  "types": [
+   "museums"
+  ]
+ },
+ {
+  "id": "nucleo-arqueologico-da-casa-dos-bicos",
+  "name": "Núcleo Arqueológico da Casa dos Bicos",
+  "kind": "culture",
+  "commune": "Santa Maria Maior",
+  "lat": 38.70908,
+  "lon": -9.13271,
+  "address": "Rua dos Bacalhoeiros 10",
+  "hours": "{1}–{6} 10:00–18:00",
+  "note": "lxBicos",
+  "source": "https://www.timeout.pt/lisboa/pt/museus/conheca-estes-museus-gratis-em-lisboa-e-arredores",
+  "types": [
+   "museums",
+   "sites"
+  ]
+ },
+ {
+  "id": "galeria-da-boavista",
+  "name": "Galeria da Boavista",
+  "kind": "culture",
+  "commune": "Misericórdia",
+  "lat": 38.70877,
+  "lon": -9.14839,
+  "address": "Rua da Boavista 50",
+  "hours": "{2}–{7} 10:00–13:00, 14:00–18:00",
+  "note": "expo",
+  "source": "https://galeriasmunicipais.pt/galerias/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "galeria-quadrum",
+  "name": "Galeria Quadrum",
+  "kind": "culture",
+  "commune": "Alvalade",
+  "lat": 38.75131,
+  "lon": -9.14381,
+  "address": "Rua Alberto Oliveira 52",
+  "hours": "{2}–{7} 10:00–13:00, 14:00–18:00",
+  "note": "expo",
+  "source": "https://galeriasmunicipais.pt/galerias/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "pavilhao-branco",
+  "name": "Pavilhão Branco",
+  "kind": "culture",
+  "commune": "Alvalade",
+  "lat": 38.75767,
+  "lon": -9.15689,
+  "address": "Campo Grande 245",
+  "hours": "{2}–{7} 10:00–13:00, 14:00–18:00",
+  "note": "expo",
+  "source": "https://galeriasmunicipais.pt/galerias/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "torreao-nascente-da-cordoaria",
+  "name": "Torreão Nascente da Cordoaria",
+  "kind": "culture",
+  "commune": "Belém",
+  "lat": 38.69765,
+  "lon": -9.19034,
+  "address": "Avenida da Índia",
+  "hours": "{2}–{7} 10:00–13:00, 14:00–18:00",
+  "note": "expo",
+  "source": "https://galeriasmunicipais.pt/galerias/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "broteria",
+  "name": "Brotéria",
+  "kind": "culture",
+  "commune": "Misericórdia",
+  "lat": 38.71337,
+  "lon": -9.14372,
+  "address": "Rua de São Pedro de Alcântara 3",
+  "hours": "{1}–{6} 10:00–18:00",
+  "note": "lxBroteria",
+  "private": true,
+  "source": "https://broteria.org/",
+  "types": [
+   "art",
+   "books"
+  ]
+ },
+ {
+  "id": "hangar",
+  "name": "Hangar",
+  "kind": "culture",
+  "commune": "São Vicente",
+  "lat": 38.71849,
+  "lon": -9.13226,
+  "address": "Rua Damasceno Monteiro 12",
+  "hours": "{3}–{6} 15:00–19:00",
+  "note": "expo",
+  "private": true,
+  "source": "https://hangar.com.pt/",
+  "types": [
+   "art"
+  ]
+ },
+ {
+  "id": "palacio-baldaya",
+  "name": "Palácio Baldaya",
+  "kind": "culture",
+  "commune": "Benfica",
+  "lat": 38.75053,
+  "lon": -9.20063,
+  "address": "Estrada de Benfica 701A",
+  "hours": "{1}–{6} 9:00–22:00 · {7} 9:00–20:00",
+  "note": "lxBaldaya",
+  "source": "https://bairrobenfica.pt/palacio-baldaya/",
+  "types": [
+   "books",
+   "stage"
+  ]
+ },
+ {
+  "id": "casa-do-jardim-da-estrela",
+  "name": "Casa do Jardim da Estrela",
+  "kind": "culture",
+  "commune": "Estrela",
+  "lat": 38.71509,
+  "lon": -9.16017,
+  "address": "Jardim da Estrela",
+  "hours": "{2}–{6} 10:00–18:00",
+  "note": "lxEstrela",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/casa-jardim-estrela/",
+  "types": [
+   "books",
+   "stage"
+  ]
+ },
+ {
+  "id": "arquivo-fotografico",
+  "name": "Arquivo Fotográfico",
+  "kind": "culture",
+  "commune": "Santa Maria Maior",
+  "lat": 38.71817,
+  "lon": -9.13555,
+  "address": "Rua da Palma 246",
+  "hours": "{1}–{6} 10:00–18:00",
+  "note": "expo",
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/arquivo-municipal-fotografico",
+  "types": [
+   "art",
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-de-alcantara",
+  "name": "Biblioteca de Alcântara",
+  "kind": "culture",
+  "commune": "Alcântara",
+  "lat": 38.70639,
+  "lon": -9.17789,
+  "address": "Rua José Dias Coelho 27-29",
+  "hours": "{1}–{6} 10:00–20:00",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-de-alcantara/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-antonio-mega-ferreira",
+  "name": "Biblioteca António Mega Ferreira",
+  "kind": "culture",
+  "commune": "Parque das Nações",
+  "lat": 38.76692,
+  "lon": -9.09545,
+  "address": "Pavilhão de Portugal, Alameda dos Oceanos",
+  "hours": "8:00–6:00",
+  "note": "lxMega",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-antonio-mega-ferreira/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-de-belem",
+  "name": "Biblioteca de Belém",
+  "kind": "culture",
+  "commune": "Belém",
+  "lat": 38.69726,
+  "lon": -9.19594,
+  "address": "Rua da Junqueira 295",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-belem/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-de-benfica",
+  "name": "Biblioteca de Benfica",
+  "kind": "culture",
+  "commune": "Benfica",
+  "lat": 38.74922,
+  "lon": -9.19722,
+  "address": "Avenida Gomes Pereira 13",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-de-benfica-antonio-lobo-antunes/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-camoes",
+  "name": "Biblioteca Camões",
+  "kind": "culture",
+  "commune": "Misericórdia",
+  "lat": 38.7106,
+  "lon": -9.14592,
+  "address": "Largo do Calhariz 17",
+  "hours": "{1}–{5} 10:00–18:00",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-camoes/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-dos-corucheus",
+  "name": "Biblioteca dos Coruchéus",
+  "kind": "culture",
+  "commune": "Alvalade",
+  "lat": 38.751,
+  "lon": -9.14415,
+  "address": "Rua Alberto Oliveira",
+  "hours": "{1}–{5} 10:00–18:00",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-dos-corucheus/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-david-mourao-ferreira",
+  "name": "Biblioteca David Mourão-Ferreira",
+  "kind": "culture",
+  "commune": "Parque das Nações",
+  "lat": 38.77241,
+  "lon": -9.10424,
+  "address": "Rua Padre Abel Varzim 7D",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-mourao-ferreira/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-cinema-europa",
+  "name": "Biblioteca Cinema Europa",
+  "kind": "culture",
+  "commune": "Campo de Ourique",
+  "lat": 38.71722,
+  "lon": -9.16624,
+  "address": "Rua Francisco Metrass 28D",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-espaco-cultural-cinema-europa/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "hemeroteca-de-lisboa",
+  "name": "Hemeroteca de Lisboa",
+  "kind": "culture",
+  "commune": "São Domingos de Benfica",
+  "lat": 38.75482,
+  "lon": -9.17259,
+  "address": "Rua Lúcio de Azevedo 21B",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/hemeroteca-municipal-de-lisboa/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-maria-keil",
+  "name": "Biblioteca Maria Keil",
+  "kind": "culture",
+  "commune": "Lumiar",
+  "lat": 38.777,
+  "lon": -9.15222,
+  "address": "Rua Maria José da Guia 8",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-maria-keil/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-de-marvila",
+  "name": "Biblioteca de Marvila",
+  "kind": "culture",
+  "commune": "Marvila",
+  "lat": 38.74026,
+  "lon": -9.10915,
+  "address": "Rua António Gedeão",
+  "hours": "{1}–{6} 10:00–20:00",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-de-marvila/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-natalia-correia",
+  "name": "Biblioteca Natália Correia",
+  "kind": "culture",
+  "commune": "Carnide",
+  "lat": 38.76977,
+  "lon": -9.19144,
+  "address": "Rua Rio Cávado",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-natalia-correia/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-dos-olivais",
+  "name": "Biblioteca dos Olivais",
+  "kind": "culture",
+  "commune": "Olivais",
+  "lat": 38.76356,
+  "lon": -9.11323,
+  "address": "Rua Cidade de Lobito",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-dos-olivais/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-orlando-ribeiro",
+  "name": "Biblioteca Orlando Ribeiro",
+  "kind": "culture",
+  "commune": "Lumiar",
+  "lat": 38.75979,
+  "lon": -9.16931,
+  "address": "Estrada de Telheiras 146",
+  "hours": "{1}–{5} 10:00–18:00",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-orlando-ribeiro/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-palacio-galveias",
+  "name": "Biblioteca Palácio Galveias",
+  "kind": "culture",
+  "commune": "Avenidas Novas",
+  "lat": 38.74144,
+  "lon": -9.14364,
+  "address": "Campo Pequeno",
+  "hours": "{1}–{6} 10:00–24:00",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-palacio-galveias/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-da-penha-de-franca",
+  "name": "Biblioteca da Penha de França",
+  "kind": "culture",
+  "commune": "Penha de França",
+  "lat": 38.72734,
+  "lon": -9.12543,
+  "address": "Rua Francisco Pedro Curado 6A",
+  "hours": "{1}–{5} 10:00–18:00",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-da-penha-de-franca/",
+  "types": [
+   "books"
+  ]
+ },
+ {
+  "id": "biblioteca-de-sao-lazaro",
+  "name": "Biblioteca de São Lázaro",
+  "kind": "culture",
+  "commune": "Arroios",
+  "lat": 38.72067,
+  "lon": -9.13826,
+  "address": "Rua do Saco 1",
+  "note": "lxLib",
+  "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-de-sao-lazaro/",
+  "types": [
+   "books"
+  ]
+ }
+]
