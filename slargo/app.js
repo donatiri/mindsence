@@ -16,6 +16,51 @@
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   let zoom;
 
+  // "Show my position": asked only on a tap. The position is never stored or sent anywhere.
+  const mapNote = el('p', { id: 'map-note' });
+  mapNote.setAttribute('role', 'status');
+  $('map').append(mapNote);
+  let locate, locating = false, noteTimer, me = null;
+  Object.assign(map.createPane('me').style, { zIndex: 640, pointerEvents: 'none' });
+  function note(key) {
+    clearTimeout(noteTimer);
+    mapNote.textContent = key ? t(key) : '';
+    if (key) noteTimer = setTimeout(note, 7000);
+  }
+  const Locate = L.Control.extend({
+    options: { position: 'topright' },
+    onAdd() {
+      const box = L.DomUtil.create('div', 'leaflet-bar locate'), b = el('button', { type: 'button', title: t('locate'), onclick: findMe });
+      b.setAttribute('aria-label', t('locate'));
+      b.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></svg>';
+      b.setAttribute('aria-busy', locating);
+      box.append(b);
+      L.DomEvent.disableClickPropagation(box);
+      return box;
+    }
+  });
+  function setLocating(on) {
+    locating = on;
+    locate.getContainer().firstChild.setAttribute('aria-busy', on);
+  }
+  function findMe() {
+    if (locating) return;
+    note();
+    if (!navigator.geolocation) return note('locateNone');
+    setLocating(true);
+    navigator.geolocation.getCurrentPosition(({ coords: c }) => {
+      setLocating(false);
+      me?.remove(); me = null;
+      const at = L.latLng(c.latitude, c.longitude);
+      if (!L.latLngBounds(map.options.maxBounds).contains(at)) return note('locateOutside');
+      me = L.layerGroup([
+        L.circle(at, { radius: c.accuracy, interactive: false, stroke: false, fillColor: '#111', fillOpacity: .1 }),
+        L.marker(at, { pane: 'me', interactive: false, keyboard: false, icon: L.divIcon({ className: 'me', iconSize: [44, 44], html: '<svg viewBox="0 0 44 44" width="44" height="44" fill="none" aria-hidden="true"><g stroke="#fff" stroke-width="6"><circle cx="22" cy="22" r="13"/><path d="M22 1v10M22 33v10M1 22h10M33 22h10"/></g><g stroke="#111" stroke-width="2"><circle cx="22" cy="22" r="13"/><path d="M22 1v10M22 33v10M1 22h10M33 22h10"/></g><circle cx="22" cy="22" r="5" fill="#111" stroke="#fff" stroke-width="2"/></svg>' }) })
+      ]).addTo(map);
+      map.setView(at, Math.max(map.getZoom(), 15), { animate: !matchMedia('(prefers-reduced-motion: reduce)').matches });
+    }, e => { setLocating(false); note(e.code === 1 ? 'locateRefused' : 'locateFail'); }, { enableHighAccuracy: true, timeout: 10000 });
+  }
+
   const sports = p => (p.sports || []).map(s => t('sportNames')[s]).join(', ');
   function shown() {
     const q = plain($('search').value.trim());
@@ -102,6 +147,7 @@
   }
   function select(p) {
     const old = current;
+    note();
     current = p;
     for (const q of [old, p]) if (q) { markers.get(q.id).setIcon(icon(q)).setZIndexOffset(q === p ? 1000 : 0); label(q); }
     drawList();
@@ -130,8 +176,10 @@
     document.querySelectorAll('[data-lang]').forEach(e => e.setAttribute('aria-pressed', e.dataset.lang === l));
     $('s-send').textContent = t(CONFIG.suggestEmail ? 'send' : 'copy');
     $('s-status').textContent = '';
-    zoom?.remove();
+    note();
+    zoom?.remove(); locate?.remove();
     zoom = L.control.zoom({ position: 'topright', zoomInTitle: t('zoomIn'), zoomOutTitle: t('zoomOut') }).addTo(map);
+    locate = new Locate().addTo(map);
     drawFilters(); drawList(); drawPlace();
   }
 

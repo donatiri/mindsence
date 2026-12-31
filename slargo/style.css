@@ -48,6 +48,10 @@ label span { font-size: 14px; color: var(--soft); }
 .leaflet-touch .leaflet-bar, .leaflet-bar { border: 0; border-radius: 0; }
 .leaflet-bar a, .leaflet-touch .leaflet-bar a { width: 44px; height: 44px; line-height: 44px; color: var(--ink); border-radius: 0 !important; border-color: var(--line); }
 .leaflet-bar a.leaflet-disabled { color: #999; }
+.locate button { display: grid; place-items: center; width: 44px; height: 44px; background: var(--bg); color: var(--ink); }
+.locate [aria-busy=true] { opacity: .35; cursor: wait; }
+#map-note { position: absolute; z-index: 1000; left: 12px; right: 68px; top: 12px; width: fit-content; margin: 0; padding: 8px 12px; background: var(--ink); color: var(--bg); font-size: 14px; pointer-events: none; }
+#map-note:empty { padding: 0; }
 .dot { display: grid; place-items: center; }
 .dot i { width: 13px; height: 13px; border-radius: 50%; background: var(--ink); border: 2px solid var(--ink); box-shadow: 0 0 0 2px var(--bg); }
 .dot.private i { background: var(--bg); border-width: 3px; }

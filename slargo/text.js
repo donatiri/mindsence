@@ -12,6 +12,7 @@ const TEXT = {
     address: 'Adresse', hours: 'Horaires', access: 'Accès', source: 'Source des informations', noHours: 'Horaires à vérifier', isPrivate: 'Lieu géré par une structure privée, ouvert à tous.',
     days: ['lun', 'mar', 'mer', 'jeu', 'ven', 'sam', 'dim'], arr: n => n === 1 ? '1er' : n + 'e',
     loadFail: 'La carte n’a pas pu se charger. Rechargez la page.', zoomIn: 'Zoomer', zoomOut: 'Dézoomer',
+    locate: 'Voir ma position', locateRefused: 'Position refusée. Vous pouvez l’autoriser dans les réglages du navigateur.', locateFail: 'Position introuvable. Réessayez.', locateOutside: 'Vous êtes en dehors de la carte, qui couvre seulement Marseille.', locateNone: 'Ce navigateur ne permet pas de vous localiser.',
     hoursOf: {
       seasonal: 'Horaires généraux des parcs municipaux : 7:00–19:00 de septembre à mai, 7:00–21:00 de juin à août', late: '6:30–21:00 toute l’année', pharo: '7:00–21:00 toute l’année', always: 'Ouvert jour et nuit',
       varies: 'Variables selon la date, voir la source', mucem: 'Tous les jours sauf mardi, dès 10:00. Fermeture à 18:00 en hiver, plus tard en été'
@@ -37,6 +38,7 @@ const TEXT = {
     address: 'Address', hours: 'Hours', access: 'Access', source: 'Source of this information', noHours: 'Hours to be checked', isPrivate: 'Run by a private organisation, open to everyone.',
     days: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], arr: n => n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'),
     loadFail: 'The map could not load. Reload the page.', zoomIn: 'Zoom in', zoomOut: 'Zoom out',
+    locate: 'Show my position', locateRefused: 'Location was refused. You can allow it in your browser settings.', locateFail: 'Your position could not be found. Try again.', locateOutside: 'You are outside the map, which only covers Marseille.', locateNone: 'This browser cannot locate you.',
     hoursOf: {
       seasonal: 'General hours of city parks: 7:00–19:00 from September to May, 7:00–21:00 from June to August', late: '6:30–21:00 all year', pharo: '7:00–21:00 all year', always: 'Open day and night',
       varies: 'They vary by date, see the source', mucem: 'Every day except Tuesday, from 10:00. Closes at 18:00 in winter, later in summer'
@@ -62,6 +64,7 @@ const TEXT = {
     address: 'Indirizzo', hours: 'Orari', access: 'Accesso', source: 'Fonte delle informazioni', noHours: 'Orari da verificare', isPrivate: 'Gestito da un ente privato, aperto a tutti.',
     days: ['lun', 'mar', 'mer', 'gio', 'ven', 'sab', 'dom'], arr: n => n + '°',
     loadFail: 'La mappa non si è caricata. Ricarica la pagina.', zoomIn: 'Ingrandisci', zoomOut: 'Riduci',
+    locate: 'Mostra la mia posizione', locateRefused: 'Posizione rifiutata. Puoi autorizzarla nelle impostazioni del browser.', locateFail: 'Posizione non trovata. Riprova.', locateOutside: 'Sei fuori dalla mappa, che copre solo Marsiglia.', locateNone: 'Questo browser non permette di localizzarti.',
     hoursOf: {
       seasonal: 'Orari generali dei parchi comunali: 7:00–19:00 da settembre a maggio, 7:00–21:00 da giugno ad agosto', late: '6:30–21:00 tutto l’anno', pharo: '7:00–21:00 tutto l’anno', always: 'Aperto giorno e notte',
       varies: 'Variabili secondo la data, vedi la fonte', mucem: 'Tutti i giorni tranne il martedì, dalle 10:00. Chiude alle 18:00 in inverno, più tardi in estate'
