@@ -9,7 +9,8 @@ The page mindsence.fr/slargo/: a static map of places that are free to enter, in
 
 A place needs `id`, `name`, `kind` (`green`, `square`, `sea`, `sport`, `culture`), `arr` (arrondissement, in Marseille) or `commune` (elsewhere), `lat`, `lon`. Ids are unique across all cities.
 A `sport` place also needs `types`, a list of `fitness`, `petanque`, `pingpong`, `ball`, `skate`.
-A `culture` place also needs `types`, a list of `museums`, `art`, `books`, `stage`, `sites`, `making`.
+A `culture` place also needs `types`, a list of `museums`, `art`, `books`, `stage`, `sites`, `making`. Only a toy library may go without.
+Any place may have `games`, a list of `chess`, `cards`, `board`. It then also shows under Games. `gamesNote` is a key of `notes` in `text.js`, `gamesSource` the link that confirms the game when `source` does not. The Games filter hides itself in a city without games.
 Optional: `address`, `hours`, `note`, `source`, `private: true`, `market` (list of market days, 1 is Monday), `has` (list of `play`, `picnic`, `water`, `wc`, `dogs`, `garden`). In `hours`, `{1}` to `{7}` become Monday to Sunday and `{m1}` to `{m12}` January to December in each language.
 
 Addresses: `#<id>` opens a place in Marseille, `#bruxelles` opens Brussels, `#bruxelles/<id>` a place there. Lisbon and Bologna work the same way with `#lisbonne` and `#bologne`.
@@ -24,5 +25,7 @@ In Brussels, parks come from gardens.brussels and the City's open data, sports p
 In Lisbon, parks, viewpoints and sports places come from the City’s open data, checked against OpenStreetMap and lisboa.pt, basketball courts from the Lisbon basketball association (ablisboa.pt), squares from the City, visitlisboa.com and local media, cultural places from their own sites and the city libraries (blx.cm-lisboa.pt), December 2026.
 
 In Bologna, parks and sports places come from the City’s open data (opendata.comune.bologna.it) and place pages, checked against OpenStreetMap, squares from the City and bolognawelcome.com, cultural places from the tourist office, the University museums, the city libraries (bibliotechebologna.it) and their own sites, December 2026.
+
+Games come from city and commune pages, a 2015 report by the Brussels Region, library pages and local media, never from OpenStreetMap alone, January 2027.
 
 Map data © OpenStreetMap contributors (ODbL) and Overture Maps Foundation. Map library: Leaflet (BSD-2).

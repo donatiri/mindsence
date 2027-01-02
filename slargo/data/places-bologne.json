@@ -2823,7 +2823,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/salaborsalab",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-italiana-delle-donne",
@@ -2865,7 +2870,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-oriano-tassinari-clo",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-jorge-luis-borges",
@@ -2879,7 +2889,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-jorge-luis-borges",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-borgo-panigale",
@@ -2893,7 +2908,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-borgo-panigale",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-orlando-pezzoli",
@@ -2907,7 +2927,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-orlando-pezzoli",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-lame-cesare-malservisi",
@@ -2921,7 +2946,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-lame-cesare-malservisi",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-corticella-luigi-fabbri",
@@ -2935,7 +2965,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-corticella-luigi-fabbri",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-casa-di-khaoula",
@@ -2949,7 +2984,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-casa-di-khaoula",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-scandellara-mirella-bartolotti",
@@ -2963,7 +3003,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-scandellara-mirella-bartolotti",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-luigi-spina",
@@ -2977,7 +3022,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/luigi-spina-casa-gialla",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "biblioteca-natalia-ginzburg",
@@ -2991,7 +3041,12 @@
   "source": "https://www.bibliotechebologna.it/biblioteche/biblioteca-natalia-ginzburg",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gBologna",
+  "gamesSource": "https://www.bibliotechebologna.it/documents/giocare"
  },
  {
   "id": "casa-di-quartiere-casa-del-gufo",

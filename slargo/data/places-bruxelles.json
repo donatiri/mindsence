@@ -3473,7 +3473,12 @@
   "source": "https://opendata.brussels.be/explore/dataset/espaces-sportifs-publics-vbx/",
   "types": [
    "petanque"
-  ]
+  ],
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gOld",
+  "gamesSource": "https://pouvoirs-locaux.brussels/sites/default/files/documents_pdf/2015_Rapport_Proxi_Sport_FR.pdf"
  },
  {
   "id": "sport-place-de-linde",
@@ -4295,7 +4300,12 @@
   "types": [
    "fitness",
    "petanque"
-  ]
+  ],
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gOld",
+  "gamesSource": "https://pouvoirs-locaux.brussels/sites/default/files/documents_pdf/2015_Rapport_Proxi_Sport_FR.pdf"
  },
  {
   "id": "sport-rue-du-rempart-des-moines-sud",
@@ -4781,7 +4791,12 @@
   "source": "https://biblio.brussels/page/infos-pratiques",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gForest",
+  "gamesSource": "https://biblif.be/new-ludotheque-de-forest/"
  },
  {
   "id": "bibliotheque-d-ixelles",
@@ -4841,7 +4856,12 @@
   "source": "https://biblio.brussels/page/infos-pratiques",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gMille",
+  "gamesSource": "https://www.1030.be/nl/nieuws/lees-speel-deel-ontdek-speelotheekruimte"
  },
  {
   "id": "bibliotheque-sesame",
@@ -4886,7 +4906,12 @@
   "source": "https://biblio.brussels/page/infos-pratiques",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gJosse",
+  "gamesSource": "https://sjtn.brussels/nl/nieuws/nieuwe-spelotheek-van-bib-josse"
  },
  {
   "id": "bibliotheque-d-uccle-centre",
@@ -4930,7 +4955,12 @@
   "source": "https://biblio.brussels/page/infos-pratiques",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gPhare",
+  "gamesSource": "https://www.wanna-play.be/fr/o/ludotheque-le-phare/"
  },
  {
   "id": "bibliotheque-des-riches-claires",
@@ -5662,5 +5692,53 @@
   "types": [
    "art"
   ]
+ },
+ {
+  "id": "place-des-bienfaiteurs",
+  "name": "Place des Bienfaiteurs",
+  "kind": "square",
+  "commune": "Schaerbeek",
+  "lat": 50.85798,
+  "lon": 4.38427,
+  "source": "https://www.vrt.be/vrtnws/nl/2020/08/26/schaken-schaarbeek/",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gFour"
+ },
+ {
+  "id": "square-de-leopoldville",
+  "name": "Square de Léopoldville",
+  "kind": "green",
+  "commune": "Etterbeek",
+  "lat": 50.82848,
+  "lon": 4.38304,
+  "hours": "always",
+  "has": [
+   "play",
+   "dogs"
+  ],
+  "source": "https://etterbeek.brussels/fr/themes/environnement-climat/espaces-verts/square-de-leopoldville",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gEtt",
+  "gamesSource": "https://etterbeek.brussels/fr/publications/avis-a-la-population/avis-aux-riverains-du-square-de-leopoldville"
+ },
+ {
+  "id": "ludotheque-d-etterbeek",
+  "name": "Ludothèque d’Etterbeek",
+  "kind": "culture",
+  "commune": "Etterbeek",
+  "lat": 50.83337,
+  "lon": 4.38851,
+  "address": "Avenue du Préau 24",
+  "hours": "{1} 16:00–18:00 · {2} {5} 15:00–17:30 · {3} 14:00–17:00 · {4} 10:00–12:00, 15:00–17:30 · {6} 9:30–12:00",
+  "source": "https://etterbeek.brussels/fr/themes/culture-loisirs/culture/bibliothequesludotheque",
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gLudo",
+  "gamesSource": "https://ludoludo.be/ou-jouer-a-bruxelles/"
  }
 ]

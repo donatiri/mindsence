@@ -80,7 +80,12 @@
   "commune": "Alvalade",
   "lat": 38.75381,
   "lon": -9.15157,
-  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables",
+  "gamesSource": "https://www.nit.pt/fora-de-casa/na-cidade/lisboa-tem-17-novas-mesas-de-xadrez-gratuitas-espalhadas-pela-cidade"
  },
  {
   "id": "parque-jose-gomes-ferreira",
@@ -522,7 +527,12 @@
    "picnic",
    "wc"
   ],
-  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos"
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables",
+  "gamesSource": "https://www.nit.pt/fora-de-casa/na-cidade/lisboa-tem-17-novas-mesas-de-xadrez-gratuitas-espalhadas-pela-cidade"
  },
  {
   "id": "jardim-mahatma-gandhi",
@@ -678,7 +688,12 @@
    "wc",
    "dogs"
   ],
-  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-do-vale-do-silencio"
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-do-vale-do-silencio",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables",
+  "gamesSource": "https://www.nit.pt/fora-de-casa/na-cidade/lisboa-tem-17-novas-mesas-de-xadrez-gratuitas-espalhadas-pela-cidade"
  },
  {
   "id": "jardim-do-cabeco-das-rolas",
@@ -910,7 +925,12 @@
   "has": [
    "play"
   ],
-  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-urbano-dos-olivais"
+  "source": "https://www.lisboa.pt/espacos-e-servicos/detalhe/parque-urbano-dos-olivais",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables",
+  "gamesSource": "https://www.nit.pt/fora-de-casa/na-cidade/lisboa-tem-17-novas-mesas-de-xadrez-gratuitas-espalhadas-pela-cidade"
  },
  {
   "id": "parque-urbano-do-alto-do-duque",
@@ -1402,7 +1422,12 @@
   "commune": "Penha de França",
   "lat": 38.7311,
   "lon": -9.12741,
-  "source": "https://dados.gov.pt/datasets/feiras"
+  "source": "https://dados.gov.pt/datasets/feiras",
+  "games": [
+   "cards"
+  ],
+  "gamesNote": "gPaiva",
+  "gamesSource": "https://www.publico.pt/2023/09/22/local/reportagem/mesas-cadeiras-voltaram-paiva-couceiro-protesto-virou-festa-2064345"
  },
  {
   "id": "largo-do-santo-condestavel",
@@ -1786,7 +1811,12 @@
   "source": "https://dados.gov.pt/datasets/desporto-equipamentosfitness",
   "types": [
    "fitness"
-  ]
+  ],
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables",
+  "gamesSource": "https://www.timeout.pt/lisboa/pt/noticias/nao-e-xeque-mate-mas-ja-comecou-o-jogo-sete-zonas-verdes-de-lisboa-ganharam-mesas-de-xadrez-092325"
  },
  {
   "id": "sport-bairro-do-condado",
@@ -2947,7 +2977,12 @@
   "source": "https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-camoes/",
   "types": [
    "books"
-  ]
+  ],
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gCamoes",
+  "gamesSource": "https://blx.cm-lisboa.pt/evento/time-to-play-jogos-de-tabuleiro-na-biblioteca-11/"
  },
  {
   "id": "biblioteca-dos-corucheus",
@@ -3230,5 +3265,37 @@
    "stage",
    "art"
   ]
+ },
+ {
+  "id": "parque-urbano-do-rio-seco",
+  "name": "Parque Urbano do Rio Seco",
+  "kind": "green",
+  "commune": "Ajuda",
+  "lat": 38.70638,
+  "lon": -9.19275,
+  "address": "Rua Eduardo Bairrada",
+  "has": [
+   "play"
+  ],
+  "source": "https://dados.gov.pt/datasets/jardins-parques-urbanos",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables",
+  "gamesSource": "https://www.nit.pt/fora-de-casa/na-cidade/lisboa-tem-17-novas-mesas-de-xadrez-gratuitas-espalhadas-pela-cidade"
+ },
+ {
+  "id": "praca-da-escola-d-filipa-de-lencastre",
+  "name": "Praça da Escola D. Filipa de Lencastre",
+  "kind": "square",
+  "commune": "Areeiro",
+  "lat": 38.73966,
+  "lon": -9.14037,
+  "address": "Avenida Magalhães Lima",
+  "source": "https://www.nit.pt/fora-de-casa/na-cidade/lisboa-tem-17-novas-mesas-de-xadrez-gratuitas-espalhadas-pela-cidade",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables"
  }
 ]

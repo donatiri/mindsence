@@ -197,7 +197,12 @@
   "lat": 43.30369,
   "lon": 5.37487,
   "hours": "seasonal",
-  "source": "https://www.marseille.fr/node/149"
+  "source": "https://www.marseille.fr/node/149",
+  "games": [
+   "board"
+  ],
+  "gamesNote": "gDames",
+  "gamesSource": "https://www.marseille.fr/environnement/parcs-et-jardins-du-3e-arrondissement"
  },
  {
   "id": "parc-du-vieux-moulin",
@@ -3983,7 +3988,12 @@
   "address": "place Labadié",
   "hours": "9:00–18:00 ({m11}–{m2}) · 9:00–19:00 ({m3}–{m5}) · 9:00–20:00 ({m6}–{m10})",
   "note": "labadie",
-  "source": "https://mairie1-7.marseille.fr/pages/nos-parcs-et-jardins"
+  "source": "https://mairie1-7.marseille.fr/pages/nos-parcs-et-jardins",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTables",
+  "gamesSource": "https://madeinmarseille.net/actualite/marseille/128485-interview-les-actions-pour-faire-de-marseille-une-ville-plus-verdoyante/"
  },
  {
   "id": "square-berty-albrecht",
@@ -4820,5 +4830,23 @@
   "types": [
    "ball"
   ]
+ },
+ {
+  "id": "jardin-du-baignoir",
+  "name": "Jardin du Baignoir",
+  "kind": "green",
+  "arr": 1,
+  "lat": 43.29846,
+  "lon": 5.3777,
+  "address": "7 rue du Baignoir",
+  "has": [
+   "play",
+   "water"
+  ],
+  "source": "https://madeinmarseille.net/actualite/170427-en-images-a-belsunce-le-petit-jardin-du-baignoir-a-ete-renove-et-vegetalise/",
+  "games": [
+   "chess"
+  ],
+  "gamesNote": "gTable"
  }
 ]
